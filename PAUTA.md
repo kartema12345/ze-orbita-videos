@@ -79,17 +79,16 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se todos os humanos sumissem hoje?
-2. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
-3. Dá pra andar de avião em outros planetas?
-4. E se a Lua sumisse?
-5. E se a Terra parasse de girar? (roteiro no kit, alongar)
-6. Como chove em cada planeta?
-7. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-8. E se você caísse num buraco negro? (roteiro no kit, alongar)
-9. E se o asteroide dos dinossauros caísse hoje?
-10. E se você passasse um dia em cada planeta? (quanto dura o dia)
-11. E se o sistema solar nunca tivesse existido?
+1. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
+2. Dá pra andar de avião em outros planetas?
+3. E se a Lua sumisse?
+4. E se a Terra parasse de girar? (roteiro no kit, alongar)
+5. Como chove em cada planeta?
+6. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+7. E se você caísse num buraco negro? (roteiro no kit, alongar)
+8. E se o asteroide dos dinossauros caísse hoje?
+9. E se você passasse um dia em cada planeta? (quanto dura o dia)
+10. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -107,6 +106,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - 22/12/2026 08:20 | 02 E se você respirasse em cada planeta? | 71 s | IG 18124936325088165 | FB 1574605759061146_122099005323594318 (vídeo 2170242890257177) | YT SpV_nXro5dM (Windsor) | TikTok Buffer 6b2a5d0f0ae31c9840a4b49d | Convite: "Me segue, que eu sempre acho um lugar pior!" | Patinho: no lago de Titã
 - 22/12/2026 11:14 | 03 E se um buraco negro passasse perto da Terra? | 72 s | IG 18112380986338741 | FB 1574605759061146_122099157645594318 (vídeo 978149491895979) | YT rB8M9xp6PPs (Buffer 6b2a85c2a250282f1de5567d) | TikTok Buffer 6b2a85b8eaf37000899a4bb1 | Convite: "Segue o Zé, que a Nina já achou outro desastre!" | Patinho: girando em volta do buraco negro, na cena do ralo (cerca de 41 s)
 - 22/12/2026 14:28 | 04 E se você fritasse um ovo em cada planeta? | 73 s | IG 18625889080064781 | FB 1574605759061146_122099302905594318 (vídeo 2147179655971943) | YT EWSw-hECcuo (Metricool 480910028) | TikTok Buffer 6b2ab3426fe4b730c8e5f618 | Convite: "Ó, me segue, tá? Amanhã eu queimo outra coisa!" | Patinho: em cima da pedra, na cena de Marte (cerca de 24 s)
+- 22/12/2026 18:14 | 05 E se todos os humanos sumissem hoje? | 70 s | IG 18103379543673055 | FB 1574605759061146_122099476767594318 (vídeo 1704398637764443) | YT FJyRV_8VZvQ (Zapier) | TikTok Buffer 6b2ae833a7f3c1758590f080 | Convite: "Ó, segue o Zé, vai! Sozinho eu não me viro!" | Patinho: boiando no metrô alagado (cerca de 16 a 21 s)
 
 ## Aprendizados
 
@@ -132,3 +132,11 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - Comentários de 22/12/2026 (tarde, até 14:30): nenhum novo nas quatro redes.
 - YouTube em 22/12/2026 às 13:25: vídeo 1 com 1.147 views, vídeo 2 com 1.011 (5 h no ar) e vídeo 3 com 406 (2 h no ar). O formato "em cada planeta" segue forte.
 - Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20), Buffer (11:14) e Metricool (14:31). Resta o Zapier para um dos dois horários da noite; o outro vai para "Pendentes YouTube".
+- 22/12/2026: `gerador/v5` tem rua de cidade com carros e prédios (dia, apagão, neve, mato, floresta), metrô com água que sobe, usina nuclear, ponte que cai em pedaços, Lua com pegadas e Terra ao fundo, pizza, boia, barata no gelo, capivaras, pássaros e barra de nível na tela (`fuel`).
+- Pegadas na Lua: a NASA (2016) corrigiu para dezenas de milhares de anos, não milhões. Muitos sites ainda repetem o número antigo. Conferir números "famosos" na fonte mais nova.
+- Se mudar só uma fala do fim, a primeira metade já gerada pode ser reaproveitada: conferir se os tempos das falas anteriores em `t.json` ficaram iguais.
+- A geração do v5 levou 16 minutos em dois processos.
+- Comentários de 22/12/2026 (18:15): nenhum novo. YouTube lido na hora pelo Zapier; Instagram, Facebook e TikTok pelo cache do Windsor.
+- Números de 22/12/2026 às 18:17, YouTube: vídeo 1 com 1.282 views, vídeo 2 com 1.284, vídeo 3 com 1.093 e vídeo 4 com 0 (3h40 no ar, público e processado, sem restrição visível na API; foi enviado pelo Metricool). Acompanhar. Canal com 14 inscritos.
+- Números do Instagram em 22/12/2026 (cerca de 17:30): vídeo 1 com 139 views, vídeo 2 com 1.501, vídeo 3 com 276 e vídeo 4 com 225 (3 h no ar).
+- Rotas do YouTube em 22/12/2026: as quatro já foram usadas (Windsor, Buffer, Metricool e Zapier). O vídeo das 21:50 fica em "Pendentes YouTube" e sai primeiro em 23/12.
