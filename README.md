@@ -10,8 +10,7 @@ Canal de ciência e espaço em vídeos curtos: um astronauta azarado testa pergu
 
 ## Situação em 21/12/2026
 
-- Modelo 3D parado feito em WebGL, sem three.js. Aguarda aprovação do visual.
-- Faltam: poses, expressões, cenários, boca animada, voz e montagem dos vídeos.
+- Vídeo 1 pronto e publicado. Zé e Nina aprovados.
 - Voz planejada: Kokoro em português.
 - Meta: 5 vídeos por dia, de 61 a 70 segundos. Começar com 10 prontos.
 - Horários: 8:50, 11:50, 14:50, 18:50 e 21:50 (Brasília).
@@ -28,4 +27,4 @@ Este repositório é público. Não guardar senhas, chaves ou dados pessoais.
 2. `python3 v1/voz.py` grava as falas e os tempos; `python3 v1/som.py` cria trilha e efeitos
 3. `python3 -m http.server 8799` e `python3 v1/render.py still` para prévias, `seg INICIO FIM saida.mp4` para o vídeo (cerca de 9 minutos em dois processos)
 
-O vídeo 1 aguarda aprovação e ainda não foi publicado.
+O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
