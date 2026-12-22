@@ -19,3 +19,13 @@ Canal de ciência e espaço em vídeos curtos: um astronauta azarado testa pergu
 - Roteiros: 5 prontos no documento "Zé Órbita: kit do canal".
 
 Este repositório é público. Não guardar senhas, chaves ou dados pessoais.
+
+## Gerador (atualizado em 21/12/2026)
+
+`gerador/v1/` gera o vídeo 1, "E se o Sol sumisse agora?" (62 s, 1080x1920, 24 quadros/s). Rodar dentro de `gerador/`:
+
+1. `npm i` e `pip install kokoro-onnx soundfile scipy playwright`; modelos da voz em `/home/claude/tts/`
+2. `python3 v1/voz.py` grava as falas e os tempos; `python3 v1/som.py` cria trilha e efeitos
+3. `python3 -m http.server 8799` e `python3 v1/render.py still` para prévias, `seg INICIO FIM saida.mp4` para o vídeo (cerca de 9 minutos em dois processos)
+
+O vídeo 1 aguarda aprovação e ainda não foi publicado.
