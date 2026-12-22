@@ -69,20 +69,19 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se você tentasse respirar em cada planeta? (o mais pedido; dizer que gigantes gasosos não têm chão)
-2. E se um buraco negro passasse perto da Terra?
-3. E se você tentasse fritar um ovo em cada planeta?
-4. E se todos os humanos sumissem hoje?
-5. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
-6. Dá pra andar de avião em outros planetas?
-7. E se a Lua sumisse?
-8. E se a Terra parasse de girar? (roteiro no kit, alongar)
-9. Como chove em cada planeta?
-10. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-11. E se você caísse num buraco negro? (roteiro no kit, alongar)
-12. E se o asteroide dos dinossauros caísse hoje?
-13. E se você passasse um dia em cada planeta? (quanto dura o dia)
-14. E se o sistema solar nunca tivesse existido?
+1. E se um buraco negro passasse perto da Terra?
+2. E se você tentasse fritar um ovo em cada planeta?
+3. E se todos os humanos sumissem hoje?
+4. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
+5. Dá pra andar de avião em outros planetas?
+6. E se a Lua sumisse?
+7. E se a Terra parasse de girar? (roteiro no kit, alongar)
+8. Como chove em cada planeta?
+9. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+10. E se você caísse num buraco negro? (roteiro no kit, alongar)
+11. E se o asteroide dos dinossauros caísse hoje?
+12. E se você passasse um dia em cada planeta? (quanto dura o dia)
+13. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -97,3 +96,13 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
+- 22/12/2026 08:20 | 02 E se você respirasse em cada planeta? | 71 s | IG 18124936325088165 | FB 1574605759061146_122099005323594318 (vídeo 2170242890257177) | YT SpV_nXro5dM (Windsor) | TikTok Buffer 6b2a5d0f0ae31c9840a4b49d | Convite: "Me segue, que eu sempre acho um lugar pior!" | Patinho: no lago de Titã
+
+## Aprendizados
+
+- 22/12/2026: `gerador/v2` já tem Zé sem capacete, cor do rosto (vermelho, verde, azul), bochecha cheia, cachecol, bloco de gelo, queda na chegada, chão com relevo, nuvens de gigante gasoso e a caixa da pergunta. Partir dele quando ajudar, mudando cenário e estrutura.
+- Deixar Nina abaixo da etiqueta do alto da tela (y até 2,45 em planos fechados).
+- Som: o AAC pode estourar o pico depois do loudnorm. Usar `volume` + `alimiter=limit=0.63` e conferir pico abaixo de -1 dB.
+- O ffmpeg do ambiente pode trocar preset e crf por conta própria e gerar arquivo maior. Conferir o tamanho final (limite de 50 MB).
+- O Windsor lê comentários do cache no plano atual, então comentários muito recentes podem aparecer só na execução seguinte.
+- Comentários de 22/12/2026: 2 no YouTube, ambos piadas sobre o vídeo do Sol. Nenhum pedido.

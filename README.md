@@ -28,3 +28,5 @@ Este repositório é público. Não guardar senhas, chaves ou dados pessoais.
 3. `python3 -m http.server 8799` e `python3 v1/render.py still` para prévias, `seg INICIO FIM saida.mp4` para o vídeo (cerca de 9 minutos em dois processos)
 
 O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
+
+`gerador/v2/` gera o vídeo 2, "E se você respirasse em cada planeta?" (71 s). Mesmos comandos, trocando `v1` por `v2`; `v2/capa.py` gera a capa.
