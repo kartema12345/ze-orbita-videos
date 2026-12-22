@@ -14,6 +14,18 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - 1 parte tem 61 a 75 s. História de ~2 min vira partes 1 e 2; de ~3 min, partes 1, 2 e 3. Cada parte passa de 60 s, faz sentido sozinha e a parte 2 em diante abre com resumo de até 5 s. Partes saem em horários seguidos.
 - Personagens: Zé e Nina, aprovados. Vozes aprovadas.
 
+## Convite para seguir (pedido do dono, 22/12/2026)
+
+- Todo vídeo motiva a seguir o canal, com um motivo concreto ligado à história. Evitar o "segue aí" solto.
+- Na fala: uma frase curta do Zé ou da Nina, de até 3 segundos, na parte final e depois da virada. Nunca nos primeiros 20 segundos.
+- Fechar com a pergunta para comentar logo depois do convite, para um não atrapalhar o outro.
+- Na tela: selo "SEGUE O ZÉ" durante o convite. No YouTube a palavra é "inscreva-se"; como o vídeo é o mesmo nas quatro redes, falar "segue" e escrever "Inscreva-se" só na descrição do YouTube.
+- Na legenda: uma linha de convite em todas as redes.
+- Vídeo em partes: o motivo é a próxima parte ("Segue pra não perder a parte 2"). Só prometer parte que vai mesmo sair.
+- Variar a frase e não repetir nenhuma das 5 últimas. Exemplos: "Segue, que amanhã eu faço coisa pior." / "Me segue antes que a Nina me demita." / "Segue o Zé: alguém precisa contar como isso termina." / "Segue, que a próxima pergunta pode ser a sua."
+- Não prometer prêmio, sorteio nem "sigo de volta", e não dizer que algo ruim acontece com quem não seguir.
+- Registrar em Publicados a frase usada e comparar seguidores ganhos por vídeo.
+
 ## Pergunta boa
 
 Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, espaço, corpo, Terra) e não repete vídeo recente. Recusar: perigo que alguém possa imitar, violência, sexo, política, religião, pessoa real, personagem ou marca de terceiros, saúde individual.
