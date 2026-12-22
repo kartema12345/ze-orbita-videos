@@ -69,19 +69,18 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se um buraco negro passasse perto da Terra?
-2. E se você tentasse fritar um ovo em cada planeta?
-3. E se todos os humanos sumissem hoje?
-4. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
-5. Dá pra andar de avião em outros planetas?
-6. E se a Lua sumisse?
-7. E se a Terra parasse de girar? (roteiro no kit, alongar)
-8. Como chove em cada planeta?
-9. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-10. E se você caísse num buraco negro? (roteiro no kit, alongar)
-11. E se o asteroide dos dinossauros caísse hoje?
-12. E se você passasse um dia em cada planeta? (quanto dura o dia)
-13. E se o sistema solar nunca tivesse existido?
+1. E se você tentasse fritar um ovo em cada planeta?
+2. E se todos os humanos sumissem hoje?
+3. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
+4. Dá pra andar de avião em outros planetas?
+5. E se a Lua sumisse?
+6. E se a Terra parasse de girar? (roteiro no kit, alongar)
+7. Como chove em cada planeta?
+8. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+9. E se você caísse num buraco negro? (roteiro no kit, alongar)
+10. E se o asteroide dos dinossauros caísse hoje?
+11. E se você passasse um dia em cada planeta? (quanto dura o dia)
+12. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -97,6 +96,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
 - 22/12/2026 08:20 | 02 E se você respirasse em cada planeta? | 71 s | IG 18124936325088165 | FB 1574605759061146_122099005323594318 (vídeo 2170242890257177) | YT SpV_nXro5dM (Windsor) | TikTok Buffer 6b2a5d0f0ae31c9840a4b49d | Convite: "Me segue, que eu sempre acho um lugar pior!" | Patinho: no lago de Titã
+- 22/12/2026 11:14 | 03 E se um buraco negro passasse perto da Terra? | 72 s | IG 18112380986338741 | FB 1574605759061146_122099157645594318 (vídeo 978149491895979) | YT rB8M9xp6PPs (Buffer 6b2a85c2a250282f1de5567d) | TikTok Buffer 6b2a85b8eaf37000899a4bb1 | Convite: "Segue o Zé, que a Nina já achou outro desastre!" | Patinho: girando em volta do buraco negro, na cena do ralo (cerca de 41 s)
 
 ## Aprendizados
 
@@ -106,3 +106,11 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - O ffmpeg do ambiente pode trocar preset e crf por conta própria e gerar arquivo maior. Conferir o tamanho final (limite de 50 MB).
 - O Windsor lê comentários do cache no plano atual, então comentários muito recentes podem aparecer só na execução seguinte.
 - Comentários de 22/12/2026: 2 no YouTube, ambos piadas sobre o vídeo do Sol. Nenhum pedido.
+- 22/12/2026: `gerador/v3` tem buraco negro que entorta o céu (função `hole`), morro com telescópio, guarda-chuva, cometas, órbitas com nomes (`lab`), zona habitável, Terra que vira magma, cenários de gelo, deserto e magma, aspirador e quintal de dia. No vídeo 3 as órbitas largas cortavam a Terra na lateral: conferir quadros no meio e no fim de cada cena, não só um.
+- O arquivo juntado com `-c:v copy` ficou em 48,5 MB com 72 s, perto do limite de 50 MB. Vídeo mais longo que isso precisa ser recomprimido.
+- Não esperar a geração com `pgrep -f "render.py seg"` dentro de `bash -c`: o comando encontra a si mesmo e trava até o tempo limite. Olhar a palavra "done" nos registros.
+- O horário das 8:50 e o das 11:50 terminam cerca de 1 hora antes. Em 22/12 o vídeo 3 saiu às 11:14, depois da espera máxima de 20 minutos.
+- Comentários de 22/12/2026 (manhã): 1 no Instagram, piada respondida. Nenhum pedido.
+- YouTube em 22/12/2026 às 11:18: vídeo 1 com 1.090 views e 32 curtidas (13 h no ar); vídeo 2 com 684 views e 19 curtidas (3 h no ar).
+- Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20) e Buffer (11:14). Restam Metricool e Zapier.
+- A leitura do YouTube pelo Zapier (GET em youtube/v3/videos) dá views e situação do vídeo na hora, sem o atraso do Windsor. O campo de conteúdo sintético volta vazio nos 3 vídeos, mesmo quando o envio marca IA; o aviso fica na descrição.

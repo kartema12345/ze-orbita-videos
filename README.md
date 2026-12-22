@@ -30,3 +30,5 @@ Este repositório é público. Não guardar senhas, chaves ou dados pessoais.
 O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 `gerador/v2/` gera o vídeo 2, "E se você respirasse em cada planeta?" (71 s). Mesmos comandos, trocando `v1` por `v2`; `v2/capa.py` gera a capa.
+
+`gerador/v3/` gera o vídeo 3, "E se um buraco negro passasse aqui perto?" (72 s). Mesmos comandos, trocando `v1` por `v3`; `v3/capa.py` gera a capa.
