@@ -79,18 +79,17 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se você tentasse fritar um ovo em cada planeta?
-2. E se todos os humanos sumissem hoje?
-3. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
-4. Dá pra andar de avião em outros planetas?
-5. E se a Lua sumisse?
-6. E se a Terra parasse de girar? (roteiro no kit, alongar)
-7. Como chove em cada planeta?
-8. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-9. E se você caísse num buraco negro? (roteiro no kit, alongar)
-10. E se o asteroide dos dinossauros caísse hoje?
-11. E se você passasse um dia em cada planeta? (quanto dura o dia)
-12. E se o sistema solar nunca tivesse existido?
+1. E se todos os humanos sumissem hoje?
+2. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
+3. Dá pra andar de avião em outros planetas?
+4. E se a Lua sumisse?
+5. E se a Terra parasse de girar? (roteiro no kit, alongar)
+6. Como chove em cada planeta?
+7. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+8. E se você caísse num buraco negro? (roteiro no kit, alongar)
+9. E se o asteroide dos dinossauros caísse hoje?
+10. E se você passasse um dia em cada planeta? (quanto dura o dia)
+11. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -107,6 +106,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
 - 22/12/2026 08:20 | 02 E se você respirasse em cada planeta? | 71 s | IG 18124936325088165 | FB 1574605759061146_122099005323594318 (vídeo 2170242890257177) | YT SpV_nXro5dM (Windsor) | TikTok Buffer 6b2a5d0f0ae31c9840a4b49d | Convite: "Me segue, que eu sempre acho um lugar pior!" | Patinho: no lago de Titã
 - 22/12/2026 11:14 | 03 E se um buraco negro passasse perto da Terra? | 72 s | IG 18112380986338741 | FB 1574605759061146_122099157645594318 (vídeo 978149491895979) | YT rB8M9xp6PPs (Buffer 6b2a85c2a250282f1de5567d) | TikTok Buffer 6b2a85b8eaf37000899a4bb1 | Convite: "Segue o Zé, que a Nina já achou outro desastre!" | Patinho: girando em volta do buraco negro, na cena do ralo (cerca de 41 s)
+- 22/12/2026 14:28 | 04 E se você fritasse um ovo em cada planeta? | 73 s | IG 18625889080064781 | FB 1574605759061146_122099302905594318 (vídeo 2147179655971943) | YT EWSw-hECcuo (Metricool 480910028) | TikTok Buffer 6b2ab3426fe4b730c8e5f618 | Convite: "Ó, me segue, tá? Amanhã eu queimo outra coisa!" | Patinho: em cima da pedra, na cena de Marte (cerca de 24 s)
 
 ## Aprendizados
 
@@ -124,3 +124,11 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - YouTube em 22/12/2026 às 11:18: vídeo 1 com 1.090 views e 32 curtidas (13 h no ar); vídeo 2 com 684 views e 19 curtidas (3 h no ar).
 - Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20) e Buffer (11:14). Restam Metricool e Zapier.
 - A leitura do YouTube pelo Zapier (GET em youtube/v3/videos) dá views e situação do vídeo na hora, sem o atraso do Windsor. O campo de conteúdo sintético volta vazio nos 3 vídeos, mesmo quando o envio marca IA; o aviso fica na descrição.
+- 22/12/2026: `gerador/v4` tem chapéu de cozinheiro, frigideira, ovo com estados (cru, carvão, seco, gelo, cozido), picolé, fumaça e vapor, termômetro na tela (`thermo`), balão-cozinha com placa, vento, queda, chuva ácida e céu que muda durante a cena. Legendas em y 1470 para não cobrir o objeto que o Zé segura.
+- `gerador/v4/chk.py` gera o começo e o fim de cada cena de uma vez: usar antes de gerar o vídeo.
+- As duas partes somaram mais de 50 MB no v4. Juntar com `-c:v libx264 -preset medium -b:v 4600k -maxrate 7000k -bufsize 12000k` deu 43 MB sem perda visível.
+- A geração levou cerca de 20 minutos em dois processos (não 9). Só juntar depois do "done" nos dois registros.
+- Metricool: agendar o YouTube para 3 minutos à frente. A publicação demora mais alguns minutos ("PUBLISHING") e o vídeo só aparece na lista do canal depois disso.
+- Comentários de 22/12/2026 (tarde, até 14:30): nenhum novo nas quatro redes.
+- YouTube em 22/12/2026 às 13:25: vídeo 1 com 1.147 views, vídeo 2 com 1.011 (5 h no ar) e vídeo 3 com 406 (2 h no ar). O formato "em cada planeta" segue forte.
+- Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20), Buffer (11:14) e Metricool (14:31). Resta o Zapier para um dos dois horários da noite; o outro vai para "Pendentes YouTube".
