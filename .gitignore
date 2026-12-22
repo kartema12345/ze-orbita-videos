@@ -1,0 +1,5 @@
+node_modules/
+gerador/package-lock.json
+*.wav
+gerador/*/s[0-9]*.jpg
+gerador/*/*.mp4
