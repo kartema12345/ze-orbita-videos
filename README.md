@@ -36,3 +36,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v4/` gera o vídeo 4, "E se você fritasse um ovo em cada planeta?" (73 s). Mesmos comandos, trocando `v1` por `v4`; `v4/capa.py` gera a capa e `v4/chk.py` confere as cenas.
 
 `gerador/v5/` gera o vídeo 5, "E se todos os humanos sumissem hoje?" (70 s). Mesmos comandos, trocando `v1` por `v5`; `v5/capa.py` gera a capa e `v5/chk.py` confere as cenas.
+
+`gerador/v6/` gera o vídeo 6, "E se você caísse num buraco que atravessa a Terra?" (73 s). Mesmos comandos, trocando `v1` por `v6`; `v6/capa.py` gera a capa e `v6/chk.py` confere as cenas.
