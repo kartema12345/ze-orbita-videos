@@ -95,14 +95,13 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se a Lua sumisse?
-2. E se a Terra parasse de girar? (roteiro no kit, alongar)
-3. Como chove em cada planeta?
-4. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-5. E se você caísse num buraco negro? (roteiro no kit, alongar)
-6. E se o asteroide dos dinossauros caísse hoje?
-7. E se você passasse um dia em cada planeta? (quanto dura o dia)
-8. E se o sistema solar nunca tivesse existido?
+1. E se a Terra parasse de girar? (roteiro no kit, alongar) [sugestão: 14:50 de 23/12, só Instagram e Facebook]
+2. Como chove em cada planeta? [sugestão: 18:50 de 23/12, nas quatro redes; o formato "em cada planeta" é o que mais rende]
+3. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+4. E se o asteroide dos dinossauros caísse hoje?
+5. E se você passasse um dia em cada planeta? (quanto dura o dia)
+6. E se você caísse num buraco negro? (roteiro no kit, alongar)
+7. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -112,16 +111,14 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
 ## Pendentes YouTube
 
-- 06 E se você caísse num buraco que atravessa a Terra? (produzido em 22/12/2026; nas outras redes já saiu). Publicar em 23/12/2026 às 11:50, pelo Windsor (ver TESTE DE ENTREGA). Arquivo `videos/ze_orbita_06_buraco_que_atravessa_a_terra.mp4`, capa `videos/ze_orbita_06_capa.jpg`.
-  - Título: E se você caísse num BURACO que atravessa a Terra? 🕳️ #shorts
-  - Descrição: ❓ Pergunta do dia: e se você caísse num buraco que atravessa a Terra? Seriam quase 13 mil km de queda, com uns 6.000 °C no centro. Sem ar, os cálculos indicam que você sairia do outro lado em 38 minutos. E aí cairia tudo de novo. / Se furasse o chão da sua casa, você ia querer sair onde? Me conta! / 🦆 Tem um patinho escondido no vídeo. Achou? / 🚀 Quer ver a SUA pergunta virar vídeo? Escreve "E se..." nos comentários. / 👉 Inscreva-se, quem sabe alguém puxa o Zé na volta. / Animação e narração feitas com IA. / #ciência #curiosidades #espaço #física #planetaterra (cada barra é uma quebra de linha)
-  - Fontes para a descrição: https://arxiv.org/abs/1308.1342 (38 min), https://www.scientificamerican.com/article/would-you-fall-all-the-wa/ (7.900 m/s no centro), https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/ (12 km e 180 °C), https://www.esrf.fr/news/general/Earth-Center-Hotter (6.000 °C), https://bigthink.com/starts-with-a-bang/could-we-create-a-bottomless-pit-on-earth/ (parede e polo a polo), https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/ (ar grosso feito sopa)
+(nenhum)
 
 ## Fora do YouTube e do TikTok
 
 Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser usados depois, enquanto o arquivo existir (7 dias).
 
 - 07 Dá pra voar de avião em outros planetas? (23/12/2026, horário das 8:50). Arquivo `videos/ze_orbita_07_aviao_em_outros_planetas.mp4`. Fontes para a descrição do YouTube: https://journals.le.ac.uk/index.php/pst/article/view/3296 (velocidade para decolar: 81 m/s na Terra, 340 em Marte, 10 em Vênus), https://what-if.xkcd.com/30/ (motor sem oxigênio, Titã), https://science.nasa.gov/venus/venus-facts/ (467 °C, derrete chumbo), https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe (58 min de dados e pressão), https://authors.library.caltech.edu/36515 (vento de 170 m/s, cerca de 612 km/h), https://www.planetary.org/space-missions/dragonfly (Titã: ar 4 vezes mais denso, 1/7 da gravidade, voar com asas nos braços)
+- 08 E se a Lua sumisse? (23/12/2026, horário das 11:50): fora só do YouTube, que recebeu o vídeo 06. Arquivo `videos/ze_orbita_08_e_se_a_lua_sumisse.mp4`. Fontes para a descrição do YouTube: https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon (maré em 1/3; Lua cheia quase 2 mil vezes mais brilhante que Vênus), https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html (Sol: cerca de metade da força de maré da Lua), https://news.galveston.tamu.edu/2026/04/08/from-the-sea-of-tranquility-to-galveston-bay-artemis-ii-highlights-the-moons-role-in-sea-turtle-survival/ (tartarugas), https://ntrs.nasa.gov/citations/20140011208 (inclinação da Terra sem Lua), https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/ (3,8 cm por ano), https://earthsky.org/tonight/wayward-moon-receding-from-earth/ (ritmo da unha)
 
 ## Publicados
 
@@ -130,8 +127,9 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 22/12/2026 11:14 | 03 E se um buraco negro passasse perto da Terra? | 72 s | IG 18112380986338741 | FB 1574605759061146_122099157645594318 (vídeo 978149491895979) | YT rB8M9xp6PPs (Buffer 6b2a85c2a250282f1de5567d) | TikTok Buffer 6b2a85b8eaf37000899a4bb1 | Convite: "Segue o Zé, que a Nina já achou outro desastre!" | Patinho: girando em volta do buraco negro, na cena do ralo (cerca de 41 s)
 - 22/12/2026 14:28 | 04 E se você fritasse um ovo em cada planeta? | 73 s | IG 18625889080064781 | FB 1574605759061146_122099302905594318 (vídeo 2147179655971943) | YT EWSw-hECcuo (Metricool 480910028) | TikTok Buffer 6b2ab3426fe4b730c8e5f618 | Convite: "Ó, me segue, tá? Amanhã eu queimo outra coisa!" | Patinho: em cima da pedra, na cena de Marte (cerca de 24 s)
 - 22/12/2026 18:14 | 05 E se todos os humanos sumissem hoje? | 70 s | IG 18103379543673055 | FB 1574605759061146_122099476767594318 (vídeo 1704398637764443) | YT FJyRV_8VZvQ (Zapier) | TikTok Buffer 6b2ae833a7f3c1758590f080 | Convite: "Ó, segue o Zé, vai! Sozinho eu não me viro!" | Patinho: boiando no metrô alagado (cerca de 16 a 21 s)
-- 22/12/2026 21:07 | 06 E se você caísse num buraco que atravessa a Terra? | 73 s | IG 17982085208933824 | FB 1574605759061146_122099574591594318 (vídeo 1466018675513843) | YT pendente | TikTok Buffer 6b2b10c7a7f3c17585a24aff | Convite: "Gente, me segue aí! Quem sabe alguém me puxa na volta!" | Patinho: caindo ao lado do Zé, à direita, na cena em que ele relaxa (cerca de 10,5 a 12,5 s)
+- 22/12/2026 21:07 | 06 E se você caísse num buraco que atravessa a Terra? | 73 s | IG 17982085208933824 | FB 1574605759061146_122099574591594318 (vídeo 1466018675513843) | YT eBuN-32BpWA (Windsor, publicado em 23/12/2026 11:12) | TikTok Buffer 6b2b10c7a7f3c17585a24aff | Convite: "Gente, me segue aí! Quem sabe alguém me puxa na volta!" | Patinho: caindo ao lado do Zé, à direita, na cena em que ele relaxa (cerca de 10,5 a 12,5 s)
 - 23/12/2026 08:15 | 07 Dá pra voar de avião em outros planetas? | 74 s | IG 17930799783199225 | FB 1574605759061146_122099992641594318 (vídeo 3345803645618778) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, que eu ainda não aprendi a pousar!" | Patinho: numa nuvem à esquerda do Zé, quando ele chega a Júpiter (cerca de 34 a 36 s)
+- 23/12/2026 11:11 | 08 E se a Lua sumisse? | 75 s | IG 18165208963511936 | FB 1574605759061146_122100118155594318 (vídeo 1717879099848059) | YT fora, por causa do teste de entrega | TikTok Buffer 6b2bd699ff3a78fdea533ec1 | Convite: "Me segue, vai! Alguém tem que me ajudar com essa corda!" | Patinho: na fila das tartarugas, à esquerda do Zé (cerca de 16 a 21 s)
 
 ## Aprendizados
 
@@ -182,3 +180,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Medição do teste, 23/12/2026 às 08:17. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4 e vídeo 5 com 0 (14 h no ar). Canal com 13 inscritos (14 em 22/12). TikTok (Windsor, 07:30): os 6 vídeos somam 6 views, de 0 a 2 cada.
 - Instagram em 23/12/2026 às 07:30: vídeo 1 com 140 views, vídeo 2 com 1.509, vídeo 3 com 348, vídeo 4 com 380, vídeo 5 com 114 e vídeo 6 com 263.
 - Facebook, 23/12/2026 às 08:18: vídeos 1 a 6 com 206 a 244 reproduções cada. Usar os campos `blue_reels_play_count` e `fb_reels_total_plays` do Windsor; `post_video_views` volta sempre 0 para reels e não indica falha.
+- 23/12/2026: `gerador/v8` tem praia completa (areia, mar com ondas e espuma, palmeiras, castelo) com 6 climas por paleta (`luar`, `breu`, `manha`, `neve`, `seca`, `esp`) e mistura entre elas (`mc`), Lua com crateras que some e volta, controle remoto, filhotes de tartaruga, barco, régua da maré, globo com eixo, Terra e Lua lado a lado, laço e corda. Trilhas novas: `calipso`, `furtivo` e `orbita`.
+- Maré e onda não são a mesma coisa: onda vem do vento, e continuaria existindo sem a Lua. Se alguém comentar isso, a pessoa está certa.
+- Inclinação da Terra sem Lua: o estudo de 1993 fala em 0 a 85 graus; cálculos mais novos (Lissauer, 2012 em diante) dão variação menor, de 20 a 25 graus de faixa. O vídeo diz só "balançaria bem mais", sem número.
+- A geração do v8 levou cerca de 9 minutos em dois processos, e juntar as partes levou 4 minutos. O vídeo ficou pronto às 10:49 e, com a espera máxima de 20 minutos, saiu às 11:11.
+- Comentários de 23/12/2026 (até 11:13): 1 novo no Instagram (vídeo 7), elogio respondido. Nenhum pedido. O número de comentários de cada post (`media_comments_count`) atualiza antes do texto; para ler o texto novo, pedir só a data do post em `date_from` e `date_to`.
+- Medição do teste, 23/12/2026 às 11:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 0 (recém-enviado). Canal com 13 inscritos. TikTok (Windsor, 10:27): os 6 vídeos somam 6 views, de 0 a 2 cada.
+- Instagram em 23/12/2026: às 10:27, vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 411, vídeo 4 com 440 e vídeo 5 com 117; às 11:13, vídeo 6 com 281 e vídeo 7 com 992 (3 h no ar, melhor começo desde o vídeo 2). Facebook às 11:13: vídeos 1 a 6 com 197 a 231 reproduções e vídeo 7 com 113.
