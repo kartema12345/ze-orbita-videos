@@ -60,7 +60,17 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
 ## Monetização no YouTube (regra lida em 23/12/2026)
 
 - https://support.google.com/youtube/answer/72851 : 1.000 inscritos e mais 4.000 horas em 12 meses, ou 10 milhões de views de Shorts em 90 dias. Horas vistas no feed de Shorts não contam para as 4.000. Há mudança anunciada para 01/02/2027: reler a página depois dessa data.
-- Conta: 10 milhões em 90 dias são cerca de 111 mil views por dia. Vídeo longo (8 minutos ou mais) parece o caminho mais realista. Proposta feita ao dono: testar 1 longo por semana. Só começar se ele aprovar.
+- Conta: 10 milhões em 90 dias são cerca de 111 mil views por dia. Vídeo longo (8 minutos ou mais) parece o caminho mais realista. Aprovado pelo dono em 23/12/2026: ver "Vídeo longo semanal".
+
+## Vídeo longo semanal (aprovado pelo dono em 23/12/2026)
+
+- 1 por semana, só no YouTube, com 8 minutos ou mais, na horizontal (16:9), com Zé e Nina. Os curtos continuam.
+- O roteiro e a produção podem começar já, em etapas, depois que o vídeo do horário for publicado. O longo nunca atrasa nem substitui o curto.
+- Publicar o primeiro só depois de 29/12/2026, para não misturar com o teste de entrega. Conta como um dos envios do dia no YouTube.
+- Tema sugerido do primeiro: um dia tentando sobreviver em cada planeta, com cenas novas. Não colar curtos já publicados: o YouTube não monetiza conteúdo repetido.
+- Roteiro em 4 fases: gancho no primeiro minuto, preparação, núcleo com reviravolta e mini ganchos, e final com fato inesperado.
+- Resolver antes: enquadramento horizontal no gerador e envio do arquivo (o GitHub recusa arquivos acima de 100 MB; não testar caminho pago).
+- Medir: tempo médio assistido, horas somadas e inscritos ganhos, contra os curtos da mesma semana. Avaliar com o dono depois de 4 vídeos.
 
 ## Pergunta boa
 
