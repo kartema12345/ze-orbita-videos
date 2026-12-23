@@ -1,0 +1,41 @@
+# Monzy: vídeos diários no canal FhaaB Gamer
+
+Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
+
+## Regras do dono (23/12/2026)
+
+- 1 vídeo por dia sobre o Monzy, no YouTube, canal FhaaB Gamer: Windsor `youtube`, conta 254098, canal UCi8CZ6fV7Ei6evgk2FBpruQ. Nunca usar a conta 243498 (Zé Órbita).
+- Explicar bem e pôr o link. Deixar claro, na fala e na tela, que nestes primeiros meses o mensal está em promoção por R$ 4,90. Não inventar data de fim nem preço futuro.
+- Link: https://monzy-app.pages.dev na primeira linha da descrição.
+- O dono quer o link em comentário fixado. As ferramentas daqui não criam comentário novo nem fixam: deixar o texto pronto no resumo para ele colar e fixar. Não comentar pela conta do Zé Órbita.
+
+## Formato
+
+- Horizontal, 1920x1080, 60 a 120 s. Não usar vídeo vertical: o YouTube deixa links de Shorts sem clique (https://support.google.com/youtube/answer/13748639).
+- Um assunto por dia, com um problema do jogador na abertura e uma pergunta no final. Não repetir roteiro.
+- Partir de `monzy/v1` (voz.py, main.js, render.py, capa.js, capa.py). Servidor local na porta 8798, dentro da pasta da versão.
+- Usar gravações de tela reais assim que o dono mandar. Até lá, escrever "telas ilustrativas" e usar bichinhos inventados.
+
+## O que pode e o que não pode
+
+- Só falar de recurso que já está na versão pública (https://github.com/kartema12345/monzy-atualizacoes/releases) e confirmado na memória ou no site.
+- Falar em 4 contas, nunca em "várias" ou "ilimitadas". Sem personagens de Pokémon, sem promessa de ganho, sem depoimento, número de usuários ou vaga inventados.
+- Não divulgar o farming de pontos da Twitch e da Kick: simular audiência é o tipo de coisa que essas plataformas combatem.
+- Não divulgar o up automático (Auto) até o dono confirmar que leu os Termos do PokeIdle.io e que é permitido.
+- Avisar no vídeo ou na descrição que é um projeto independente, não oficial.
+- Fatos de preço: grátis, 1 conta; mensal R$ 4,90, 4 contas, 30 dias, sem renovação automática; vitalício R$ 99,90. Conferir o site antes de cada vídeo.
+
+## Fila
+
+1. Quanto vale o seu shiny? Como usar o Precificador (Pro)
+2. Passo a passo: avisos de shiny no Ajudante do Mercado
+3. Começando no PokeIdle: o que fazer nos primeiros níveis (dicas do dono)
+4. Por que focar a conta principal em XP e usar as outras para shiny
+5. Como escolher onde caçar com o Avaliador de Hunts
+6. Como instalar o Monzy com segurança e o que é o aviso do Windows
+7. Indique um amigo e ganhe 5 dias de Pro: como funciona
+
+## Publicados
+
+## Comentários respondidos (ids)
+
