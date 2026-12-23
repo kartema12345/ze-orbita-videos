@@ -40,3 +40,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v6/` gera o vídeo 6, "E se você caísse num buraco que atravessa a Terra?" (73 s). Mesmos comandos, trocando `v1` por `v6`; `v6/capa.py` gera a capa e `v6/chk.py` confere as cenas.
 
 `gerador/v7/` gera o vídeo 7, "Dá pra voar de avião em outros planetas?" (74 s). Mesmos comandos, trocando `v1` por `v7`; `v7/capa.py` gera a capa e `v7/chk.py` confere as cenas.
+
+`gerador/v8/` gera o vídeo 8, "E se a Lua sumisse?" (75 s). Mesmos comandos, trocando `v1` por `v8`; `v8/capa.py` gera a capa e `v8/chk.py` confere as cenas.
