@@ -1,0 +1,3 @@
+# junta as partes com o som e recomprime para ficar abaixo de 50 MB (rodar dentro de gerador/). c.mp4 substitui os quadros 333 a 430 de a.mp4
+ffmpeg -y -v error -i v9/mix.wav -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=44100,alimiter=limit=0.74:level=0" -c:a aac -b:a 192k v9/a.m4a
+ffmpeg -y -v error -i v9/a.mp4 -i v9/c.mp4 -i v9/b.mp4 -i v9/a.m4a -filter_complex "[0:v]split[p][q];[p]trim=end_frame=333,setpts=PTS-STARTPTS[x];[q]trim=start_frame=430,setpts=PTS-STARTPTS[y];[x][1:v][y][2:v]concat=n=4:v=1,fps=24[v]" -map "[v]" -map 3:a -c:v libx264 -preset medium -b:v 4500k -maxrate 7000k -bufsize 12000k -pix_fmt yuv420p -c:a copy -movflags +faststart ../videos/ze_orbita_09_e_se_a_terra_parasse_de_girar.mp4

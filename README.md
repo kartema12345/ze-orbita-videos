@@ -42,3 +42,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v7/` gera o vídeo 7, "Dá pra voar de avião em outros planetas?" (74 s). Mesmos comandos, trocando `v1` por `v7`; `v7/capa.py` gera a capa e `v7/chk.py` confere as cenas.
 
 `gerador/v8/` gera o vídeo 8, "E se a Lua sumisse?" (75 s). Mesmos comandos, trocando `v1` por `v8`; `v8/capa.py` gera a capa e `v8/chk.py` confere as cenas.
+
+`gerador/v9/` gera o vídeo 9, "E se a Terra parasse de girar?" (75 s). Mesmos comandos, trocando `v1` por `v9`; `v9/capa.py` gera a capa, `v9/chk.py` confere as cenas e `v9/junta.sh` junta as partes com o som.
