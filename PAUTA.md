@@ -47,6 +47,21 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
   - Gravar cada frase separada, com velocidade e pausa próprias (separador `|` e tabela `SP` em `gerador/v4/voz.py`).
 - Registrar em Publicados a frase usada e comparar seguidores ganhos por vídeo.
 
+## Método de título, gancho e capa (prompts mandados pelo dono em 23/12/2026, adaptados a vídeo de 75 s)
+
+- Título do YouTube: escrever 10 variações (curiosidade, número, alto risco, história, contraste), de 6 a 12 palavras, e escolher uma. O vídeo tem de cumprir o que o título promete. Registrar em Publicados o tipo escolhido, para comparar.
+- Gancho: 0-2 s, o fato mais extremo, já em imagem e igual à capa; 2-8 s, um número ou detalhe que piora; até 20 s, dizer ou mostrar o que ainda vem ("e isso nem é o pior"); perto dos 35-40 s, um segundo gancho com contradição ou pergunta aberta.
+- Final: fechar com um fato inesperado ou mudança de olhar antes do convite. Nada de resumo.
+- Capa: até 4 palavras fortes, uma emoção só, 2 ou 3 cores dominantes, um elemento principal. Pensar em 2 versões e registrar qual hipótese foi usada.
+- Concorrente: ao pesquisar o nicho, anotar padrão de título, capa e duração dos 10 vídeos mais vistos e a lacuna que o público pede nos comentários. Aproveitar a lacuna, nunca o roteiro.
+- Série recorrente: "em cada planeta" é a candidata a série de 50+ episódios.
+- Não usar ao pé da letra: estrutura de 9 a 12 minutos (é para vídeo longo) e calendário fixo de 30 dias (as métricas e os pedidos do público mandam na fila).
+
+## Monetização no YouTube (regra lida em 23/12/2026)
+
+- https://support.google.com/youtube/answer/72851 : 1.000 inscritos e mais 4.000 horas em 12 meses, ou 10 milhões de views de Shorts em 90 dias. Horas vistas no feed de Shorts não contam para as 4.000. Há mudança anunciada para 01/02/2027: reler a página depois dessa data.
+- Conta: 10 milhões em 90 dias são cerca de 111 mil views por dia. Vídeo longo (8 minutos ou mais) parece o caminho mais realista. Proposta feita ao dono: testar 1 longo por semana. Só começar se ele aprovar.
+
 ## Pergunta boa
 
 Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, espaço, corpo, Terra) e não repete vídeo recente. Recusar: perigo que alguém possa imitar, violência, sexo, política, religião, pessoa real, personagem ou marca de terceiros, saúde individual.
@@ -95,13 +110,12 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se a Terra parasse de girar? (roteiro no kit, alongar) [sugestão: 14:50 de 23/12, só Instagram e Facebook]
-2. Como chove em cada planeta? [sugestão: 18:50 de 23/12, nas quatro redes; o formato "em cada planeta" é o que mais rende]
+1. Como chove em cada planeta? [sugestão: 18:50 de 23/12, nas quatro redes; o formato "em cada planeta" é o que mais rende. Título a testar no YouTube, se o fato for confirmado: "Em qual planeta a chuva NUNCA chega ao chão?"]
+2. E se você passasse um dia em cada planeta? (quanto dura o dia; subiu na fila por ser "em cada planeta")
 3. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
 4. E se o asteroide dos dinossauros caísse hoje?
-5. E se você passasse um dia em cada planeta? (quanto dura o dia)
-6. E se você caísse num buraco negro? (roteiro no kit, alongar)
-7. E se o sistema solar nunca tivesse existido?
+5. E se você caísse num buraco negro? (roteiro no kit, alongar)
+6. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -120,6 +134,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 07 Dá pra voar de avião em outros planetas? (23/12/2026, horário das 8:50). Arquivo `videos/ze_orbita_07_aviao_em_outros_planetas.mp4`. Fontes para a descrição do YouTube: https://journals.le.ac.uk/index.php/pst/article/view/3296 (velocidade para decolar: 81 m/s na Terra, 340 em Marte, 10 em Vênus), https://what-if.xkcd.com/30/ (motor sem oxigênio, Titã), https://science.nasa.gov/venus/venus-facts/ (467 °C, derrete chumbo), https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe (58 min de dados e pressão), https://authors.library.caltech.edu/36515 (vento de 170 m/s, cerca de 612 km/h), https://www.planetary.org/space-missions/dragonfly (Titã: ar 4 vezes mais denso, 1/7 da gravidade, voar com asas nos braços)
 - 08 E se a Lua sumisse? (23/12/2026, horário das 11:50): fora só do YouTube, que recebeu o vídeo 06. Arquivo `videos/ze_orbita_08_e_se_a_lua_sumisse.mp4`. Fontes para a descrição do YouTube: https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon (maré em 1/3; Lua cheia quase 2 mil vezes mais brilhante que Vênus), https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html (Sol: cerca de metade da força de maré da Lua), https://news.galveston.tamu.edu/2026/04/08/from-the-sea-of-tranquility-to-galveston-bay-artemis-ii-highlights-the-moons-role-in-sea-turtle-survival/ (tartarugas), https://ntrs.nasa.gov/citations/20140011208 (inclinação da Terra sem Lua), https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/ (3,8 cm por ano), https://earthsky.org/tonight/wayward-moon-receding-from-earth/ (ritmo da unha)
 
+- 09 E se a Terra parasse de girar? (23/12/2026, horário das 14:50). Arquivo `videos/ze_orbita_09_e_se_a_terra_parasse_de_girar.mp4`. Fontes para a descrição do YouTube: https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/ (1.668 km/h no Equador, ar e água continuam, ventos), https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen (só fica o que está preso na rocha; meio ano de dia e meio de noite), https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning (barriga de água de 8 km, mar nos polos, Canadá, Europa e Rússia cobertos), https://www.utoronto.ca/news/astrophysicists-reveal-why-earths-day-was-constant-over-billion-years (1,7 milésimo de segundo por século), https://newatlas.com/science/dinosaurs-shorter-days-longer-years-fossil-shells (dia de 23,5 h há 70 milhões de anos)
+
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
@@ -130,6 +146,7 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 22/12/2026 21:07 | 06 E se você caísse num buraco que atravessa a Terra? | 73 s | IG 17982085208933824 | FB 1574605759061146_122099574591594318 (vídeo 1466018675513843) | YT eBuN-32BpWA (Windsor, publicado em 23/12/2026 11:12) | TikTok Buffer 6b2b10c7a7f3c17585a24aff | Convite: "Gente, me segue aí! Quem sabe alguém me puxa na volta!" | Patinho: caindo ao lado do Zé, à direita, na cena em que ele relaxa (cerca de 10,5 a 12,5 s)
 - 23/12/2026 08:15 | 07 Dá pra voar de avião em outros planetas? | 74 s | IG 17930799783199225 | FB 1574605759061146_122099992641594318 (vídeo 3345803645618778) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, que eu ainda não aprendi a pousar!" | Patinho: numa nuvem à esquerda do Zé, quando ele chega a Júpiter (cerca de 34 a 36 s)
 - 23/12/2026 11:11 | 08 E se a Lua sumisse? | 75 s | IG 18165208963511936 | FB 1574605759061146_122100118155594318 (vídeo 1717879099848059) | YT fora, por causa do teste de entrega | TikTok Buffer 6b2bd699ff3a78fdea533ec1 | Convite: "Me segue, vai! Alguém tem que me ajudar com essa corda!" | Patinho: na fila das tartarugas, à esquerda do Zé (cerca de 16 a 21 s)
+- 23/12/2026 14:13 | 09 E se a Terra parasse de girar? | 75 s | IG 17967666177080575 | FB 1574605759061146_122100237765594318 (vídeo 1593235602837172) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Me segue agora, vai, que eu não posso parar pra pedir de novo!" | Patinho: no fundo do mar, entre os corais, à esquerda do Zé (cerca de 35 a 37 s)
 
 ## Aprendizados
 
@@ -187,3 +204,11 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Comentários de 23/12/2026 (até 11:13): 1 novo no Instagram (vídeo 7), elogio respondido. Nenhum pedido. O número de comentários de cada post (`media_comments_count`) atualiza antes do texto; para ler o texto novo, pedir só a data do post em `date_from` e `date_to`.
 - Medição do teste, 23/12/2026 às 11:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 0 (recém-enviado). Canal com 13 inscritos. TikTok (Windsor, 10:27): os 6 vídeos somam 6 views, de 0 a 2 cada.
 - Instagram em 23/12/2026: às 10:27, vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 411, vídeo 4 com 440 e vídeo 5 com 117; às 11:13, vídeo 6 com 281 e vídeo 7 com 992 (3 h no ar, melhor começo desde o vídeo 2). Facebook às 11:13: vídeos 1 a 6 com 197 a 231 reproduções e vídeo 7 com 113.
+- 23/12/2026: `gerador/v9` tem praça do Equador que rola sem fim com casas e árvores que o vento arranca, voo de lado, vaca (com e sem boia), marco de pedra, onda gigante, globo que engorda no Equador e troca o mar de lugar (`eaT`, `seT`), nuvens que giram soltas, fundo do mar seco com navio e corais, cidade alagada, cama com gorro, contador de dias, dinossauro com relógio e corrida em cima da Terra. Trilhas novas: `galope`, `suspense`, `tuba`, `ninar` e `selva`; efeitos `freio` e `mu`.
+- Velocidade no Equador: 1.667 km/h (Esri e Astronomy). A Space.com e o Smithsonian dizem 1.100 milhas por hora (1.770 km/h), número alto demais. Usar "quase 1.700".
+- A geração do v9 levou 12 minutos em dois processos e juntar levou 2 minutos. Dá para refazer só uma cena: gerar os quadros dela em separado e trocar na junção (ver `gerador/v9/junta.sh`).
+- Dois comandos de espera na mesma leva rodam juntos, não em sequência: conferir a hora antes de publicar.
+- Comentários de 23/12/2026 (até 13:30): nenhum novo nas quatro redes.
+- Medição do teste, 23/12/2026 às 14:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.312, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 576 (3 h no ar, enviado pelo Windsor; eram 304 às 13:25). O vídeo 6 já passou da meta de 300 em 6 h. Canal com 13 inscritos. TikTok (13:26): vídeo 8 com 31 views em 2 h, melhor resultado da conta; os outros 6 têm de 0 a 2.
+- Instagram em 23/12/2026 às 13:26: vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 425, vídeo 4 com 492, vídeo 5 com 122, vídeo 6 com 295, vídeo 7 com 1.221 e vídeo 8 com 161 (2 h no ar). Facebook às 13:38: vídeos 1 a 6 com 207 a 245 reproduções, vídeo 7 com 164 e vídeo 8 com 120.
+- Os três vídeos de comparar planetas (2, 4 e 7) são os mais vistos do Instagram: 1.512, 492 e 1.221. Os outros cinco vão de 122 a 425.
