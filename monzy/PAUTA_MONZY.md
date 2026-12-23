@@ -38,9 +38,12 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 ## Prontos sem publicar
 
-- 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | `monzy/monzy_01.mp4`, miniatura `monzy/monzy_01_capa.jpg` | 74 s | tentado pelo Windsor em 23/12/2026 às 16:52: recusado pelo limite diário. Descrição pronta em `monzy/monzy_01_descricao.txt`.
+(nenhum)
 
 ## Publicados
+
+- 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1`
+- 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12/2026
 
 ## Comentários respondidos (ids)
 
