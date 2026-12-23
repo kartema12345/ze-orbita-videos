@@ -79,16 +79,15 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se você caísse num buraco que atravessa a Terra? (roteiro no kit, alongar)
-2. Dá pra andar de avião em outros planetas?
-3. E se a Lua sumisse?
-4. E se a Terra parasse de girar? (roteiro no kit, alongar)
-5. Como chove em cada planeta?
-6. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-7. E se você caísse num buraco negro? (roteiro no kit, alongar)
-8. E se o asteroide dos dinossauros caísse hoje?
-9. E se você passasse um dia em cada planeta? (quanto dura o dia)
-10. E se o sistema solar nunca tivesse existido?
+1. Dá pra andar de avião em outros planetas?
+2. E se a Lua sumisse?
+3. E se a Terra parasse de girar? (roteiro no kit, alongar)
+4. Como chove em cada planeta?
+5. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+6. E se você caísse num buraco negro? (roteiro no kit, alongar)
+7. E se o asteroide dos dinossauros caísse hoje?
+8. E se você passasse um dia em cada planeta? (quanto dura o dia)
+9. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -98,7 +97,10 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
 ## Pendentes YouTube
 
-(nenhum)
+- 06 E se você caísse num buraco que atravessa a Terra? (produzido em 22/12/2026; nas outras redes já saiu). Publicar primeiro em 23/12/2026, antes do vídeo novo. Arquivo `videos/ze_orbita_06_buraco_que_atravessa_a_terra.mp4`, capa `videos/ze_orbita_06_capa.jpg`.
+  - Título: E se você caísse num BURACO que atravessa a Terra? 🕳️ #shorts
+  - Descrição: ❓ Pergunta do dia: e se você caísse num buraco que atravessa a Terra? Seriam quase 13 mil km de queda, com uns 6.000 °C no centro. Sem ar, os cálculos indicam que você sairia do outro lado em 38 minutos. E aí cairia tudo de novo. / Se furasse o chão da sua casa, você ia querer sair onde? Me conta! / 🦆 Tem um patinho escondido no vídeo. Achou? / 🚀 Quer ver a SUA pergunta virar vídeo? Escreve "E se..." nos comentários. / 👉 Inscreva-se, quem sabe alguém puxa o Zé na volta. / Animação e narração feitas com IA. / #ciência #curiosidades #espaço #física #planetaterra (cada barra é uma quebra de linha)
+  - Fontes para a descrição: https://arxiv.org/abs/1308.1342 (38 min), https://www.scientificamerican.com/article/would-you-fall-all-the-wa/ (7.900 m/s no centro), https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/ (12 km e 180 °C), https://www.esrf.fr/news/general/Earth-Center-Hotter (6.000 °C), https://bigthink.com/starts-with-a-bang/could-we-create-a-bottomless-pit-on-earth/ (parede e polo a polo), https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/ (ar grosso feito sopa)
 
 ## Publicados
 
@@ -107,6 +109,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - 22/12/2026 11:14 | 03 E se um buraco negro passasse perto da Terra? | 72 s | IG 18112380986338741 | FB 1574605759061146_122099157645594318 (vídeo 978149491895979) | YT rB8M9xp6PPs (Buffer 6b2a85c2a250282f1de5567d) | TikTok Buffer 6b2a85b8eaf37000899a4bb1 | Convite: "Segue o Zé, que a Nina já achou outro desastre!" | Patinho: girando em volta do buraco negro, na cena do ralo (cerca de 41 s)
 - 22/12/2026 14:28 | 04 E se você fritasse um ovo em cada planeta? | 73 s | IG 18625889080064781 | FB 1574605759061146_122099302905594318 (vídeo 2147179655971943) | YT EWSw-hECcuo (Metricool 480910028) | TikTok Buffer 6b2ab3426fe4b730c8e5f618 | Convite: "Ó, me segue, tá? Amanhã eu queimo outra coisa!" | Patinho: em cima da pedra, na cena de Marte (cerca de 24 s)
 - 22/12/2026 18:14 | 05 E se todos os humanos sumissem hoje? | 70 s | IG 18103379543673055 | FB 1574605759061146_122099476767594318 (vídeo 1704398637764443) | YT FJyRV_8VZvQ (Zapier) | TikTok Buffer 6b2ae833a7f3c1758590f080 | Convite: "Ó, segue o Zé, vai! Sozinho eu não me viro!" | Patinho: boiando no metrô alagado (cerca de 16 a 21 s)
+- 22/12/2026 21:07 | 06 E se você caísse num buraco que atravessa a Terra? | 73 s | IG 17982085208933824 | FB 1574605759061146_122099574591594318 (vídeo 1466018675513843) | YT pendente | TikTok Buffer 6b2b10c7a7f3c17585a24aff | Convite: "Gente, me segue aí! Quem sabe alguém me puxa na volta!" | Patinho: caindo ao lado do Zé, à direita, na cena em que ele relaxa (cerca de 10,5 a 12,5 s)
 
 ## Aprendizados
 
@@ -140,3 +143,9 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - Números de 22/12/2026 às 18:17, YouTube: vídeo 1 com 1.282 views, vídeo 2 com 1.284, vídeo 3 com 1.093 e vídeo 4 com 0 (3h40 no ar, público e processado, sem restrição visível na API; foi enviado pelo Metricool). Acompanhar. Canal com 14 inscritos.
 - Números do Instagram em 22/12/2026 (cerca de 17:30): vídeo 1 com 139 views, vídeo 2 com 1.501, vídeo 3 com 276 e vídeo 4 com 225 (3 h no ar).
 - Rotas do YouTube em 22/12/2026: as quatro já foram usadas (Windsor, Buffer, Metricool e Zapier). O vídeo das 21:50 fica em "Pendentes YouTube" e sai primeiro em 23/12.
+- 22/12/2026: `gerador/v6` tem poço de rocha que rola sem fim com 6 aparências (`wells`: terra com raízes e ossos, crosta com cristais, quente, manto, núcleo, gelo), Terra cortada com camadas e túnel (`globo`), chão com furo (`holeG`), quintal com cerca e casa, Polo Sul com bandeiras, Polo Norte com aurora, termômetro, contador grande (`big`) e estrelas de batida. Trilha nova com escala que só desce (`queda`).
+- A geração do v6 levou cerca de 9 minutos em dois processos. O vídeo ficou pronto às 20:45 e, com a espera máxima de 20 minutos, saiu às 21:07.
+- Temperatura no fundo do poço de Kola: a Scientific American diz 180 °C e o Guinness diz 210 °C. O vídeo usa "chega a 180".
+- Comentários de 22/12/2026 (noite, até 21:05): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 10 h, TikTok de cerca de 3 h.
+- Números de 22/12/2026 às 20:25, YouTube: vídeo 1 com 1.329 views, vídeo 2 com 1.289, vídeo 3 com 1.109, vídeo 4 com 0 (6 h no ar) e vídeo 5 com 0 (2 h no ar). Os vídeos 4 e 5 estão públicos e processados, sem restrição visível na API. Causa desconhecida: conferir no YouTube Studio.
+- Instagram em 22/12/2026 às 20:25: vídeo 1 com 139 views, vídeo 2 com 1.505 e 53 curtidas, vídeo 3 com 291, vídeo 4 com 274 e vídeo 5 com 112.
