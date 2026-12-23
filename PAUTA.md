@@ -95,15 +95,14 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. Dá pra andar de avião em outros planetas?
-2. E se a Lua sumisse?
-3. E se a Terra parasse de girar? (roteiro no kit, alongar)
-4. Como chove em cada planeta?
-5. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-6. E se você caísse num buraco negro? (roteiro no kit, alongar)
-7. E se o asteroide dos dinossauros caísse hoje?
-8. E se você passasse um dia em cada planeta? (quanto dura o dia)
-9. E se o sistema solar nunca tivesse existido?
+1. E se a Lua sumisse?
+2. E se a Terra parasse de girar? (roteiro no kit, alongar)
+3. Como chove em cada planeta?
+4. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+5. E se você caísse num buraco negro? (roteiro no kit, alongar)
+6. E se o asteroide dos dinossauros caísse hoje?
+7. E se você passasse um dia em cada planeta? (quanto dura o dia)
+8. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -122,7 +121,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
 Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser usados depois, enquanto o arquivo existir (7 dias).
 
-(nenhum)
+- 07 Dá pra voar de avião em outros planetas? (23/12/2026, horário das 8:50). Arquivo `videos/ze_orbita_07_aviao_em_outros_planetas.mp4`. Fontes para a descrição do YouTube: https://journals.le.ac.uk/index.php/pst/article/view/3296 (velocidade para decolar: 81 m/s na Terra, 340 em Marte, 10 em Vênus), https://what-if.xkcd.com/30/ (motor sem oxigênio, Titã), https://science.nasa.gov/venus/venus-facts/ (467 °C, derrete chumbo), https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe (58 min de dados e pressão), https://authors.library.caltech.edu/36515 (vento de 170 m/s, cerca de 612 km/h), https://www.planetary.org/space-missions/dragonfly (Titã: ar 4 vezes mais denso, 1/7 da gravidade, voar com asas nos braços)
 
 ## Publicados
 
@@ -132,6 +131,7 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 22/12/2026 14:28 | 04 E se você fritasse um ovo em cada planeta? | 73 s | IG 18625889080064781 | FB 1574605759061146_122099302905594318 (vídeo 2147179655971943) | YT EWSw-hECcuo (Metricool 480910028) | TikTok Buffer 6b2ab3426fe4b730c8e5f618 | Convite: "Ó, me segue, tá? Amanhã eu queimo outra coisa!" | Patinho: em cima da pedra, na cena de Marte (cerca de 24 s)
 - 22/12/2026 18:14 | 05 E se todos os humanos sumissem hoje? | 70 s | IG 18103379543673055 | FB 1574605759061146_122099476767594318 (vídeo 1704398637764443) | YT FJyRV_8VZvQ (Zapier) | TikTok Buffer 6b2ae833a7f3c1758590f080 | Convite: "Ó, segue o Zé, vai! Sozinho eu não me viro!" | Patinho: boiando no metrô alagado (cerca de 16 a 21 s)
 - 22/12/2026 21:07 | 06 E se você caísse num buraco que atravessa a Terra? | 73 s | IG 17982085208933824 | FB 1574605759061146_122099574591594318 (vídeo 1466018675513843) | YT pendente | TikTok Buffer 6b2b10c7a7f3c17585a24aff | Convite: "Gente, me segue aí! Quem sabe alguém me puxa na volta!" | Patinho: caindo ao lado do Zé, à direita, na cena em que ele relaxa (cerca de 10,5 a 12,5 s)
+- 23/12/2026 08:15 | 07 Dá pra voar de avião em outros planetas? | 74 s | IG 17930799783199225 | FB 1574605759061146_122099992641594318 (vídeo 3345803645618778) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, que eu ainda não aprendi a pousar!" | Patinho: numa nuvem à esquerda do Zé, quando ele chega a Júpiter (cerca de 34 a 36 s)
 
 ## Aprendizados
 
@@ -175,3 +175,9 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - A falha de Shorts com 0 views reconhecida pelo YouTube em 21/12 já aparecia como resolvida na manhã de 22/12, antes dos vídeos 4 e 5. Não usar como explicação.
 - O limite de 1 envio por serviço por dia no YouTube é regra desta pauta. Não foi confirmado como bloqueio dos serviços.
 - As views zeradas no TikTok existiam desde o primeiro vídeo e não foram avisadas. Conferir as quatro redes em cada execução e avisar quando uma ficar em 0.
+- 23/12/2026: `gerador/v7` tem avião de hélice com cabine (`AV`, `PM`), asas de penas nos braços (`wings`), terreno que rola sem fim com pista (`road`, `pista`), penhasco, Vênus com vulcões, nuvens de Júpiter com vento, sonda Galileo com paraquedas, lagos de Titã, velocímetro na tela (`gauge`) e avião que encolhe. Trilhas novas: `marcha`, `forno`, `gas` e `valsa`.
+- Vento de Júpiter: a página da Nasa sobre a sonda Galileo diz 640 metros por segundo, mas o estudo na Nature (1997) mediu cerca de 170 m/s (612 km/h) e o Space.com cita 640 km/h. Parece troca de unidade na página da Nasa. Usar "mais de 600 km/h". Conferir unidades em duas fontes.
+- A geração do v7 levou cerca de 17 minutos em dois processos. Juntar as partes leva mais de 2 minutos: usar tempo limite maior no comando.
+- Comentários de 23/12/2026 (até 08:17): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 21 h; TikTok sem comentários.
+- Medição do teste, 23/12/2026 às 08:17. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4 e vídeo 5 com 0 (14 h no ar). Canal com 13 inscritos (14 em 22/12). TikTok (Windsor, 07:30): os 6 vídeos somam 6 views, de 0 a 2 cada.
+- Instagram em 23/12/2026 às 07:30: vídeo 1 com 140 views, vídeo 2 com 1.509, vídeo 3 com 348, vídeo 4 com 380, vídeo 5 com 114 e vídeo 6 com 263.
