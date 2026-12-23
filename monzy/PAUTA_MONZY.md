@@ -4,7 +4,8 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 ## Regras do dono (23/12/2026)
 
-- 1 vídeo por dia sobre o Monzy, no YouTube, canal FhaaB Gamer: Windsor `youtube`, conta 254098, canal UCi8CZ6fV7Ei6evgk2FBpruQ. Nunca usar a conta 243498 (Zé Órbita).
+- 1 vídeo por dia sobre o Monzy, no YouTube, canal FhaaB Gamer (UCi8CZ6fV7Ei6evgk2FBpruQ). Leitura e comentários: Windsor `youtube`, conta 254098. Nunca usar a conta 243498 (Zé Órbita).
+- ENVIO SÓ PELO BUFFER, no canal do FhaaB Gamer (upload_asset por url, create_post shareNow, youtube, type regularVideo, categoryId 20). O Windsor grátis aceita 1 envio por dia somando todos os canais, e essa vaga é do Zé Órbita (11:50). Se o FhaaB Gamer não estiver em list_channels do Buffer, não enviar por outro caminho: deixar em "Prontos sem publicar", avisar o dono e não produzir outro vídeo enquanto houver um pronto.
 - Explicar bem e pôr o link. Deixar claro, na fala e na tela, que nestes primeiros meses o mensal está em promoção por R$ 4,90. Não inventar data de fim nem preço futuro.
 - Link: https://monzy-app.pages.dev na primeira linha da descrição.
 - O dono quer o link em comentário fixado. As ferramentas daqui não criam comentário novo nem fixam: deixar o texto pronto no resumo para ele colar e fixar. Não comentar pela conta do Zé Órbita.
@@ -34,6 +35,10 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 5. Como escolher onde caçar com o Avaliador de Hunts
 6. Como instalar o Monzy com segurança e o que é o aviso do Windows
 7. Indique um amigo e ganhe 5 dias de Pro: como funciona
+
+## Prontos sem publicar
+
+- 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | `monzy/monzy_01.mp4`, miniatura `monzy/monzy_01_capa.jpg` | 74 s | tentado pelo Windsor em 23/12/2026 às 16:52: recusado pelo limite diário. Descrição pronta em `monzy/monzy_01_descricao.txt`.
 
 ## Publicados
 
