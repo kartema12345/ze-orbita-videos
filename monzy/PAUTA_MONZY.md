@@ -6,6 +6,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 - 1 vídeo por dia sobre o Monzy, no YouTube, canal FhaaB Gamer (UCi8CZ6fV7Ei6evgk2FBpruQ). Leitura e comentários: Windsor `youtube`, conta 254098. Nunca usar a conta 243498 (Zé Órbita).
 - ENVIO SÓ PELO BUFFER, no canal do FhaaB Gamer (upload_asset por url, create_post shareNow, youtube, type regularVideo, categoryId 20). O Windsor grátis aceita 1 envio por dia somando todos os canais, e essa vaga é do Zé Órbita (11:50). Se o FhaaB Gamer não estiver em list_channels do Buffer, não enviar por outro caminho: deixar em "Prontos sem publicar", avisar o dono e não produzir outro vídeo enquanto houver um pronto.
+- Canal no Buffer: 6b2c270801be4a856cce8e24. O Buffer grátis aceita 1 vídeo por canal a cada 24 horas corridas (https://support.buffer.com/articles/daily-posting-limits-kJ0JtpsdvD). A tarefa começa às 16:33; publicar por volta de 17:20 e só depois de completar 24 h do último envio. Em "Limit reached", conferir list_posts antes de repetir: outra execução pode ter publicado.
 - Explicar bem e pôr o link. Deixar claro, na fala e na tela, que nestes primeiros meses o mensal está em promoção por R$ 4,90. Não inventar data de fim nem preço futuro.
 - Link: https://monzy-app.pages.dev na primeira linha da descrição.
 - O dono quer o link em comentário fixado. As ferramentas daqui não criam comentário novo nem fixam: deixar o texto pronto no resumo para ele colar e fixar. Não comentar pela conta do Zé Órbita.
