@@ -120,12 +120,14 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. Como chove em cada planeta? [sugestão: 18:50 de 23/12, nas quatro redes; o formato "em cada planeta" é o que mais rende. Título a testar no YouTube, se o fato for confirmado: "Em qual planeta a chuva NUNCA chega ao chão?"]
-2. E se você passasse um dia em cada planeta? (quanto dura o dia; subiu na fila por ser "em cada planeta")
-3. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-4. E se o asteroide dos dinossauros caísse hoje?
+1. E se você passasse um dia em cada planeta? (quanto dura o dia; o formato "em cada planeta" é o que mais rende)
+2. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+3. E se o asteroide dos dinossauros caísse hoje?
+4. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
 5. E se você caísse num buraco negro? (roteiro no kit, alongar)
-6. E se o sistema solar nunca tivesse existido?
+6. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+7. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado)
+8. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -157,6 +159,7 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 23/12/2026 08:15 | 07 Dá pra voar de avião em outros planetas? | 74 s | IG 17930799783199225 | FB 1574605759061146_122099992641594318 (vídeo 3345803645618778) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, que eu ainda não aprendi a pousar!" | Patinho: numa nuvem à esquerda do Zé, quando ele chega a Júpiter (cerca de 34 a 36 s)
 - 23/12/2026 11:11 | 08 E se a Lua sumisse? | 75 s | IG 18165208963511936 | FB 1574605759061146_122100118155594318 (vídeo 1717879099848059) | YT fora, por causa do teste de entrega | TikTok Buffer 6b2bd699ff3a78fdea533ec1 | Convite: "Me segue, vai! Alguém tem que me ajudar com essa corda!" | Patinho: na fila das tartarugas, à esquerda do Zé (cerca de 16 a 21 s)
 - 23/12/2026 14:13 | 09 E se a Terra parasse de girar? | 75 s | IG 17967666177080575 | FB 1574605759061146_122100237765594318 (vídeo 1593235602837172) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Me segue agora, vai, que eu não posso parar pra pedir de novo!" | Patinho: no fundo do mar, entre os corais, à esquerda do Zé (cerca de 35 a 37 s)
+- 23/12/2026 18:17 | 10 Como chove em cada planeta? | 75 s | IG 18125089550600985 | FB 1574605759061146_122100395595594318 (vídeo 1170805768891752) | YT 8nWuDMXLTyY (Buffer 6b2c3a9f3503cc1080ca91fe), título "Em qual planeta a chuva NUNCA chega ao chão?" (tipo: curiosidade) | TikTok Buffer 6b2c3a940af4bcbb626356ef | Convite: "Ó, me segue aí, vai, que hoje eu só levei chuva!" | Capa: "CHUVA DE ÁCIDO!" com o guarda-chuva furado (hipótese: objeto comum destruído chama mais que o planeta) | Patinho: no lago de Titã, à direita do Zé (cerca de 45 a 53 s)
 
 ## Aprendizados
 
@@ -224,3 +227,12 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Os três vídeos de comparar planetas (2, 4 e 7) são os mais vistos do Instagram: 1.512, 492 e 1.221. Os outros cinco vão de 122 a 425.
 - 23/12/2026: o Windsor grátis aceita 1 envio por dia ao YouTube somando todos os canais da conta (zera à meia-noite do Pacífico, 5:00 de Brasília). Essa vaga é do Zé Órbita das 11:50. O canal FhaaB Gamer (Windsor, conta 254098) é de outro projeto, na pasta `monzy/`: nunca publicar o Zé Órbita nele.
 - 23/12/2026: o Buffer grátis aceita 1 vídeo de YouTube por canal a cada 24 horas corridas. O canal FhaaB Gamer, agora no Buffer, não gasta a vaga do Zé Órbita. Em "Limit reached", conferir list_posts antes de repetir.
+- 23/12/2026: `gerador/v10` tem guarda-chuva que a chuva come (`umM.alphaTest`, de 0 a 0,8, com armação que sobra), sistema de chuva por instâncias (`drops`, `setD`) com ácido, cubos de gelo seco, granizo, cacos de vidro, gotas de metano, diamantes e chuva comum, nuvens que caem ou correm de lado (`nuv`), chão de Vênus com chumbo que derrete (`PB`), balde, raspadinha, fio de cabelo ampliado, planeta azul do vidro, Zé que achata (`crush`) e bosque com poças. Trilhas novas: `pingos`, `tango` e `sinos`.
+- HD 189733 b: a página da Nasa diz 5.400 milhas por hora e "2 km/s", que não batem entre si (8.690 e 7.200 km/h). Usar "mais de sete mil". A chuva de vidro é "possível", não certa.
+- Gota de Titã: a revista Astronomy diz quase 1 cm contra 6 mm na Terra; a AGU diz cerca do dobro; o Space.com diz 3 cm contra 1,1 cm. Usar "quase o dobro".
+- A geração do v10 levou 17 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 17:57 e, com a espera máxima de 20 minutos, saiu às 18:17.
+- `chk.py` e a geração passam do tempo limite se rodarem presos ao comando: usar `setsid nohup ... &` e olhar o registro.
+- Comentários de 23/12/2026 (até 17:36): nenhum novo nas quatro redes.
+- Medição do teste, 23/12/2026 às 17:36. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.314, vídeo 3 com 1.126, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 1.024 (6h20 no ar, passou da meta de 300 em 6 h). Canal com 13 inscritos. TikTok: vídeo 8 com 94 views em 6 h (31 às 13:26); os outros 6 têm de 0 a 2.
+- 23/12/2026 às 18:19. Instagram: vídeo 6 com 307 views, vídeo 7 com 1.251, vídeo 8 com 165 e vídeo 9 com 127. Às 17:36: vídeo 1 com 141, vídeo 2 com 1.514, vídeo 3 com 425, vídeo 4 com 500 e vídeo 5 com 124. Facebook: vídeos 1 a 9 com 205 a 245 reproduções.
+- Pesquisa de 23/12/2026 (YouTube, por views): "em cada planeta" continua dominando (um dia, dormir, pular, correr, pizza, embaixadinha, violão), e "como chove em cada planeta" já existe em canais daqui e de língua espanhola. Os títulos com VOCÊ em maiúsculas e um verbo do dia a dia se repetem.

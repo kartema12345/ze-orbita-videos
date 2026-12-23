@@ -7,3 +7,4 @@ gerador/*/*.log
 gerador/*/*.m4a
 gerador/*/l.txt
 monzy/v*/s[0-9]*.jpg
+gerador/*/s_*.jpg
