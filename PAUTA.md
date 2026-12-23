@@ -28,7 +28,12 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
 - Etapa 2, a partir de 25/12: se os vídeos de 23 e 24/12 passarem de 300 views em 6 h, enviar o das 18:50 de 25/12 pelo Metricool e o das 18:50 de 26/12 pelo Zapier, para saber se a forma de envio é o problema. O das 11:50 continua no Windsor.
 - Se os vídeos de 23 e 24/12 também ficarem perto de 0, baixar o YouTube para 1 por dia (18:50) e avisar o dono.
 - TikTok: se em 24/12 às 21:50 tudo continuar perto de 0, avisar o dono para abrir "Relatar um problema" no app e deixar o texto pronto no relatório.
-- Em 29/12, avisar o dono do resultado e propor o ritmo novo. Até ele responder, manter 2 por dia.
+- Volta a 5 por dia (pedido do dono, 23/12/2026: reduzir para ver se ajuda e depois subir para 5 de novo). Vale para YouTube e TikTok, cada rede no seu ritmo; Instagram e Facebook seguem em 5 e servem de comparação:
+  - Até 29/12: 2 por dia (11:50 e 18:50). Em 29/12, avisar o dono do resultado.
+  - 30/12 a 01/01: 3 por dia (mais 8:50). 02 a 04/01: 4 por dia (mais 14:50). A partir de 05/01: 5 por dia (mais 21:50).
+  - Só subir se, na etapa anterior, pelo menos 3 de cada 4 vídeos passarem na meta. YouTube: 300 views em 6 h. TikTok: 100 views em 24 h, com a maior parte vinda do "Para você".
+  - Se dois vídeos seguidos ficarem abaixo de 20 views em 6 h, descer um degrau, esperar 3 dias e avisar o dono.
+  - Rotas do YouTube: com 3 por dia ou mais, é preciso usar Metricool e Zapier, só se passarem na etapa 2. Há 4 rotas para 5 envios: até resolver isso, o máximo no YouTube é 4 por dia. Não pagar plano; avisar o dono.
 
 ## Convite para seguir (pedido do dono, 22/12/2026)
 
@@ -240,3 +245,5 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Análise das views zeradas, 23/12/2026 às 19:26 (pedida pelo dono). TikTok: vídeos 3 a 6 com 0% de "Para você" (as poucas views vieram do perfil) e 1 e 2 com 0 views; vídeos 8 e 10 com 100% de "Para você" (121 views em 5h15; 18 em 1h08). Todos saíram pelo Buffer, com a mesma marca de IA, então a forma de envio e a marca de IA não explicam sozinhas. A distribuição começou em 23/12, com menos posts por dia e conta de 2 dias; a causa exata não está provada.
 - YouTube, mesma hora: vídeos 1, 2, 3 e 6 com 1.109 a 1.382 views (Windsor e Buffer); 4 (Metricool) com 4 e 5 (Zapier) com 1. Os dois foram também o 4º e o 5º envios em cerca de 20 h, então volume e forma de envio continuam misturados: a etapa 2 separa isso. Vídeo 10 (Buffer) com 4 views em 1h08: conferir na próxima execução.
 - Retenção: TikTok, média de 9 a 10 s por view e 2% a 5% até o fim. Instagram, média de 35 s no vídeo 2 e 33 s no 7 (os mais vistos), contra 10 a 26 s nos outros. Os de comparar planetas seguram mais. Reforçar os primeiros 10 s. Campos: `video_impression_sources_*`, `video_average_time_watched`, `media_reel_avg_watch_time` (milissegundos).
+- Dados de 23/12/2026 às 19:32, sobre quantidade por dia. YouTube: vídeo 10 com 51 views em 1h13 (eram 4 às 19:25). TikTok: dia com 5 ou mais posts, 0 a 2 views cada; dia com 2 posts, 121 (5h20) e 18 (1h14). Instagram, sempre com 5 por dia: os do horário das 8:50 têm 1.515 e 1.257 views; os outros já com mais de 5 h no ar têm de 125 a 501. Facebook: 205 a 245 por vídeo em qualquer horário, sem sinal de que o volume atrapalhe. Amostra pequena: o horário da manhã e o formato de comparar planetas estão misturados.
+- Testar no Instagram: um tema que não compare planetas às 8:50 e um de planetas à noite, para separar horário de tema.
