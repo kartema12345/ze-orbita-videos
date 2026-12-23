@@ -181,3 +181,4 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Comentários de 23/12/2026 (até 08:17): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 21 h; TikTok sem comentários.
 - Medição do teste, 23/12/2026 às 08:17. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4 e vídeo 5 com 0 (14 h no ar). Canal com 13 inscritos (14 em 22/12). TikTok (Windsor, 07:30): os 6 vídeos somam 6 views, de 0 a 2 cada.
 - Instagram em 23/12/2026 às 07:30: vídeo 1 com 140 views, vídeo 2 com 1.509, vídeo 3 com 348, vídeo 4 com 380, vídeo 5 com 114 e vídeo 6 com 263.
+- Facebook, 23/12/2026 às 08:18: vídeos 1 a 6 com 206 a 244 reproduções cada. Usar os campos `blue_reels_play_count` e `fb_reels_total_plays` do Windsor; `post_video_views` volta sempre 0 para reels e não indica falha.
