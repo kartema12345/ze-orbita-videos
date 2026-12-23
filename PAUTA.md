@@ -14,6 +14,22 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - 1 parte tem 61 a 75 s. História de ~2 min vira partes 1 e 2; de ~3 min, partes 1, 2 e 3. Cada parte passa de 60 s, faz sentido sozinha e a parte 2 em diante abre com resumo de até 5 s. Partes saem em horários seguidos.
 - Personagens: Zé e Nina, aprovados. Vozes aprovadas.
 
+## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
+
+Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram perto de 0 views; no TikTok, os 6 vídeos ficaram em 0. Nenhum aviso de restrição nas duas contas. Suspeitas: volume alto em conta nova ou forma de envio (Metricool e Zapier).
+
+- Instagram e Facebook: continuam com 5 vídeos por dia, um por horário.
+- YouTube e TikTok: no máximo 2 por dia, só nos horários de 11:50 e 18:50. Nos outros três horários, não publicar nessas duas redes, nem pendentes.
+- YouTube: 11:50 pelo Windsor e 18:50 pelo Buffer. Não usar Metricool nem Zapier para enviar até a etapa 2.
+- Em 23/12 às 11:50, o YouTube recebe o vídeo 06 (pendente), não o vídeo novo do horário. O TikTok recebe o vídeo novo.
+- Vídeo que não sair no YouTube ou no TikTok vai para "Fora do YouTube e do TikTok", e não para "Pendentes YouTube". Não acumular envios para compensar.
+- Não apagar, repostar nem trocar título dos vídeos 4 e 5.
+- Medir em toda execução, com a hora: views de cada vídeo no YouTube (Zapier, só leitura) e no TikTok (Windsor). Referência: o vídeo 3 tinha 406 views com 2 h no ar.
+- Etapa 2, a partir de 25/12: se os vídeos de 23 e 24/12 passarem de 300 views em 6 h, enviar o das 18:50 de 25/12 pelo Metricool e o das 18:50 de 26/12 pelo Zapier, para saber se a forma de envio é o problema. O das 11:50 continua no Windsor.
+- Se os vídeos de 23 e 24/12 também ficarem perto de 0, baixar o YouTube para 1 por dia (18:50) e avisar o dono.
+- TikTok: se em 24/12 às 21:50 tudo continuar perto de 0, avisar o dono para abrir "Relatar um problema" no app e deixar o texto pronto no relatório.
+- Em 29/12, avisar o dono do resultado e propor o ritmo novo. Até ele responder, manter 2 por dia.
+
 ## Convite para seguir (pedido do dono, 22/12/2026)
 
 - Todo vídeo motiva a seguir o canal, com um motivo concreto ligado à história. Evitar o "segue aí" solto.
@@ -97,10 +113,16 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
 ## Pendentes YouTube
 
-- 06 E se você caísse num buraco que atravessa a Terra? (produzido em 22/12/2026; nas outras redes já saiu). Publicar primeiro em 23/12/2026, antes do vídeo novo. Arquivo `videos/ze_orbita_06_buraco_que_atravessa_a_terra.mp4`, capa `videos/ze_orbita_06_capa.jpg`.
+- 06 E se você caísse num buraco que atravessa a Terra? (produzido em 22/12/2026; nas outras redes já saiu). Publicar em 23/12/2026 às 11:50, pelo Windsor (ver TESTE DE ENTREGA). Arquivo `videos/ze_orbita_06_buraco_que_atravessa_a_terra.mp4`, capa `videos/ze_orbita_06_capa.jpg`.
   - Título: E se você caísse num BURACO que atravessa a Terra? 🕳️ #shorts
   - Descrição: ❓ Pergunta do dia: e se você caísse num buraco que atravessa a Terra? Seriam quase 13 mil km de queda, com uns 6.000 °C no centro. Sem ar, os cálculos indicam que você sairia do outro lado em 38 minutos. E aí cairia tudo de novo. / Se furasse o chão da sua casa, você ia querer sair onde? Me conta! / 🦆 Tem um patinho escondido no vídeo. Achou? / 🚀 Quer ver a SUA pergunta virar vídeo? Escreve "E se..." nos comentários. / 👉 Inscreva-se, quem sabe alguém puxa o Zé na volta. / Animação e narração feitas com IA. / #ciência #curiosidades #espaço #física #planetaterra (cada barra é uma quebra de linha)
   - Fontes para a descrição: https://arxiv.org/abs/1308.1342 (38 min), https://www.scientificamerican.com/article/would-you-fall-all-the-wa/ (7.900 m/s no centro), https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/ (12 km e 180 °C), https://www.esrf.fr/news/general/Earth-Center-Hotter (6.000 °C), https://bigthink.com/starts-with-a-bang/could-we-create-a-bottomless-pit-on-earth/ (parede e polo a polo), https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/ (ar grosso feito sopa)
+
+## Fora do YouTube e do TikTok
+
+Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser usados depois, enquanto o arquivo existir (7 dias).
+
+(nenhum)
 
 ## Publicados
 
@@ -149,3 +171,7 @@ Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 - Comentários de 22/12/2026 (noite, até 21:05): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 10 h, TikTok de cerca de 3 h.
 - Números de 22/12/2026 às 20:25, YouTube: vídeo 1 com 1.329 views, vídeo 2 com 1.289, vídeo 3 com 1.109, vídeo 4 com 0 (6 h no ar) e vídeo 5 com 0 (2 h no ar). Os vídeos 4 e 5 estão públicos e processados, sem restrição visível na API. Causa desconhecida: conferir no YouTube Studio.
 - Instagram em 22/12/2026 às 20:25: vídeo 1 com 139 views, vídeo 2 com 1.505 e 53 curtidas, vídeo 3 com 291, vídeo 4 com 274 e vídeo 5 com 112.
+- 22/12/2026 às 22:25, prints do dono: no YouTube Studio, vídeo 4 com 4 views e vídeo 5 com 0, ambos públicos e sem avisos. No TikTok, conta pública, sem notificação de violação, e 1 view depois que o próprio dono abriu os vídeos.
+- A falha de Shorts com 0 views reconhecida pelo YouTube em 21/12 já aparecia como resolvida na manhã de 22/12, antes dos vídeos 4 e 5. Não usar como explicação.
+- O limite de 1 envio por serviço por dia no YouTube é regra desta pauta. Não foi confirmado como bloqueio dos serviços.
+- As views zeradas no TikTok existiam desde o primeiro vídeo e não foram avisadas. Conferir as quatro redes em cada execução e avisar quando uma ficar em 0.
