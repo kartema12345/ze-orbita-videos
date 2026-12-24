@@ -83,6 +83,17 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
 - Resolver antes: enquadramento horizontal no gerador e envio do arquivo (o GitHub recusa arquivos acima de 100 MB; não testar caminho pago).
 - Medir: tempo médio assistido, horas somadas e inscritos ganhos, contra os curtos da mesma semana. Avaliar com o dono depois de 4 vídeos.
 
+## Estudo diário: o que buscar (pedido do dono, 24/12/2026)
+
+Só para a tarefa de estudo; a produção pode pular esta seção. Prioridade: aprender de fora como conseguir views. Os números próprios servem para escolher o que testar, e tomam no máximo um terço do esforço.
+
+- Cada agente traz de 3 a 5 lições que dê para usar, cada uma com: o que é, a prova (link, números, quantos vídeos), por que funcionaria no Zé, como aplicar no próximo vídeo e grau de certeza.
+- Fontes, nesta ordem: vídeos que passaram muito da média do próprio canal (comparar os que explodiram com os comuns do mesmo canal), canais pequenos ou novos que cresceram rápido, explicação oficial de cada rede, estudos com amostra e método claros, criadores que mostram os números. Dica de blog sem dado vale como palpite.
+- Assuntos em rodízio, um foco por dia: primeiros 3 segundos; segurar até o fim e fazer rever; título e capa; tema e formato de série; compartilhar e salvar; comentários; horário e frequência; busca dentro de cada rede; o que fez canal novo sair do zero.
+- Olhar também fora do nicho (humor, animação, história, curiosidades) e em outras línguas, para achar formato que ainda não chegou aqui. Aproveitar a estrutura, nunca copiar roteiro, personagem ou cena.
+- Guardar o que já foi aprendido em `SABEDORIA.md`, por rede e por assunto, sem repetir: "comprovado no Zé", "funciona nos outros, falta testar" e "testado e não funcionou". Ler antes de pesquisar e buscar só o que falta.
+- As lições boas entram em uma fila de testes, da mais promissora para a menos. Continua valendo 1 teste por rede de cada vez.
+
 ## Pergunta boa
 
 Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, espaço, corpo, Terra) e não repete vídeo recente. Recusar: perigo que alguém possa imitar, violência, sexo, política, religião, pessoa real, personagem ou marca de terceiros, saúde individual.
