@@ -107,6 +107,14 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
 - Resolver antes: enquadramento horizontal no gerador e envio do arquivo (o GitHub recusa arquivos acima de 100 MB; não testar caminho pago).
 - Medir: tempo médio assistido, horas somadas e inscritos ganhos, contra os curtos da mesma semana. Avaliar com o dono depois de 4 vídeos.
 
+## Avisar o dono na hora certa (pedido dele, 24/12/2026)
+
+A tarefa de estudo confere todo dia e, quando acontecer, abre o relato com "CHEGOU A HORA:" e o que fazer. Cada aviso sai uma vez; anotar aqui a data em que saiu.
+
+- Vídeo longo: quando o teste de entrega terminar (a partir de 30/12) e o primeiro longo puder sair. Dizer tema, duração e dia previsto. Já está aprovado: avisar, sem esperar resposta. Aviso enviado: não.
+- YouTube com 500 inscritos: dizer também quantas views de Shorts em 90 dias e horas de vídeo longo faltam para o apoio dos fãs (3 milhões ou 3.000 horas), relendo a regra oficial no dia. Aviso enviado: não.
+- YouTube com 1.000 inscritos: o mesmo para o dinheiro de anúncio. Aviso enviado: não.
+
 ## Estudo diário: o que buscar (pedido do dono, 24/12/2026)
 
 Só para a tarefa de estudo; a produção pode pular esta seção. Prioridade: aprender de fora como conseguir views. Os números próprios servem para escolher o que testar, e tomam no máximo um terço do esforço.
