@@ -2,13 +2,23 @@
 
 Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
 
-## PADRÃO ATUAL: JOGO REAL NA TELA (24/12/2026)
+## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
-- O dono mandou gravações. Recortes limpos em `monzy/gravacoes/` (ver LEIA.txt). Modelo: `monzy/v5` e `monzy_09_jogo_real.mp4` (40 s).
-- ESPERANDO O SIM DO DONO para o 09. Enquanto esta linha estiver aqui, não produzir nem publicar; só comentários.
-- Para montar: extrair dos recortes, com `fps=30`, os quadros de cada trecho para `v5/f/<trecho>/0001.jpg` e gravar `nf.json` com a contagem. Mundo: recorte em pé de 374x664 (Pokémon grande) ou 330x586 (luta). Janelas: centralizadas, com fundo desfocado. Tremor zero, zoom lento, corte a cada 1 a 3 s.
-- Som original fora: o microfone dele fica ligado. Nunca mostrar chat, saldo, menu Admin, notificação do Windows ou painel da NVIDIA.
-- Próximos com o mesmo material, um formato por vídeo: ficha do Mega Charizard contra a do Mega Gengar (quem é melhor?); como ler o Hunt Analyser; passeio pelo mercado de shiny; quanto dano o Mega Tyranitar dá.
+- LIBERADO: produzir e publicar neste estilo. Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
+- SEM LINK NA TELA e sem link no título (pedido do dono). No final: "LINK NOS COMENTÁRIOS" na tela e na fala. O comentário o dono cola e fixa: deixar o texto pronto. Links ficam fora da descrição também.
+- Aviso dado ao dono: em Shorts, links em comentários e descrição NÃO são clicáveis (https://support.google.com/youtube/answer/13748639); clicáveis são os do perfil do canal e o "vídeo relacionado". Se ele confirmar que pôs os links no perfil, trocar a frase final para "link no perfil do canal".
+- ASSUNTO PEDIDO PELO DONO: convencer pelas vantagens do jogo: vender shiny, Mercado, torneios, prêmio mensal, PvP. Usar números da tela do jogo ou do site oficial.
+- LIMITE de honestidade: dizer "preço pedido" quando for anúncio; dizer que não é renda garantida e que é para maiores de 18; nunca "ganhe muito", "dinheiro fácil" ou valor que a pessoa vai ganhar. O próprio site do jogo diz que não promete rendimento.
+- Recortes limpos em `monzy/gravacoes/` (ver LEIA.txt; `tela_*.jpg` são telas paradas: anúncio do Charizard, anúncio do Tyranitar, Mundial, Amador, prêmio do mês).
+- Para montar: extrair dos recortes, com `fps=30`, os quadros para `f/<trecho>/0001.jpg` e gravar `nf.json` com a contagem. Mundo: recorte em pé de 374x664 (Pokémon grande) ou 330x586 (luta). Janelas centralizadas, fundo desfocado. Zoom lento, corte a cada 1 a 3 s.
+- Som original fora. Nunca mostrar chat, saldo, menu Admin, notificação do Windows, painel da NVIDIA ou nome de vendedor.
+- Próximos com o mesmo material: Mega Charizard ou Mega Gengar (compara as fichas); como ler o Hunt Analyser; quanto dano o Mega Tyranitar dá; Amador: o torneio pra quem tá começando; anúncio de 130 mil Gemas do Mega Tyranitar.
+
+## Dinheiro no jogo: fatos conferidos (24/12/2026)
+
+- NA TELA DO JOGO: Mundial 35.000 Gemas (US$ 350), último dia do mês, nível 300+. Amador 8.500 Gemas (US$ 85), dia 15, nível 100+, sem shiny, P5 nem lendário. Showdown 180 diamantes, toda quarta às 21h, nível 100+. Ranking de treinadores com "Prêmio do mês". Anúncios: Mega Charizard Y shiny 100 mil Gemas; Mega Tyranitar shiny 130 mil.
+- SITE OFICIAL: saque a partir de 1.000 Gemas, em USDT pela Solana; Gema nunca é dada de graça; temporada mensal de PvP com prêmio para o topo; não promete ganho.
+- BLOG DE FÃ (https://pokeidle.blog.br/pvp-pokeidle/ e /como-depositar-e-sacar-gemas-pokeidle/): PvP mensal divide 50% da comissão das vendas em Gema entre os 2.000 primeiros, com 10 partidas válidas no mês; saque a US$ 0,009 por Gema; equipe pode pedir documento a partir de 29/12/2026.
 
 ## REPROVADO PELO DONO (24/12/2026, vale acima de tudo)
 
@@ -119,7 +129,7 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Prontos sem publicar
 
-(nenhum: 02, 03 e 04 reprovados)
+- 10 `monzy/monzy_10_dinheiro.mp4` | 41 s | título, descrição e comentário em `monzy/monzy_10_descricao.txt` | enviado ao dono em 24/12. Publicar em 25/12 às 11:40, salvo se ele pedir mudança ou já tiver subido à mão (conferir no canal).
 
 ## Limite de envio (descoberto em 24/12/2026)
 
@@ -128,7 +138,7 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-(nenhum)
+- 24/12/2026 11:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | Buffer 6b2d0b14fbf01ead730eeb7e | `monzy/monzy_09_jogo_real.mp4` | confirmar se saiu e passar para Publicados
 
 ## Publicados
 
