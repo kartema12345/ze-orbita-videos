@@ -1,0 +1,41 @@
+name: Postador YouTube
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths: ['postador/fila/**', 'postador/config.json']
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: 'Canal para testar com um vídeo privado (vazio = rodar a fila)'
+        type: choice
+        options: ['', fhaab, novelinhas]
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: postador
+  cancel-in-progress: false
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            postador
+            monzy
+      - name: Postar
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_FHAAB: ${{ secrets.YT_TOKEN_FHAAB }}
+          YT_TOKEN_NOVELINHAS: ${{ secrets.YT_TOKEN_NOVELINHAS }}
+          TESTE: ${{ inputs.teste }}
+        run: |
+          git config user.name "postador"
+          git config user.email "postador@users.noreply.github.com"
+          python3 postador/postar.py

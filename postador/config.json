@@ -1,0 +1,18 @@
+{
+  "canais": {
+    "fhaab": {
+      "nome": "FhaaB Gamer",
+      "channel_id": "UCi8CZ6fV7Ei6evgk2FBpruQ",
+      "secret": "YT_TOKEN_FHAAB",
+      "ligado": false,
+      "max_24h": 3
+    },
+    "novelinhas": {
+      "nome": "Virou o Jogo",
+      "channel_id": "",
+      "secret": "YT_TOKEN_NOVELINHAS",
+      "ligado": false,
+      "max_24h": 5
+    }
+  }
+}
