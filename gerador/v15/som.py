@@ -1,0 +1,311 @@
+import json,numpy as np,soundfile as sf
+from scipy.signal import butter,sosfilt,fftconvolve
+SR=44100;D=json.load(open('v15/t.json'));L=D['lines'];n=int(D['frames']/D['fps']*SR);v,_=sf.read('v15/voz.wav');v=np.pad(v,(0,max(0,n-len(v))))[:n]
+r=np.random.default_rng(1414);st=[0]+[l['t']-.12 for l in L[1:]]+[n/SR];m=np.zeros(n);fx=np.zeros(n)
+def lp(x,f,b='low'):return sosfilt(butter(2,f,b,fs=SR,output='sos'),x)
+def bp(x,a,b):return sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),x)
+def add(b,x,t,g=1):
+    i=int(t*SR);k=min(len(x),n-i)
+    if k>0 and i>=0:b[i:i+k]+=x[:k]*g
+def T(d):return np.arange(int(d*SR))/SR
+f0=lambda k:440*2**((k-69)/12)
+nz=lambda d:r.standard_normal(int(d*SR))
+def mar(k,d=.42):t=T(d);f=f0(k);return (np.sin(2*np.pi*f*t)*np.exp(-t*8)+.4*np.sin(2*np.pi*3.93*f*t)*np.exp(-t*26))*np.minimum(1,t*500)
+def bass(k,d=.34):t=T(d);x=sum(np.sin(2*np.pi*f0(k)*h*t)/h for h in(1,2,3));return x*np.exp(-t*5)*np.minimum(1,t*300)
+def pad(ks,d):t=T(d);return sum(np.sin(2*np.pi*f0(k)*t*c+k)for k in ks for c in(.996,1,1.005))*np.minimum(1,t/.7)*np.minimum(1,(d-t)/.7)/len(ks)/3
+def bell(k,d=1.6):t=T(d);return (np.sin(2*np.pi*f0(k)*t)+.5*np.sin(2*np.pi*2.76*f0(k)*t)*np.exp(-t*4))*np.exp(-t*2.6)
+def kick():t=T(.25);return np.sin(2*np.pi*(46*t+5*(1-np.exp(-24*t))))*np.exp(-t*14)
+def snap():t=T(.09);return bp(nz(.09)[:len(t)],1500,4200)*np.exp(-t*45)
+def shk():t=T(.045);return lp(nz(.045)[:len(t)],6500,'high')*np.exp(-t*70)
+B=60/138
+def saw(k,d,c=900):t=T(d);x=sum(np.sin(2*np.pi*f0(k)*h*t*q)/h for h in range(1,7) for q in(.997,1.003));return lp(x,c)*np.minimum(1,t*60)*np.minimum(1,(d-t)*12)
+def pluck(k,d=.5):t=T(d);x=sum(np.sin(2*np.pi*f0(k)*h*t)*np.exp(-t*(5+3*h))/h for h in(1,2,3,4));return x*np.minimum(1,t*400)
+def calipso(a,b,ks,lv=1,oc=0,sp=1):
+    # calipso de praia: tambor de aco, baixo sincopado e chocalho
+    t=a;i=0;mel=[0,4,7,12,None,11,7,None,9,7,4,None,5,4,2,None];q=B*.5/sp
+    while t<b-.1:
+        r0=ks[(i//16)%len(ks)];n=mel[i%16]
+        if i%8 in(0,3,6):add(m,bass(r0-12+(0 if i%8==0 else 7)),t,.27)
+        if n is not None:
+            f=f0(r0+12+n+oc);T_=T(.5);add(m,(np.sin(2*np.pi*f*T_)+.55*np.sin(2*np.pi*2*f*T_+.6*np.sin(2*np.pi*5*T_))+.25*np.sin(2*np.pi*3.01*f*T_))*np.exp(-T_*6)*np.minimum(1,T_*300),t,.13)
+        if i%4==2:add(m,snap(),t,.14*lv)
+        if i%4==0:add(m,kick(),t,.24*lv)
+        add(m,shk(),t,(.07 if i%2 else .04)*lv);t+=q;i+=1
+def furtivo(a,b,ks):
+    # passo de ponta de pe no escuro
+    t=a;i=0;mel=[0,3,7,6,3,None,8,7,None,3,2,0,-1,None,-5,None]
+    while t<b-.1:
+        r0=ks[(i//16)%len(ks)];n=mel[i%16]
+        if n is not None:add(m,pluck(r0+n,.35),t,.22);add(m,pluck(r0+12+n,.2),t,.07)
+        if i%4==0:add(m,bass(r0-12,.4),t,.22)
+        if i%8==0:add(m,pad([r0-12,r0,r0+3],min(4*B,b-t+.2)),t,.35)
+        if i%8==6:add(m,bell(r0+24+[3,7,8,2][(i//8)%4],1.1),t,.05)
+        if i%2:add(m,shk(),t,.035)
+        t+=B*.55;i+=1
+def orbita(a,b,ks):
+    t=a;i=0
+    while t<b-.1:
+        r0=ks[(i//12)%len(ks)]
+        if i%12==0:add(m,pad([r0-12,r0-5,r0,r0+4,r0+11],min(6*B,b-t+.3)),t,.75)
+        add(m,bell(r0+12+[0,7,11,14,16,14,11,7,4,7,11,7][i%12],.9),t,.075)
+        if i%6==0:add(m,kick(),t,.2)
+        t+=B*.5;i+=1
+def tr(k,d=.3):t=T(d);x=sum(np.sin(2*np.pi*f0(k)*h*t)*(.8**h) for h in(1,3,5,7));return x*np.minimum(1,t*120)*np.exp(-t*7)
+def galope(a,b,ks,lv=1,oc=0,sp=1):
+    # corrida maluca: tuba no contratempo, xilofone correndo e caixa em galope
+    t=a;i=0;q=B*.25/sp;mel=[0,None,4,7,12,None,7,4,9,None,7,4,5,2,-1,2]
+    while t<b-.08:
+        r0=ks[(i//16)%len(ks)];n=mel[i%16]
+        if i%4==0:add(m,bass(r0-24+(0 if i%8==0 else 7),.22),t,.36)
+        if i%4==2:
+            for z in(0,4,7):add(m,tr(r0-12+z,.12),t,.06*lv)
+        if n is not None:add(m,mar(r0+12+n+oc,.25),t,.17)
+        if i%4 in(0,2,3):add(m,snap(),t,(.13 if i%4==2 else .06)*lv)
+        if i%8==0:add(m,kick(),t,.26*lv)
+        t+=q;i+=1
+def suspense(a,b,ks):
+    t=a;i=0
+    while t<b-.08:
+        r0=ks[(i//16)%len(ks)];add(m,saw(r0-12+[0,0,1,0,3,0,1,-1][i%8],.16,700),t,.15);add(m,bass(r0-24,.2),t,.2 if i%4==0 else 0)
+        if i%8==4:add(m,tr(r0+12+[6,8][(i//8)%2],.5),t,.12)
+        if i%4==0:add(m,kick(),t,.3)
+        t+=B*.36;i+=1
+def tuba(a,b,ks):
+    # valsinha gorda para a barriga da Terra
+    t=a;i=0
+    while t<b-.1:
+        r0=ks[(i//6)%len(ks)]
+        if i%3==0:add(m,bass(r0-24,.5),t,.42);add(m,bell(r0+12+[7,9,4,11][(i//3)%4],1.2),t,.07)
+        else:
+            for z in(0,4,7):add(m,tr(r0+z,.16),t,.055)
+        t+=B*.8;i+=1
+def ninar(a,b,ks):
+    # caixinha de musica
+    t=a;i=0;mel=[12,7,4,7,14,7,5,7,11,7,5,7,12,7,4,None]
+    while t<b-.1:
+        r0=ks[(i//16)%len(ks)];n=mel[i%16]
+        if n is not None:add(m,bell(r0+12+n,1.0),t,.085)
+        if i%8==0:add(m,pad([r0-12,r0,r0+7],min(4*B,b-t+.2)),t,.5)
+        t+=B*.55;i+=1
+def selva(a,b,ks):
+    # tambores e flauta para o dinossauro
+    t=a;i=0;mel=[0,None,3,5,7,None,5,3,10,None,7,None,5,3,0,None]
+    while t<b-.1:
+        r0=ks[(i//16)%len(ks)];n=mel[i%16];T_=T(.34)
+        if i%8 in(0,3,6):add(m,np.sin(2*np.pi*(70*T_+3*(1-np.exp(-20*T_))))*np.exp(-T_*9),t,.42)
+        if i%4==2:add(m,np.sin(2*np.pi*150*T_)*np.exp(-T_*16),t,.2)
+        if n is not None:f=f0(r0+12+n);add(m,np.sin(2*np.pi*f*T_+.35*np.sin(2*np.pi*5.5*T_))*np.minimum(1,T_*25)*np.minimum(1,(.34-T_)*12),t,.13)
+        add(m,shk(),t,.05);t+=B*.5;i+=1
+
+B=60/126
+def cav(k,d=.16):t=T(d);return sum(np.sin(2*np.pi*f0(k)*h*t)*np.exp(-t*(9+4*h))/h**.7 for h in range(1,7))*np.minimum(1,t*700)
+def samba(a,b,ks,lv=1,sp=1,mel=1):
+    # churrasco: cavaquinho, surdo, tamborim e chocalho
+    t=a;i=0;q=B*.25/sp;ba=[1,0,0,1,0,0,1,0,1,0,1,0,0,1,0,1];tb=[1,0,1,0,1,1,0,1,0,1,0,1,1,0,1,0];M_=[12,None,11,None,9,7,None,9,None,7,4,None,5,None,7,None]
+    while t<b-.06:
+        r0=ks[(i//16)%len(ks)];s=i%16
+        if ba[s]:
+            for z in(0,4,7,9):add(m,cav(r0+z),t+z*.0012,.06)
+        if s in(0,8):T_=T(.4);add(m,np.sin(2*np.pi*((62 if s else 74)*T_+2*(1-np.exp(-20*T_))))*np.exp(-T_*7),t,(.42 if s else .26)*lv)
+        if s in(3,11):add(m,bass(r0-24+7,.2),t,.22)
+        if s in(0,8):add(m,bass(r0-24,.3),t,.3)
+        if tb[s]:add(m,bp(nz(.05),900,3200)*np.exp(-T(.05)*70),t,.2*lv)
+        add(m,shk(),t,(.075 if s%4==2 else .04)*lv)
+        if mel and M_[s] is not None:add(m,mar(r0+M_[s],.25),t,.12)
+        t+=q;i+=1
+def gelo(a,b,ks):
+    t=a;i=0
+    while t<b-.1:
+        r0=ks[(i//8)%len(ks)]
+        if i%8==0:add(m,pad([r0-12,r0,r0+3,r0+10],min(8*B*.8,b-t+.2)),t,.75)
+        add(m,bell(r0+24+[0,3,7,10,14,10,7,3][i%8],1.4),t,.05);t+=B*.8;i+=1
+def sapato(a,b,ks):
+    # toca da vovo: fagote curioso e pizzicato
+    t=a;i=0;M_=[0,4,7,4,9,7,4,2]
+    while t<b-.08:
+        r0=ks[(i//8)%len(ks)];add(m,pluck(r0+M_[i%8],.3),t,.2)
+        if i%2==0:add(m,tr(r0-12+(0 if i%4==0 else 7),.2),t,.16)
+        if i%4==3:add(m,snap(),t,.08)
+        t+=B*.5;i+=1
+
+B=60/112
+def tictac(a,b,ks,sp0=1,sp1=1.0):
+    # relogio nervoso: tique-taque, coracao e pizzicato que acelera
+    t=a;i=0;M_=[0,None,3,None,7,6,None,3,8,None,7,None,3,2,None,-1]
+    while t<b-.08:
+        r0=ks[(i//16)%len(ks)];n=M_[i%16];q=B*.5/(sp0+(sp1-sp0)*(t-a)/(b-a))
+        add(m,bp(nz(.03),2600 if i%2 else 1700,5200)*np.exp(-T(.03)*120),t,.42)
+        if i%4==0:add(m,kick(),t,.34);add(m,bass(r0-12,.3),t,.26)
+        if i%4==1:add(m,kick(),t,.16)
+        if n is not None:add(m,pluck(r0+12+n,.3),t,.17)
+        t+=q;i+=1
+def flutua(a,b,ks):
+    # orgao de brinquedo boiando, em tres tempos
+    t=a;i=0;M_=[0,7,12,16,14,12,11,7,4,9,7,4]
+    while t<b-.1:
+        r0=ks[(i//12)%len(ks)];d=.42;T_=T(d)
+        if i%3==0:add(m,bass(r0-12+(7 if i%6 else 0),.45),t,.3)
+        f=f0(r0+12+M_[i%12]);add(m,(np.sin(2*np.pi*f*T_+.5*np.sin(2*np.pi*5*T_))+.35*np.sin(4*np.pi*f*T_))*np.minimum(1,T_*40)*np.minimum(1,(d-T_)*9),t,.1)
+        if i%3:
+            for w in(0,4,7):add(m,tr(r0+w,.14),t,.045)
+        t+=B*.55;i+=1
+def balao(a,b,ks):
+    # tuba que incha: sobe meio tom a cada compasso
+    t=a;i=0
+    while t<b-.08:
+        r0=ks[0]+i//8
+        if i%2==0:add(m,saw(r0-24+(0 if i%4==0 else 7),.28,520),t,.3);add(m,bass(r0-24+(0 if i%4==0 else 7),.3),t,.2)
+        else:
+            for w in(0,4,7):add(m,tr(r0+w,.12),t,.06)
+        add(m,mar(r0+12+[0,2,4,5,7,9,11,12][i%8],.25),t,.15)
+        t+=B*.45;i+=1
+def valvula(a,b,ks):
+    # suspense de laboratorio antigo: teremim e vibrafone
+    d=b-a;T_=T(d);g=np.zeros(len(T_));N_=[0,3,7,6,3,8,7,2]
+    for x in range(len(g)//2000+1):g[x*2000:(x+1)*2000]=ks[0]+12+N_[int(x*2000/SR/(B*1.5))%8]
+    g=lp(np.pad(g,(3000,0),mode='edge'),5)[3000:];f=440*2**((g-69)/12)
+    add(m,np.sin(2*np.pi*np.cumsum(f*(1+.012*np.sin(2*np.pi*5.6*T_)))/SR)*np.minimum(1,T_/.3)*np.minimum(1,(d-T_)/.3),a,.12)
+    t=a;i=0
+    while t<b-.1:
+        add(m,bass(ks[(i//8)%len(ks)]-12,.4),t,.24 if i%2==0 else 0);add(m,bell(ks[(i//8)%len(ks)]+12+[0,3,7,10][i%4],.8),t,.05);add(m,shk(),t,.05);t+=B*.75;i+=1
+def bossa(a,b,ks):
+    # praia no espaco: violao, aro de caixa e flauta
+    t=a;i=0;V_=[1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0];R_=[1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0];F_=[14,None,None,11,None,7,None,None,9,None,11,None,7,None,None,None]
+    while t<b-.06:
+        r0=ks[(i//16)%len(ks)];s=i%16
+        if V_[s]:
+            for w in(0,4,7,11):add(m,pluck(r0+w,.35),t+w*.001,.07)
+        if s%8==0:add(m,bass(r0-12,.4),t,.3)
+        if s%8==6:add(m,bass(r0-5,.3),t,.22)
+        if R_[s]:add(m,snap(),t,.12)
+        add(m,shk(),t,.05 if s%2 else .03)
+        if F_[s] is not None:T_=T(.4);f=f0(r0+12+F_[s]);add(m,np.sin(2*np.pi*f*T_+.3*np.sin(2*np.pi*5*T_))*np.minimum(1,T_*20)*np.minimum(1,(.4-T_)*8),t,.11)
+        t+=B*.25*1.12;i+=1
+def marchinha(a,b,ks,lv=1):
+    # final: marchinha de corredor com assobio
+    t=a;i=0;M_=[7,None,9,7,4,None,0,None,2,4,5,None,4,2,None,None,7,None,9,11,12,None,7,None,9,7,5,4,2,None,0,None]
+    while t<b-.06:
+        r0=ks[(i//16)%len(ks)];n=M_[i%32]
+        if i%4==0:add(m,bass(r0-12+(0 if i%8==0 else -5),.25),t,.34);add(m,kick(),t,.26*lv)
+        if i%4==2:
+            for w in(0,4,7):add(m,cav(r0+w),t,.06)
+            add(m,snap(),t,.15*lv)
+        if n is not None:T_=T(.24);f=f0(r0+24+n);add(m,np.sin(2*np.pi*f*T_+.12*np.sin(2*np.pi*6*T_))*np.minimum(1,T_*50)*np.minimum(1,(.24-T_)*14),t,.075);add(m,mar(r0+12+n,.25),t,.08)
+        add(m,shk(),t,.04);t+=B*.25;i+=1
+B=60/118
+def sanf(k,d=.2):t=T(d);x=sum(np.sin(2*np.pi*f0(k)*h*t*q)/h for h in range(1,8) for q in(.994,1.006));return lp(x,2600)*np.minimum(1,t*70)*np.minimum(1,(d-t)*18)*(.85+.15*np.sin(2*np.pi*6*t))
+def tri(d=.12,k=30):t=T(d);return (np.sin(2*np.pi*4100*t)+.6*np.sin(2*np.pi*6230*t))*np.exp(-t*k)
+def baiao(a,b,ks,lv=1,sp=1,mel=None):
+    # festa no interior: sanfona, zabumba e triangulo
+    M_=mel or [0,None,4,7,None,10,7,None,9,None,7,4,None,5,4,2];t=a;i=0;q=B*.25/sp
+    while t<b-.06:
+        r0=ks[(i//16)%len(ks)];s=i%16;n=M_[s]
+        if s in(0,3,8,11):T_=T(.36);add(m,np.sin(2*np.pi*(58*T_+3*(1-np.exp(-20*T_))))*np.exp(-T_*8),t,(.5 if s in(0,8) else .32)*lv);add(m,bass(r0-24+(0 if s<8 else 7),.24),t,.26)
+        if s in(6,14):add(m,snap(),t,.14*lv)
+        add(m,tri(.16 if s%4==2 else .05,14 if s%4==2 else 60),t,(.03 if s%4==2 else .016)*lv)
+        if s in(2,6,10,14):
+            for w in(0,4,7):add(m,sanf(r0+w,.1),t,.022*lv)
+        if n is not None:add(m,sanf(r0+12+n,.21/sp),t,.05)
+        t+=q;i+=1
+def calor(a,b,ks):
+    # Venus: a sanfona escorrega para baixo, como a cobertura
+    t=a;i=0
+    while t<b-.1:
+        d=.55;T_=T(d);k=ks[(i//4)%len(ks)]+[12,10,9,7][i%4];f=f0(k)*2**(-T_/d*2/12);ph=2*np.pi*np.cumsum(f)/SR
+        add(m,lp(sum(np.sin(ph*h)/h for h in range(1,6)),1700)*np.minimum(1,T_*30)*np.minimum(1,(d-T_)*8),t,.12);add(m,bass(ks[(i//4)%len(ks)]-12,.4),t,.28);add(m,shk(),t+B*.4,.05);t+=B*.8;i+=1
+def recreio(a,b,ks):
+    # escola: flauta doce e palmas
+    M_=[7,7,4,None,9,7,4,None,5,5,2,None,7,5,4,2];t=a;i=0
+    while t<b-.08:
+        r0=ks[(i//16)%len(ks)];n=M_[i%16]
+        if n is not None:T_=T(.22);f=f0(r0+12+n);add(m,(np.sin(2*np.pi*f*T_)+.18*np.sin(4*np.pi*f*T_)+.04*lp(nz(.22)[:len(T_)],3000))*np.minimum(1,T_*40)*np.minimum(1,(.22-T_)*16),t,.14)
+        if i%4==0:add(m,bass(r0-12+(0 if i%8==0 else 7),.25),t,.28);add(m,kick(),t,.22)
+        if i%4==2:add(m,snap(),t,.17);add(m,snap(),t+.012,.1)
+        t+=B*.42;i+=1
+def torcida(a,b,ks,sp=1,lv=1):
+    # charanga de arquibancada: repique, bumbo, corneta e palmas
+    t=a;i=0;M_=[0,None,0,4,None,7,None,4,9,None,7,None,4,2,0,None];q=B*.25/sp
+    while t<b-.06:
+        r0=ks[(i//16)%len(ks)];s=i%16;n=M_[s]
+        if s in(0,6,8,14):T_=T(.36);add(m,np.sin(2*np.pi*(60*T_+3*(1-np.exp(-20*T_))))*np.exp(-T_*8),t,.46*lv)
+        if s in(4,12,15):add(m,snap(),t,.17*lv)
+        add(m,bp(nz(.05),900,3200)*np.exp(-T(.05)*70),t,(.17 if s in(0,3,6,10,12) else .05)*lv)
+        if s in(0,8):add(m,bass(r0-24+(0 if s==0 else 7),.3),t,.3)
+        if n is not None:add(m,tr(r0+12+n,.2),t,.1);add(m,saw(r0+n,.17,1500),t,.05)
+        t+=q;i+=1
+torcida(.05,st[2]-.05,[62,62,65],1.1);furtivo(st[2],st[4]-.05,[53,51]);samba(st[4],st[5],[60],1,1.05);orbita(st[5],st[6]-.6,[65,69]);torcida(st[6],st[7],[57],1);sapato(st[7],st[8]-.45,[57,55]);tuba(st[8],st[10]-.05,[55])
+flutua(st[10],st[11],[62]);calor(st[11],st[12]-.05,[53,50,46]);torcida(st[12],st[12]+1.05,[67],1.15);galope(st[13]-.05,st[15]-.05,[59,61,63],.9);orbita(st[15],st[16],[60,64]);suspense(st[16],st[16]+1.55,[52])
+flutua(st[17]+.2,st[19]-.05,[57,55]);bossa(st[19],st[20]-.05,[62,67,60]);torcida(st[20]+.6,st[21],[60,65,67],1.1);samba(st[21],n/SR-.35,[60,65],1,1.05)
+def who(d=.32):t=T(d);x=nz(d)[:len(t)];return (lp(x,900)*(1-t/d)+lp(x,4200)*(t/d))*np.sin(np.pi*t/d)**2
+def noise(a,b,f,g,mod=.5,w=.35):
+    t=T(b-a);x=lp(lp(nz(b-a)[:len(t)],f),max(60,f*.25),'high');add(fx,x*(1-mod+mod*np.sin(2*np.pi*w*t)**2)*np.minimum(1,t/.25)*np.minimum(1,(b-a-t)/.25),a,g)
+def tone(fa,fb,d,k=3):t=T(d);f=fa+(fb-fa)*t/d;return np.sin(2*np.pi*np.cumsum(f)/SR)*np.minimum(1,t*200)*np.exp(-t*k)
+def boom(t0,g=.9):t=T(1.1);add(fx,np.sin(2*np.pi*(38*t+7*(1-np.exp(-14*t))))*np.exp(-t*4),t0,g);add(fx,lp(nz(.5),700)*np.exp(-T(.5)*9),t0,g*.6)
+def rumble(a,b,g):noise(a,b,130,g,.4,.9)
+def fry(a,b,g=.12):
+    d=b-a;t=T(d);x=lp(nz(d)[:len(t)],3500,'high');p=(r.random(len(t))<.0009)*r.random(len(t))*9;p=bp(p,1800,6000)*2.2;add(fx,(x*.5+p)*np.minimum(1,t/.15)*np.minimum(1,(d-t)/.2),a,g)
+def clang(t0,g=.2):
+    t=T(.9)
+    for f,q in((620,5),(1483,7),(2410,9),(3790,12)):add(fx,np.sin(2*np.pi*f*t)*np.exp(-t*q),t0,g/2)
+def pops(a,b,k0):
+    k=int((b-a)*9)
+    for z in range(k):add(fx,tone(300+500*r.random(),900+600*r.random(),.07,20),a+(b-a)*r.random(),.07)
+def vento(a,b,g,f=1800):noise(a,b,f,g,.35,.7);noise(a,b,5200,g*.35,.3,1.7)
+def assobio(t0,d,fa,fb_,g):t=T(d);f=fa+(fb_-fa)*(t/d)**1.4;add(fx,np.sin(2*np.pi*np.cumsum(f*(1+.012*np.sin(2*np.pi*6*t)))/SR)*np.minimum(1,t*20)*np.minimum(1,(d-t)*8),t0,g)
+def motor(a,b,f0_,g,f1=None):
+    t=T(b-a);f=f0_+((f1 or f0_)-f0_)*t/(b-a);ph=2*np.pi*np.cumsum(f*(1+.02*np.sin(2*np.pi*7*t)))/SR;x=sum(np.sin(ph*h)/h for h in(1,2,3,5));x=lp(np.tanh(x*1.6),1100)*(.75+.25*np.sin(ph/2))
+    add(fx,x*np.minimum(1,t/.12)*np.minimum(1,(b-a-t)/.12),a,g)
+def engasga(t0,k):
+    for z in range(k):add(fx,lp(nz(.09),900)*np.exp(-T(.09)*30),t0+z*.17+z*z*.02,.6);add(fx,tone(150,70,.1,14),t0+z*.17+z*z*.02,.4)
+def mar_(a,b,g):
+    t=T(b-a);x=lp(lp(nz(b-a)[:len(t)],1500),200,'high');add(fx,x*(.35+.65*np.sin(np.pi*(t+a)/4.2)**2)*np.minimum(1,t/.3)*np.minimum(1,(b-a-t)/.3),a,g)
+def poc(t0):
+    add(fx,tone(900,140,.35,9),t0,.6);boom(t0,.7);add(fx,lp(nz(.35),2500,'high')*np.exp(-T(.35)*11),t0,.35)
+def clique(t0):add(fx,tone(1800,1500,.03,60),t0,.3);add(fx,tone(900,700,.04,50),t0+.05,.25)
+def grilo(a,b,g):
+    t=a
+    while t<b-.4:
+        for z in range(3):add(fx,np.sin(2*np.pi*4300*T(.045))*np.sin(np.pi*T(.045)/.045),t+z*.075,g)
+        t+=.9+.5*r.random()
+def freio(t0,d=.5,g=.3):
+    t=T(d);f=2300-1200*t/d;x=np.sin(2*np.pi*np.cumsum(f*(1+.03*np.sin(2*np.pi*47*t)))/SR)+.5*np.sin(2*np.pi*np.cumsum(f*1.51)/SR);add(fx,(x+.5*bp(nz(d)[:len(t)],1800,5000))*np.minimum(1,t*60)*np.minimum(1,(d-t)*10),t0,g)
+def mu(t0,g=.4,d=1.0):
+    t=T(d);f=165+35*np.sin(np.pi*t/d)-30*t/d;ph=2*np.pi*np.cumsum(f*(1+.012*np.sin(2*np.pi*6*t)))/SR;x=sum(np.sin(ph*h)*np.exp(-((f0(0)*0+165*h-520)/420)**2) for h in range(1,12));add(fx,lp(x,1500)*np.sin(np.pi*np.minimum(1,t/d))**.5,t0,g)
+
+
+for i in range(1,len(L)):
+    if i not in(1,3,5,8,14):add(fx,who(),st[i]-.14,.16)
+def chute(t0,g=.9):add(fx,tone(210,60,.16,20),t0,g);add(fx,lp(nz(.06),2600)*np.exp(-T(.06)*60),t0,g*.7)
+def quique(t0,g=.5):add(fx,tone(330,150,.12,24),t0,g)
+def apito(t0,d=.35,g=.13):t=T(d);add(fx,np.sin(2*np.pi*2750*t+2.2*np.sin(2*np.pi*34*t))*np.minimum(1,t*80)*np.minimum(1,(d-t)*30),t0,g)
+def galera(a,b,g):noise(a,b,1500,g,.25,.6);noise(a,b,600,g*.8,.3,.9)
+fry(.0,st[2],.26);chute(.0,.5)
+for z in range(9):add(fx,tone(420+300*r.random(),170,.1,20),.15+z*.55,.16)
+add(fx,tone(620,170,1.0,1.2),st[2]+.35,.16);add(fx,lp(nz(1.1),3000,'high')*np.linspace(1,0,len(nz(1.1))),st[2]+.35,.12)
+rumble(st[3],st[4]-.1,.35)
+for z in range(8):add(fx,tone(170,90,.1,18),st[3]+.4+z*.5,.25)
+apito(st[4]+.05);KT=st[4]+1.55;chute(KT);assobio(KT+.05,.8,700,1500,.05)
+d5=st[6]-st[5];assobio(st[5]+.2,d5-1.1,1500,520,.035);galera(st[6]-.75,st[6]+.3,.4);quique(st[6]-.62,.4)
+for z,kk in enumerate((72,76,79,84)):add(fx,bell(kk,.8),st[6]-.62+z*.07,.09)
+apito(st[6]+.03,.2);apito(st[6]+.3,.4)
+for z in range(10):add(fx,bell(76+z,.2),st[7]+.55+z*.08,.03)
+chute(st[8]-.42);boom(st[8]+.0,.7);add(fx,tone(900,200,.4,6),st[8],.3);clang(st[8]+.02,.22);quique(st[8]+1.15,.4)
+apito(st[9]+.03,.45)
+add(fx,tone(700,120,1.1,1.5),st[10]+.55,.2);vento(st[11],st[12]-.05,.3);rumble(st[11]+.8,st[12],.4)
+for z in range(5):add(fx,lp(nz(.12),900)*np.exp(-T(.12)*24),st[11]+1.6+z*.35,.35)
+chute(st[12]+1.0);vento(st[12]+1.2,st[15]-.05,.32,2400);assobio(st[12]+1.4,.45,500,1600,.07);add(fx,lp(nz(.3),2500,'high')*np.exp(-T(.3)*12),st[12]+1.86,.4);add(fx,tone(330,110,.7,2),st[12]+1.95,.25)
+for z,kk in enumerate((81,84,88)):add(fx,bell(kk,1),st[15]+.15+z*.09,.07)
+chute(st[16]+1.62,1.0);assobio(st[16]+1.66,1.9,700,3000,.07);add(fx,bell(98,1.4),st[17]+2.0,.05)
+hh=1.15
+for z in range(80):
+    q0=z*hh
+    if st[19]<q0<st[20]-.05:quique(q0,.42)
+for z,kk in enumerate((79,83,86,91)):add(fx,bell(kk,1.0),st[19]+3.0+z*.07,.09)
+galera(st[20],n/SR-.05,.3);galera(st[20]+2.2,st[20]+3.6,.35)
+for z in range(3):apito(st[21]+3.75+z*.0,.3) if z==0 else None
+for l in L:
+    if l['w']=='n':
+        t=T(.09)
+        for f,o in((1400,.13),(1900,.07)):add(fx,np.sin(2*np.pi*f*t)*np.sin(np.pi*t/.09),max(0,l['t']-o),.05)
+e=np.abs(v);w=int(.06*SR);e=fftconvolve(e,np.ones(w)/w,'same');e=np.clip(e/.12,0,1);duck=1-.55*fftconvolve(e,np.ones(8000)/8000,'same')
+x=v+m*.45*duck+fx*.55*(1-.3*(1-duck));x*=np.clip((n/SR-np.arange(n)/SR)/.25,0,1);x=np.tanh(x/abs(x).max()*1.25);sf.write('v15/mix.wav',x/abs(x).max()*.88,SR);print('mix',n/SR,'voz/musica',np.std(v)/np.std(m*.45*duck))

@@ -54,3 +54,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v13/` gera o vídeo 13, "E se você saísse da nave sem traje?" (75 s). Mesmos comandos, trocando `v1` por `v13`; antes, `v13/build.py` monta o `main.js` a partir de `v13/cenas.js`. `v13/capa.py` gera a capa, `v13/chk.py` confere as cenas e `v13/junta.sh` junta as partes com o som.
 
 `gerador/v14/` gera o vídeo 14, "Quantos anos você teria em cada planeta?" (74 s). Mesmos comandos, trocando `v1` por `v14`; antes, `v14/build.py` monta o `main.js` a partir de `v14/cenas.js`. `v14/capa.py` gera a capa, `v14/chk.py` confere as cenas e `v14/junta.sh` junta as partes com o som.
+
+`gerador/v15/` gera o vídeo 15, "E se você jogasse bola em cada planeta?" (71 s). Mesmos comandos, trocando `v1` por `v15`; antes, `v15/build.py` monta o `main.js` a partir de `v15/cenas.js`. `v15/capa.py` gera a capa, `v15/chk.py` confere as cenas e `v15/junta.sh` junta as partes com o som.
