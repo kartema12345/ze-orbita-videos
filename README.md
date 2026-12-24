@@ -56,3 +56,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v14/` gera o vídeo 14, "Quantos anos você teria em cada planeta?" (74 s). Mesmos comandos, trocando `v1` por `v14`; antes, `v14/build.py` monta o `main.js` a partir de `v14/cenas.js`. `v14/capa.py` gera a capa, `v14/chk.py` confere as cenas e `v14/junta.sh` junta as partes com o som.
 
 `gerador/v15/` gera o vídeo 15, "E se você jogasse bola em cada planeta?" (71 s). Mesmos comandos, trocando `v1` por `v15`; antes, `v15/build.py` monta o `main.js` a partir de `v15/cenas.js`. `v15/capa.py` gera a capa, `v15/chk.py` confere as cenas e `v15/junta.sh` junta as partes com o som.
+
+`gerador/v16/` gera o vídeo 16, "E se você caísse num buraco negro?" (74 s). Mesmos comandos, trocando `v1` por `v16`; antes, `v16/build.py` monta o `main.js` a partir de `v16/cenas.js`. `v16/capa.py` gera a capa, `v16/chk.py` confere as cenas e `v16/junta.sh` junta as partes com o som.
