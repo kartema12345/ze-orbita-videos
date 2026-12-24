@@ -16,6 +16,29 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Primeira gravação que chegar: refazer os três com o jogo em tela cheia e mostrar ao dono antes de publicar.
 - Outros ganchos confirmados no site oficial: 18 ginásios (campeão ganha +25% de dano do tipo); 25 bosses lendários; bicicleta de até +250% de velocidade; guerra de guilds automática todo dia às 19h de Brasília; 1.277 espécies; 796 formas shiny; PvP de Bronze a Challenger a partir do nível 80.
 
+## Gameplay real que pode ser reutilizado (conferido na API do YouTube em 24/12/2026)
+
+Canal Lorde Dos Games, licença Creative Commons (reutilização permitida com crédito), HD, sobre o PokeIdle.io:
+- YAlodZWFHAo | O Pokémon MMO Que Caça Sozinho | 15:07
+- FiF_kMwEX4c | Do zero ao RMT, parte 1 | 12:44
+- eMe1D99TmSs | Do zero ao RMT 02 | 16:36
+- awjpe8VnDn4 | Do zero ao RMT 03, o melhor shiny | 15:36
+- Uq6nD3LJh4U | Do zero ao RMT 04 (apareceu no filtro Creative Commons; conferir a licença antes de usar)
+
+Regras: conferir a licença de novo no dia do uso (status.license = creativeCommon); pôr na descrição título, canal, link do original, "licença Creative Commons Atribuição (CC BY), trechos editados"; não usar rosto, voz, nick nem link de indicação do autor; não dar a entender que ele apoia o Monzy. FALTA O ARQUIVO: daqui não dá para baixar do YouTube. Vídeos dos outros canais têm licença padrão: só ideias, nunca imagens. "Poke Idle World", "Ultimate Poke Idle" e "Poke Idle League" são OUTROS jogos: não confundir.
+Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir liberação ao Fasi.
+
+## O que dá view em Shorts de PokeIdle (24/12/2026)
+
+- 27.636 | 5 DICAS pra começar + 1 dia de VIP grátis | Disk Gamer | 73 s
+- 9.907 | rota do Charizard do 1.000 ao 5.000 em só 2 hunts | Só um minutinho | 44 s
+- 8.229 | tem como deixar a Beast Ball só pro shiny? | Só um minutinho | 39 s
+- 8.083 | Rodil ensinando a pegar shiny | corte de streamer | 61 s
+- 5.653 | rota do Blastoise | 35 s ; 5.580 | vale trocar o inicial? | 48 s ; 4.300 | 3 regras do primeiro dia | 35 s
+- Fraco: 4 contas ao mesmo tempo, app grátis | 970 ; "joga sozinho" em inglês | 857
+- Leitura: ganha quem responde UMA dúvida prática, com nome de Pokémon e número no título, em 35 a 50 s. Ferramenta e "4 contas" rendem pouco como assunto: Monzy só no final.
+- Concorrência: há ferramentas grátis para 4 contas (dsplacemnt/pokeidle-multiview, IdleDeck). O diferencial do Monzy a mostrar é aviso de shiny, Precificador e avaliador de hunts.
+
 ## Montagem com gravação real
 
 - Tela em pé: gravação do jogo ocupa a largura toda, com zoom no que importa (o Pokémon, o brilho, a barra de vida, o número). Nada de tela inteira do PC pequenininha no meio.
