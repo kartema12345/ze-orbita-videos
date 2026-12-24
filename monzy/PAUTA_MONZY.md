@@ -4,7 +4,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
-- LIBERADO: produzir e publicar neste estilo. Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
+- LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
 - SEM LINK NA TELA e sem link no título (pedido do dono). No final: "LINK NOS COMENTÁRIOS" na tela e na fala. O comentário o dono cola e fixa: deixar o texto pronto. Links ficam fora da descrição também.
 - Aviso dado ao dono: em Shorts, links em comentários e descrição NÃO são clicáveis (https://support.google.com/youtube/answer/13748639); clicáveis são os do perfil do canal e o "vídeo relacionado". Se ele confirmar que pôs os links no perfil, trocar a frase final para "link no perfil do canal".
 - ASSUNTO PEDIDO PELO DONO: convencer pelas vantagens do jogo: vender shiny, Mercado, torneios, prêmio mensal, PvP. Usar números da tela do jogo ou do site oficial.
@@ -129,16 +129,18 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Prontos sem publicar
 
-- 10 `monzy/monzy_10_dinheiro.mp4` | 41 s | título, descrição e comentário em `monzy/monzy_10_descricao.txt` | enviado ao dono em 24/12. Publicar em 25/12 às 11:40, salvo se ele pedir mudança ou já tiver subido à mão (conferir no canal).
+(nenhum)
 
 ## Limite de envio (descoberto em 24/12/2026)
 
+- LIMITE EM 24 HORAS CORRIDAS (24/12, 9:16; vale acima dos horários escritos na tarefa): o Buffer recusou envio com menos de 24 h do anterior. Agendar sempre pelo menos 24 h e 10 min depois do último publicado ou agendado, 1 por vez. Os horários 11:40, 16:40 e 20:40 servem para os que o dono subir à mão.
 - O Buffer recusou o 2º e o 3º Short do dia: "maximum number of posts YouTube allows in a day (1)". Zapier e Metricool estão ligados só ao canal do Zé Órbita: não usar para o Monzy.
 - Para chegar a 3 por dia, o dono precisa ligar o FhaaB Gamer em outra rota (sugestão: uma segunda conexão do YouTube no Zapier). Até lá: 1 por dia pelo Buffer e os outros entregues prontos.
 
 ## Agendados
 
-- 24/12/2026 11:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | Buffer 6b2d0b14fbf01ead730eeb7e | `monzy/monzy_09_jogo_real.mp4` | confirmar se saiu e passar para Publicados
+- 24/12/2026 17:05 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | Buffer 6b2d0d0b2880381f1955db04 | `monzy/monzy_10_dinheiro.mp4` | conferir se saiu
+- 25/12/2026 17:15 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | Buffer 6b2d0b14fbf01ead730eeb7e | `monzy/monzy_09_jogo_real.mp4` | conferir se saiu
 
 ## Publicados
 
