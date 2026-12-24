@@ -5,7 +5,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
 - LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
-- SEM LINK NA TELA e sem link no título (pedido do dono). No final: "LINK NOS COMENTÁRIOS" na tela e na fala. O comentário o dono cola e fixa: deixar o texto pronto. Links ficam fora da descrição também.
+- SEM LINK NA TELA e sem link no título (pedido do dono). No final: "LINK NOS COMENTÁRIOS" na tela e na fala. O comentário o dono cola e fixa: o postador publica o comentário, e ele só fixa. Links ficam fora da descrição também.
 - Aviso dado ao dono: em Shorts, links em comentários e descrição NÃO são clicáveis (https://support.google.com/youtube/answer/13748639); clicáveis são os do perfil do canal e o "vídeo relacionado". Se ele confirmar que pôs os links no perfil, trocar a frase final para "link no perfil do canal".
 - ASSUNTO PEDIDO PELO DONO: convencer pelas vantagens do jogo: vender shiny, Mercado, torneios, prêmio mensal, PvP. Usar números da tela do jogo ou do site oficial.
 - LIMITE de honestidade: dizer "preço pedido" quando for anúncio; dizer que não é renda garantida e que é para maiores de 18; nunca "ganhe muito", "dinheiro fácil" ou valor que a pessoa vai ganhar. O próprio site do jogo diz que não promete rendimento.
@@ -131,19 +131,21 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 (nenhum)
 
-## Limite de envio (descoberto em 24/12/2026)
+## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
-- LIMITE EM 24 HORAS CORRIDAS (24/12, 9:16; vale acima dos horários escritos na tarefa): o Buffer recusou envio com menos de 24 h do anterior. Agendar sempre pelo menos 24 h e 10 min depois do último publicado ou agendado, 1 por vez. Os horários 11:40, 16:40 e 20:40 servem para os que o dono subir à mão.
-- O Buffer recusou o 2º e o 3º Short do dia: "maximum number of posts YouTube allows in a day (1)". Zapier e Metricool estão ligados só ao canal do Zé Órbita: não usar para o Monzy.
-- Para chegar a 3 por dia, o dono precisa ligar o FhaaB Gamer em outra rota (sugestão: uma segunda conexão do YouTube no Zapier). Até lá: 1 por dia pelo Buffer e os outros entregues prontos.
+- O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
+- NÃO usar mais o Buffer nesse canal: os rascunhos de lá já saíram pelo postador ou foram reprovados.
+- Para programar: vídeo em `monzy/`, um arquivo por Short em `postador/fila/AAAA-MM-DD_monzy_NN.json` e enviar ao GitHub. O envio da fila já dispara o robô.
+- Horários: 11:40, 16:40 e 20:40 (Brasília). O comentário com os links sai sozinho; o dono só fixa.
+- Conferir em `postador/estado.json`: `enviado` tem o id do vídeo. `erro` ou `conferir`: não reenviar sem checar o canal.
 
 ## Agendados
 
-- 24/12/2026 17:05 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | Buffer 6b2d0d0b2880381f1955db04 | `monzy/monzy_10_dinheiro.mp4` | conferir se saiu
-- 25/12/2026 17:15 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | Buffer 6b2d0b14fbf01ead730eeb7e | `monzy/monzy_09_jogo_real.mp4` | conferir se saiu
+- 24/12/2026 16:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | id 2iqdGo4Hl5A | postador
 
 ## Publicados
 
+- 24/12/2026 09:49 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | id 0RjOpxzlpdE | https://www.youtube.com/shorts/0RjOpxzlpdE | postador
 - 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1` | 5 views em 24/12 8:17
 - 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12, 46 em 24/12 8:17
 
