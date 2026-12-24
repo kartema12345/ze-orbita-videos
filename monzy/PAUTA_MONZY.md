@@ -2,6 +2,14 @@
 
 Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
 
+## PADRÃO ATUAL: JOGO REAL NA TELA (24/12/2026)
+
+- O dono mandou gravações. Recortes limpos em `monzy/gravacoes/` (ver LEIA.txt). Modelo: `monzy/v5` e `monzy_09_jogo_real.mp4` (40 s).
+- ESPERANDO O SIM DO DONO para o 09. Enquanto esta linha estiver aqui, não produzir nem publicar; só comentários.
+- Para montar: extrair dos recortes, com `fps=30`, os quadros de cada trecho para `v5/f/<trecho>/0001.jpg` e gravar `nf.json` com a contagem. Mundo: recorte em pé de 374x664 (Pokémon grande) ou 330x586 (luta). Janelas: centralizadas, com fundo desfocado. Tremor zero, zoom lento, corte a cada 1 a 3 s.
+- Som original fora: o microfone dele fica ligado. Nunca mostrar chat, saldo, menu Admin, notificação do Windows ou painel da NVIDIA.
+- Próximos com o mesmo material, um formato por vídeo: ficha do Mega Charizard contra a do Mega Gengar (quem é melhor?); como ler o Hunt Analyser; passeio pelo mercado de shiny; quanto dano o Mega Tyranitar dá.
+
 ## REPROVADO PELO DONO (24/12/2026, vale acima de tudo)
 
 - Bonecos inventados estão PROIBIDOS nos vídeos sobre o jogo: "não tem nada a ver com o jogo", "ninguém vai querer jogar". Os vídeos 02, 03 e 04 foram reprovados: não publicar. O 02 está como rascunho no Buffer (6b2cff572880381f195115cf).
