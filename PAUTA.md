@@ -165,14 +165,15 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
 
-1. E se você saísse da nave sem traje? (vídeo 13, já produzido; não ensinar nada imitável; tirar daqui quando estiver em Publicados)
-2. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado; abrir com o bolo dando errado)
-3. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
-4. E se você caísse num buraco negro? (roteiro no kit, alongar)
-5. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-6. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-7. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-8. E se o sistema solar nunca tivesse existido?
+1. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado; abrir com o bolo dando errado)
+2. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
+3. E se você caísse num buraco negro? (roteiro no kit, alongar)
+4. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+5. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+6. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+7. E se o sistema solar nunca tivesse existido?
+8. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
+9. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -213,6 +214,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 23/12/2026 21:28 | 11 Quanto dura um dia em cada planeta? | 74 s | IG 18138863548737256 | FB 1574605759061146_122100491331594318 (vídeo 1181572364616724) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, vai, que alguém tem que me avisar que dia é hoje!" | Capa: "MEU DIA NÃO ACABA!" com o Zé barbudo, o Sol e o despertador (hipótese: mudança absurda no personagem chama mais que o planeta) | Patinho: andando no anel de Saturno (cerca de 43 a 49 s)
 
 - 24/12/2026 08:16 | 12 E se o asteroide dos dinossauros caísse hoje? | 75 s | IG 18175019404473905 | FB 1574605759061146_122100845019594318 (vídeo 4722261004726072) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Viu? Salvei o planeta! Me segue, que alguém tem que espalhar isso!" | Capa: "NÃO VAI CABER!" com a luva e o asteroide em brasa (hipótese: desproporção cômica chama mais que explosão) | Patinho: entre os asteroides, embaixo à direita da Terra (cerca de 57 a 64 s)
+
+- 24/12/2026 11:12 | 13 E se você saísse da nave sem traje? | 75 s | IG 18155114329600303 | FB 1574605759061146_122100951243594318 (vídeo 1327846619523669) | YT WpQXRpqvCv0 (Windsor), título "E se você abrisse a porta errada numa nave espacial?" (tipo: história) | TikTok Buffer 6b2d28362880381f195fcbce | EXP: YouTube 1 de 4, TikTok 1 de 4 e Facebook 1 de 4. Instagram não contou: o vídeo ficou pronto antes de a regra da abertura entrar na pauta | Convite: "Ó, me segue aí, vai, que eu ainda não achei o banheiro!" | Capa: "PORTA ERRADA!" com o Zé inchado, de pijama (hipótese: roupa comum no lugar errado chama mais que o perigo) | Patinho: boiando à esquerda do Zé, na cena do cronômetro (cerca de 7 a 11 s)
 
 ## Aprendizados
 
@@ -284,3 +287,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Instagram, mesma hora: vídeo 1 com 142 views, 2 com 1.520, 3 com 428, 4 com 505, 5 com 125, 6 com 316, 7 com 1.258, 8 com 176, 9 com 135, 10 com 344 (média de 42 s, a maior do canal) e 11 com 223 em 10 h. O vídeo 11, de planetas e à noite, ficou bem abaixo do 2 e do 7, de planetas e às 8:50: sinal a favor do horário da manhã. O vídeo 12, sem comparar planetas às 8:50, completa a comparação. Facebook: 2.491 reproduções somadas.
 - 24/12/2026 (estudo): correção do sinal de horário acima. O vídeo 12 saiu às 8:16 sem comparar planetas e tinha 158 views no Instagram com cerca de 3 h; o vídeo 7, no mesmo horário e idade, tinha 992. O horário da manhã sozinho não garante views. É 1 contra 1: indício, não prova. Detalhes em `ESTUDO.md`.
 - Medições antigas ficam em `METRICAS.md`; lições de fora e de dentro, em `SABEDORIA.md`.
+- 24/12/2026: `gerador/v13` separa a base comum das cenas: `build.py` junta o começo do v12 com `cenas.js` (editar as cenas em `cenas.js` e rodar `build.py`, nunca mexer direto no `main.js`). Tem o Zé de pijama, touca e pantufa de coelho, corpo que incha (`fat`), bochecha cheia (`pf`), nave com porta aberta, rolo de papel e outros objetos soltos (`TR`), corredor com portas BANHEIRO e ESPAÇO, câmara de vácuo dos anos 60, garrafa térmica em corte, picolé, cadeira de praia, braço de resgate com boia, tardígrado (`mkT`) e cronômetro na tela (`crono`). Trilhas novas: `tictac`, `flutua`, `balao`, `valvula`, `bossa` e `marchinha`.
+- Vácuo: os 90 s para se recuperar vêm de testes com animais; por isso a tela diz "os testes indicam". No caso de 1966, a câmara levou 87 s para voltar à pressão de 14.000 pés (Guinness). Outras páginas dão tempos menores e podem falar de outros casos: não citar o tempo. "O sangue ferve" é ponto em que as fontes discordam: usar só a saliva.
+- Tardígrado: 10 dias expostos, 12 de missão. A maioria aguentou o vácuo; com o Sol direto (ultravioleta), quase todos morreram. Se alguém comentar isso, a pessoa está certa.
+- A geração do v13 levou 10 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 10:50 e, com a espera máxima de 20 minutos, saiu às 11:12.
+- Antes de publicar, rodar `git fetch` e reler a pauta: em 24/12 as regras de legenda mudaram durante a espera.
+- Comentários de 24/12/2026 (até 10:30): 1 novo no Instagram (vídeo 12), palmas de quem já comenta sempre, respondido curto. Nenhum pedido. Nada novo nas outras redes.
+- Medição do teste, 24/12/2026 às 10:28. YouTube: vídeo 1 com 1.392 views, 2 com 1.323, 3 com 1.176, 4 com 276, 5 com 279, 6 com 1.144 e 10 com 1.202. TikTok (Windsor): vídeo 8 com 155 e vídeo 10 com 96 (16 h no ar); os outros 6 de 0 a 2. Instagram: vídeo 10 com 495 (eram 344 às 07:26), vídeo 11 com 228 e vídeo 12 com 150 (2 h no ar).
