@@ -14,6 +14,8 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - 1 parte tem 61 a 75 s. História de ~2 min vira partes 1 e 2; de ~3 min, partes 1, 2 e 3. Cada parte passa de 60 s, faz sentido sozinha e a parte 2 em diante abre com resumo de até 5 s. Partes saem em horários seguidos.
 - Personagens: Zé e Nina, aprovados. Vozes aprovadas.
 - AUTONOMIA (dono, 24/12/2026: "Faça o teste e vai melhorando sem minha permissão, apenas me relate todo dia os resultados e o que você fez"): a tarefa de estudo decide e troca experimentos sozinha, inclusive de duração, e conta ao dono todo dia. Continua fora disso: gastar dinheiro, mudar conta ou senha, engajamento falso, trocar personagens ou vozes e a quantidade de envios do teste de entrega.
+- DECISÕES (dono, 24/12/2026, 14:18: "Pode fazer tudo o que você achar melhor... Só me envie uma notificação para eu confirmar se for alguma coisa muito pesada"): o que é tranquilo e dá para desfazer, fazer e contar no resumo. Só parar e pedir confirmação no que for pesado: dinheiro, conta, senha ou permissão, apagar vídeo publicado, mudar personagens, vozes, nome ou tema do canal, assunto que possa dar punição ou processo. No resumo, começar esse pedido com "PRECISO DA SUA DECISÃO:".
+- REVISOR (dono, 24/12/2026): no estudo diário, um dos agentes só analisa o trabalho dos outros.
 - EXCEÇÃO à regra de 61 a 75 s: vídeo do teste de duração, descrito em "EXPERIMENTOS ATIVOS", tem de 25 a 35 s e sai só no YouTube.
 
 ## EXPERIMENTOS ATIVOS (1 por rede; a tarefa de estudo cuida desta seção)
@@ -110,6 +112,14 @@ Só para a tarefa de estudo; a produção pode pular esta seção. Prioridade: a
 - Olhar também fora do nicho (humor, animação, história, curiosidades) e em outras línguas, para achar formato que ainda não chegou aqui. Aproveitar a estrutura, nunca copiar roteiro, personagem ou cena.
 - Guardar o que já foi aprendido em `SABEDORIA.md`, por rede e por assunto, sem repetir: "comprovado no Zé", "funciona nos outros, falta testar" e "testado e não funcionou". Ler antes de pesquisar e buscar só o que falta.
 - As lições boas entram em uma fila de testes, da mais promissora para a menos. Continua valendo 1 teste por rede de cada vez.
+
+## Agentes do estudo diário (dono, 24/12/2026; vale acima do texto da tarefa)
+
+- Com 3 agentes: 2 pesquisam em paralelo e 1 revisa depois. Com 2: 1 pesquisa e 1 revisa; os números do canal quem lê é a própria tarefa.
+- Pesquisa: (a) YouTube e TikTok; (b) Instagram e Facebook. Com um só pesquisador, uma rede por dia, começando pela que está pior.
+- Revisor: recebe as lições, os números e os links, sem saber a opinião da tarefa. Refaz as contas, abre as fontes principais, procura outra explicação para cada resultado e confere se a ideia já foi testada, se cabe nas regras e se copia alguém. Dá a cada lição "aprovada", "corrigir" ou "reprovada", com o motivo. Também olha os 3 últimos vídeos publicados e diz o que mais atrapalhou cada um.
+- Só lição aprovada vira experimento. Reprovada vai para `SABEDORIA.md` com o motivo, para não voltar. Contar ao dono quantas passaram e a principal correção do revisor.
+- Os agentes só leem: não publicam, não respondem, não editam e não chamam outros agentes.
 
 ## Comentários ocultos pelo Instagram (pedido do dono, 24/12/2026)
 
