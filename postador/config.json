@@ -4,7 +4,7 @@
       "nome": "FhaaB Gamer",
       "channel_id": "UCi8CZ6fV7Ei6evgk2FBpruQ",
       "secret": "YT_TOKEN_FHAAB",
-      "ligado": false,
+      "ligado": true,
       "max_24h": 3
     },
     "novelinhas": {
