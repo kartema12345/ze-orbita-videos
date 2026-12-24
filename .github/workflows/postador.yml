@@ -10,7 +10,7 @@ on:
       teste:
         description: 'Canal para testar com um vídeo privado (vazio = rodar a fila)'
         type: choice
-        options: ['', fhaab, novelinhas]
+        options: ['', fhaab, novelinhas, zeorbita]
         default: ''
 permissions:
   contents: write
@@ -34,6 +34,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_TOKEN_FHAAB: ${{ secrets.YT_TOKEN_FHAAB }}
           YT_TOKEN_NOVELINHAS: ${{ secrets.YT_TOKEN_NOVELINHAS }}
+          YT_TOKEN_ZEORBITA: ${{ secrets.YT_TOKEN_ZEORBITA }}
           TESTE: ${{ inputs.teste }}
         run: |
           git config user.name "postador"

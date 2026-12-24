@@ -22,9 +22,11 @@ Roda sozinho no GitHub Actions, sem computador ligado. Envia os vídeos da fila 
       "quando": "2026-12-26T11:40:00-03:00"
     }
 
+Vídeo fora de `monzy/`: usar em "arquivo" o link raw completo (`https://raw.githubusercontent.com/kartema12345/ze-orbita-videos/main/videos/...`), porque o robô só baixa as pastas `postador` e `monzy`. Zé Órbita: canal `zeorbita`, categoria 28.
+
 ## Segredos (Settings > Secrets and variables > Actions)
 
-`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_TOKEN_FHAAB`, `YT_TOKEN_NOVELINHAS`. Nunca escrever esses valores no repositório nem no chat: o repositório é público.
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_TOKEN_FHAAB`, `YT_TOKEN_NOVELINHAS`, `YT_TOKEN_ZEORBITA`. Nunca escrever esses valores no repositório nem no chat: o repositório é público.
 
 ## Teste
 

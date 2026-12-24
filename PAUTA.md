@@ -26,6 +26,11 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
 - Não apagar, repostar nem trocar título dos vídeos 4 e 5.
 - Medir em toda execução, com a hora: views de cada vídeo no YouTube (Zapier, só leitura) e no TikTok (Windsor). Referência: o vídeo 3 tinha 406 views com 2 h no ar.
 - Etapa 2, a partir de 25/12: se os vídeos de 23 e 24/12 passarem de 300 views em 6 h, enviar o das 18:50 de 25/12 pelo Metricool e o das 18:50 de 26/12 pelo Zapier, para saber se a forma de envio é o problema. O das 11:50 continua no Windsor.
+- POSTADOR PRÓPRIO (pedido do dono, 24/12/2026): o YouTube do Zé pode sair pelo `postador/` (ler `postador/LEIA.md`), canal `zeorbita`, com o link raw em "arquivo". Só usar depois que o dono autorizar o canal: um item da fila só conta como publicado quando `postador/estado.json` mostrar "enviado" com id. Se passar 1 hora do horário e o item não estiver em `estado.json`, falta a autorização: apagar o item da fila e usar a rota antiga. Nunca enviar o mesmo vídeo pelas duas rotas.
+  - Com o canal autorizado, a etapa 2 muda: o das 18:50 de 25/12 e o de 26/12 saem pelo postador, no lugar de Metricool e Zapier. O das 11:50 continua no Windsor. A quantidade não muda: 2 por dia até 29/12.
+  - Se os dois passarem da meta, o postador vira a rota de todos os envios do YouTube a partir de 30/12 e acaba o limite de 4 por dia. Windsor, Buffer, Metricool e Zapier ficam de reserva, só para falha confirmada.
+  - Não mexer no código, em `config.json`, nos segredos nem nos itens dos outros canais. Se o envio ao GitHub for recusado, `git pull --rebase` e tentar de novo, nunca force.
+- Medição de 24/12/2026 às 9:55, YouTube: vídeo 1 com 1.392 views, 2 com 1.323, 3 com 1.176, 4 com 276, 5 com 279, 6 com 1.144 e 10 com 1.200. Canal com 17 inscritos.
 - Se os vídeos de 23 e 24/12 também ficarem perto de 0, baixar o YouTube para 1 por dia (18:50) e avisar o dono.
 - TikTok: se em 24/12 às 21:50 tudo continuar perto de 0, avisar o dono para abrir "Relatar um problema" no app e deixar o texto pronto no relatório.
 - Volta a 5 por dia (pedido do dono, 23/12/2026: reduzir para ver se ajuda e depois subir para 5 de novo). Vale para YouTube e TikTok, cada rede no seu ritmo; Instagram e Facebook seguem em 5 e servem de comparação:
@@ -33,7 +38,7 @@ Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram
   - 30/12 a 01/01: 3 por dia (mais 8:50). 02 a 04/01: 4 por dia (mais 14:50). A partir de 05/01: 5 por dia (mais 21:50).
   - Só subir se, na etapa anterior, pelo menos 3 de cada 4 vídeos passarem na meta. YouTube: 300 views em 6 h. TikTok: 100 views em 24 h, com a maior parte vinda do "Para você".
   - Se dois vídeos seguidos ficarem abaixo de 20 views em 6 h, descer um degrau, esperar 3 dias e avisar o dono.
-  - Rotas do YouTube: com 3 por dia ou mais, é preciso usar Metricool e Zapier, só se passarem na etapa 2. Há 4 rotas para 5 envios: até resolver isso, o máximo no YouTube é 4 por dia. Não pagar plano; avisar o dono.
+  - Rotas do YouTube: com 3 por dia ou mais, é preciso usar Metricool e Zapier, só se passarem na etapa 2. Sem o postador autorizado, há 4 rotas para 5 envios e o máximo no YouTube é 4 por dia; com ele, dá para 5. Não pagar plano; avisar o dono.
 
 ## Convite para seguir (pedido do dono, 22/12/2026)
 

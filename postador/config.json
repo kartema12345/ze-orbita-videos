@@ -13,6 +13,13 @@
       "secret": "YT_TOKEN_NOVELINHAS",
       "ligado": false,
       "max_24h": 5
+    },
+    "zeorbita": {
+      "nome": "Zé Órbita",
+      "channel_id": "UChTbP4vPW7T-KgF9XA6CS_A",
+      "secret": "YT_TOKEN_ZEORBITA",
+      "ligado": true,
+      "max_24h": 5
     }
   }
 }

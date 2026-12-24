@@ -55,7 +55,7 @@ def main():
     print(f"\nCanal autorizado: {r['items'][0]['snippet']['title']}  ({r['items'][0]['id']})")
     print('Se não for o canal certo, rode de novo e escolha outro.\n')
     for nome, valor in (('YT_CLIENT_ID', c['client_id']), ('YT_CLIENT_SECRET', c['client_secret']),
-                        ('YT_TOKEN_FHAAB  (ou YT_TOKEN_NOVELINHAS)', t['refresh_token'])):
+                        ('YT_TOKEN_FHAAB  (ou YT_TOKEN_NOVELINHAS ou YT_TOKEN_ZEORBITA, conforme o canal)', t['refresh_token'])):
         input(f'Aperte Enter para copiar {nome}...')
         try:
             subprocess.run('clip' if sys.platform == 'win32' else 'pbcopy', input=valor.encode(), shell=True, check=True)
