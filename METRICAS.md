@@ -1,0 +1,33 @@
+# Zé Órbita: medições antigas
+
+Linhas tiradas de "Aprendizados" da PAUTA.md, sem alteração. As mais novas ficam na pauta e em ESTUDO.md.
+
+## Movidas em 24/12/2026
+
+- Comentários de 22/12/2026: 2 no YouTube, ambos piadas sobre o vídeo do Sol. Nenhum pedido.
+- Comentários de 22/12/2026 (manhã): 1 no Instagram, piada respondida. Nenhum pedido.
+- YouTube em 22/12/2026 às 11:18: vídeo 1 com 1.090 views e 32 curtidas (13 h no ar); vídeo 2 com 684 views e 19 curtidas (3 h no ar).
+- Comentários de 22/12/2026 (tarde, até 14:30): nenhum novo nas quatro redes.
+- YouTube em 22/12/2026 às 13:25: vídeo 1 com 1.147 views, vídeo 2 com 1.011 (5 h no ar) e vídeo 3 com 406 (2 h no ar). O formato "em cada planeta" segue forte.
+- Comentários de 22/12/2026 (18:15): nenhum novo. YouTube lido na hora pelo Zapier; Instagram, Facebook e TikTok pelo cache do Windsor.
+- Números de 22/12/2026 às 18:17, YouTube: vídeo 1 com 1.282 views, vídeo 2 com 1.284, vídeo 3 com 1.093 e vídeo 4 com 0 (3h40 no ar, público e processado, sem restrição visível na API; foi enviado pelo Metricool). Acompanhar. Canal com 14 inscritos.
+- Números do Instagram em 22/12/2026 (cerca de 17:30): vídeo 1 com 139 views, vídeo 2 com 1.501, vídeo 3 com 276 e vídeo 4 com 225 (3 h no ar).
+- Comentários de 22/12/2026 (noite, até 21:05): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 10 h, TikTok de cerca de 3 h.
+- Números de 22/12/2026 às 20:25, YouTube: vídeo 1 com 1.329 views, vídeo 2 com 1.289, vídeo 3 com 1.109, vídeo 4 com 0 (6 h no ar) e vídeo 5 com 0 (2 h no ar). Os vídeos 4 e 5 estão públicos e processados, sem restrição visível na API. Causa desconhecida: conferir no YouTube Studio.
+- Instagram em 22/12/2026 às 20:25: vídeo 1 com 139 views, vídeo 2 com 1.505 e 53 curtidas, vídeo 3 com 291, vídeo 4 com 274 e vídeo 5 com 112.
+- Comentários de 23/12/2026 (até 08:17): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 21 h; TikTok sem comentários.
+- Medição do teste, 23/12/2026 às 08:17. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4 e vídeo 5 com 0 (14 h no ar). Canal com 13 inscritos (14 em 22/12). TikTok (Windsor, 07:30): os 6 vídeos somam 6 views, de 0 a 2 cada.
+- Instagram em 23/12/2026 às 07:30: vídeo 1 com 140 views, vídeo 2 com 1.509, vídeo 3 com 348, vídeo 4 com 380, vídeo 5 com 114 e vídeo 6 com 263.
+- Medição do teste, 23/12/2026 às 11:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 0 (recém-enviado). Canal com 13 inscritos. TikTok (Windsor, 10:27): os 6 vídeos somam 6 views, de 0 a 2 cada.
+- Instagram em 23/12/2026: às 10:27, vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 411, vídeo 4 com 440 e vídeo 5 com 117; às 11:13, vídeo 6 com 281 e vídeo 7 com 992 (3 h no ar, melhor começo desde o vídeo 2). Facebook às 11:13: vídeos 1 a 6 com 197 a 231 reproduções e vídeo 7 com 113.
+- Comentários de 23/12/2026 (até 13:30): nenhum novo nas quatro redes.
+- Medição do teste, 23/12/2026 às 14:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.312, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 576 (3 h no ar, enviado pelo Windsor; eram 304 às 13:25). O vídeo 6 já passou da meta de 300 em 6 h. Canal com 13 inscritos. TikTok (13:26): vídeo 8 com 31 views em 2 h, melhor resultado da conta; os outros 6 têm de 0 a 2.
+- Instagram em 23/12/2026 às 13:26: vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 425, vídeo 4 com 492, vídeo 5 com 122, vídeo 6 com 295, vídeo 7 com 1.221 e vídeo 8 com 161 (2 h no ar). Facebook às 13:38: vídeos 1 a 6 com 207 a 245 reproduções, vídeo 7 com 164 e vídeo 8 com 120.
+- Os três vídeos de comparar planetas (2, 4 e 7) são os mais vistos do Instagram: 1.512, 492 e 1.221. Os outros cinco vão de 122 a 425.
+- Comentários de 23/12/2026 (até 17:36): nenhum novo nas quatro redes.
+- Medição do teste, 23/12/2026 às 17:36. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.314, vídeo 3 com 1.126, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 1.024 (6h20 no ar, passou da meta de 300 em 6 h). Canal com 13 inscritos. TikTok: vídeo 8 com 94 views em 6 h (31 às 13:26); os outros 6 têm de 0 a 2.
+- 23/12/2026 às 18:19. Instagram: vídeo 6 com 307 views, vídeo 7 com 1.251, vídeo 8 com 165 e vídeo 9 com 127. Às 17:36: vídeo 1 com 141, vídeo 2 com 1.514, vídeo 3 com 425, vídeo 4 com 500 e vídeo 5 com 124. Facebook: vídeos 1 a 9 com 205 a 245 reproduções.
+- YouTube, mesma hora: vídeos 1, 2, 3 e 6 com 1.109 a 1.382 views (Windsor e Buffer); 4 (Metricool) com 4 e 5 (Zapier) com 1. Os dois foram também o 4º e o 5º envios em cerca de 20 h, então volume e forma de envio continuam misturados: a etapa 2 separa isso. Vídeo 10 (Buffer) com 4 views em 1h08: conferir na próxima execução.
+- Dados de 23/12/2026 às 19:32, sobre quantidade por dia. YouTube: vídeo 10 com 51 views em 1h13 (eram 4 às 19:25). TikTok: dia com 5 ou mais posts, 0 a 2 views cada; dia com 2 posts, 121 (5h20) e 18 (1h14). Instagram, sempre com 5 por dia: os do horário das 8:50 têm 1.515 e 1.257 views; os outros já com mais de 5 h no ar têm de 125 a 501. Facebook: 205 a 245 por vídeo em qualquer horário, sem sinal de que o volume atrapalhe. Amostra pequena: o horário da manhã e o formato de comparar planetas estão misturados.
+- Medição do teste, 23/12/2026. YouTube às 21:28: vídeo 1 com 1.385 views, vídeo 2 com 1.316, vídeo 3 com 1.128, vídeo 4 com 4, vídeo 5 com 2, vídeo 6 com 1.136 e vídeo 10 com 489 (3h10 no ar, enviado pelo Buffer). Os vídeos 6 e 10 já passaram da meta de 300 em 6 h. Canal com 14 inscritos. TikTok às 20:35: vídeo 8 com 126 views em 6h20 (passou da meta de 100 em 24 h), vídeo 10 com 48 em 2h15; os outros 6 têm de 0 a 2.
+- Instagram em 23/12/2026 às 20:35: vídeo 1 com 142 views, vídeo 2 com 1.515, vídeo 3 com 426, vídeo 4 com 504, vídeo 5 com 125, vídeo 6 com 313, vídeo 7 com 1.257, vídeo 8 com 168, vídeo 9 com 130 e vídeo 10 com 173 (3h15 no ar). Facebook: 2.212 reproduções somadas. O vídeo 11, de planetas e à noite, serve para o teste de horário contra tema.

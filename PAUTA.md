@@ -14,6 +14,15 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - 1 parte tem 61 a 75 s. História de ~2 min vira partes 1 e 2; de ~3 min, partes 1, 2 e 3. Cada parte passa de 60 s, faz sentido sozinha e a parte 2 em diante abre com resumo de até 5 s. Partes saem em horários seguidos.
 - Personagens: Zé e Nina, aprovados. Vozes aprovadas.
 
+## EXPERIMENTOS ATIVOS (1 por rede; a tarefa de estudo cuida desta seção)
+
+- INSTAGRAM (abertura, vale no vídeo das quatro redes): em 4 vídeos, 2 de "em cada planeta" e 2 de outro tema, abrir com um objeto comum já dando errado na mão ou no corpo do Zé, visível no primeiro quadro (guarda-chuva derretendo, ovo carbonizado), em vez de algo que sumiu ou parou. "Nina!" pode ficar. Partida: 36% pulam (mediana de 12). Meta: 28% ou menos em 3 de 4. Decisão: 28/12.
+- YOUTUBE (só título): nos próximos 4 envios, começar com "E se você" + ação do dia a dia, sem hashtag no título, quando o vídeo cumprir isso. Partida: 1.148 a 1.392 views nos 5 que já estabilizaram. Meta: 1 de 4 acima de 2.500 em 48 h. Decisão: 28/12.
+- TIKTOK (só legenda): nos próximos 4 envios, a primeira linha é a pergunta do jeito que se busca ("e se a lua sumisse") e uma das 5 hashtags é #aprendanotiktok. Partida: 97 views em 14 h e 159 em 21 h. Meta: 200 em 24 h em 2 de 4. Decisão: 28/12.
+- FACEBOOK (só legenda): nos próximos 4 vídeos, trocar a primeira linha "Pergunta do dia..." pelo fato mais espantoso do vídeo, em até 12 palavras; a pergunta vai na linha seguinte. Não pedir para marcar nem mandar a alguém. Partida: 195 a 253 reproduções e 0 compartilhamentos em 12 vídeos. Meta: 2 de 4 acima de 300 ou com compartilhamento, em 48 h. Decisão: 28/12.
+
+Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
+
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
 Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram perto de 0 views; no TikTok, os 6 vídeos ficaram em 0. Nenhum aviso de restrição nas duas contas. Suspeitas: volume alto em conta nova ou forma de envio (Metricool e Zapier).
@@ -154,12 +163,16 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-2. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-3. E se você caísse num buraco negro? (roteiro no kit, alongar)
-4. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-5. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado)
-6. E se o sistema solar nunca tivesse existido?
+Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
+
+1. E se você saísse da nave sem traje? (vídeo 13, já produzido; não ensinar nada imitável; tirar daqui quando estiver em Publicados)
+2. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado; abrir com o bolo dando errado)
+3. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
+4. E se você caísse num buraco negro? (roteiro no kit, alongar)
+5. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+6. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+7. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+8. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -208,13 +221,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Som: o AAC pode estourar o pico depois do loudnorm. Usar `volume` + `alimiter=limit=0.63` e conferir pico abaixo de -1 dB.
 - O ffmpeg do ambiente pode trocar preset e crf por conta própria e gerar arquivo maior. Conferir o tamanho final (limite de 50 MB).
 - O Windsor lê comentários do cache no plano atual, então comentários muito recentes podem aparecer só na execução seguinte.
-- Comentários de 22/12/2026: 2 no YouTube, ambos piadas sobre o vídeo do Sol. Nenhum pedido.
 - 22/12/2026: `gerador/v3` tem buraco negro que entorta o céu (função `hole`), morro com telescópio, guarda-chuva, cometas, órbitas com nomes (`lab`), zona habitável, Terra que vira magma, cenários de gelo, deserto e magma, aspirador e quintal de dia. No vídeo 3 as órbitas largas cortavam a Terra na lateral: conferir quadros no meio e no fim de cada cena, não só um.
 - O arquivo juntado com `-c:v copy` ficou em 48,5 MB com 72 s, perto do limite de 50 MB. Vídeo mais longo que isso precisa ser recomprimido.
 - Não esperar a geração com `pgrep -f "render.py seg"` dentro de `bash -c`: o comando encontra a si mesmo e trava até o tempo limite. Olhar a palavra "done" nos registros.
 - O horário das 8:50 e o das 11:50 terminam cerca de 1 hora antes. Em 22/12 o vídeo 3 saiu às 11:14, depois da espera máxima de 20 minutos.
-- Comentários de 22/12/2026 (manhã): 1 no Instagram, piada respondida. Nenhum pedido.
-- YouTube em 22/12/2026 às 11:18: vídeo 1 com 1.090 views e 32 curtidas (13 h no ar); vídeo 2 com 684 views e 19 curtidas (3 h no ar).
 - Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20) e Buffer (11:14). Restam Metricool e Zapier.
 - A leitura do YouTube pelo Zapier (GET em youtube/v3/videos) dá views e situação do vídeo na hora, sem o atraso do Windsor. O campo de conteúdo sintético volta vazio nos 3 vídeos, mesmo quando o envio marca IA; o aviso fica na descrição.
 - 22/12/2026: `gerador/v4` tem chapéu de cozinheiro, frigideira, ovo com estados (cru, carvão, seco, gelo, cozido), picolé, fumaça e vapor, termômetro na tela (`thermo`), balão-cozinha com placa, vento, queda, chuva ácida e céu que muda durante a cena. Legendas em y 1470 para não cobrir o objeto que o Zé segura.
@@ -222,23 +232,15 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - As duas partes somaram mais de 50 MB no v4. Juntar com `-c:v libx264 -preset medium -b:v 4600k -maxrate 7000k -bufsize 12000k` deu 43 MB sem perda visível.
 - A geração levou cerca de 20 minutos em dois processos (não 9). Só juntar depois do "done" nos dois registros.
 - Metricool: agendar o YouTube para 3 minutos à frente. A publicação demora mais alguns minutos ("PUBLISHING") e o vídeo só aparece na lista do canal depois disso.
-- Comentários de 22/12/2026 (tarde, até 14:30): nenhum novo nas quatro redes.
-- YouTube em 22/12/2026 às 13:25: vídeo 1 com 1.147 views, vídeo 2 com 1.011 (5 h no ar) e vídeo 3 com 406 (2 h no ar). O formato "em cada planeta" segue forte.
 - Rotas do YouTube já usadas em 22/12/2026: Windsor (08:20), Buffer (11:14) e Metricool (14:31). Resta o Zapier para um dos dois horários da noite; o outro vai para "Pendentes YouTube".
 - 22/12/2026: `gerador/v5` tem rua de cidade com carros e prédios (dia, apagão, neve, mato, floresta), metrô com água que sobe, usina nuclear, ponte que cai em pedaços, Lua com pegadas e Terra ao fundo, pizza, boia, barata no gelo, capivaras, pássaros e barra de nível na tela (`fuel`).
 - Pegadas na Lua: a NASA (2016) corrigiu para dezenas de milhares de anos, não milhões. Muitos sites ainda repetem o número antigo. Conferir números "famosos" na fonte mais nova.
 - Se mudar só uma fala do fim, a primeira metade já gerada pode ser reaproveitada: conferir se os tempos das falas anteriores em `t.json` ficaram iguais.
 - A geração do v5 levou 16 minutos em dois processos.
-- Comentários de 22/12/2026 (18:15): nenhum novo. YouTube lido na hora pelo Zapier; Instagram, Facebook e TikTok pelo cache do Windsor.
-- Números de 22/12/2026 às 18:17, YouTube: vídeo 1 com 1.282 views, vídeo 2 com 1.284, vídeo 3 com 1.093 e vídeo 4 com 0 (3h40 no ar, público e processado, sem restrição visível na API; foi enviado pelo Metricool). Acompanhar. Canal com 14 inscritos.
-- Números do Instagram em 22/12/2026 (cerca de 17:30): vídeo 1 com 139 views, vídeo 2 com 1.501, vídeo 3 com 276 e vídeo 4 com 225 (3 h no ar).
 - Rotas do YouTube em 22/12/2026: as quatro já foram usadas (Windsor, Buffer, Metricool e Zapier). O vídeo das 21:50 fica em "Pendentes YouTube" e sai primeiro em 23/12.
 - 22/12/2026: `gerador/v6` tem poço de rocha que rola sem fim com 6 aparências (`wells`: terra com raízes e ossos, crosta com cristais, quente, manto, núcleo, gelo), Terra cortada com camadas e túnel (`globo`), chão com furo (`holeG`), quintal com cerca e casa, Polo Sul com bandeiras, Polo Norte com aurora, termômetro, contador grande (`big`) e estrelas de batida. Trilha nova com escala que só desce (`queda`).
 - A geração do v6 levou cerca de 9 minutos em dois processos. O vídeo ficou pronto às 20:45 e, com a espera máxima de 20 minutos, saiu às 21:07.
 - Temperatura no fundo do poço de Kola: a Scientific American diz 180 °C e o Guinness diz 210 °C. O vídeo usa "chega a 180".
-- Comentários de 22/12/2026 (noite, até 21:05): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 10 h, TikTok de cerca de 3 h.
-- Números de 22/12/2026 às 20:25, YouTube: vídeo 1 com 1.329 views, vídeo 2 com 1.289, vídeo 3 com 1.109, vídeo 4 com 0 (6 h no ar) e vídeo 5 com 0 (2 h no ar). Os vídeos 4 e 5 estão públicos e processados, sem restrição visível na API. Causa desconhecida: conferir no YouTube Studio.
-- Instagram em 22/12/2026 às 20:25: vídeo 1 com 139 views, vídeo 2 com 1.505 e 53 curtidas, vídeo 3 com 291, vídeo 4 com 274 e vídeo 5 com 112.
 - 22/12/2026 às 22:25, prints do dono: no YouTube Studio, vídeo 4 com 4 views e vídeo 5 com 0, ambos públicos e sem avisos. No TikTok, conta pública, sem notificação de violação, e 1 view depois que o próprio dono abriu os vídeos.
 - A falha de Shorts com 0 views reconhecida pelo YouTube em 21/12 já aparecia como resolvida na manhã de 22/12, antes dos vídeos 4 e 5. Não usar como explicação.
 - O limite de 1 envio por serviço por dia no YouTube é regra desta pauta. Não foi confirmado como bloqueio dos serviços.
@@ -246,25 +248,16 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 23/12/2026: `gerador/v7` tem avião de hélice com cabine (`AV`, `PM`), asas de penas nos braços (`wings`), terreno que rola sem fim com pista (`road`, `pista`), penhasco, Vênus com vulcões, nuvens de Júpiter com vento, sonda Galileo com paraquedas, lagos de Titã, velocímetro na tela (`gauge`) e avião que encolhe. Trilhas novas: `marcha`, `forno`, `gas` e `valsa`.
 - Vento de Júpiter: a página da Nasa sobre a sonda Galileo diz 640 metros por segundo, mas o estudo na Nature (1997) mediu cerca de 170 m/s (612 km/h) e o Space.com cita 640 km/h. Parece troca de unidade na página da Nasa. Usar "mais de 600 km/h". Conferir unidades em duas fontes.
 - A geração do v7 levou cerca de 17 minutos em dois processos. Juntar as partes leva mais de 2 minutos: usar tempo limite maior no comando.
-- Comentários de 23/12/2026 (até 08:17): nenhum novo. YouTube lido na hora; Instagram e Facebook por cache de cerca de 21 h; TikTok sem comentários.
-- Medição do teste, 23/12/2026 às 08:17. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4 e vídeo 5 com 0 (14 h no ar). Canal com 13 inscritos (14 em 22/12). TikTok (Windsor, 07:30): os 6 vídeos somam 6 views, de 0 a 2 cada.
-- Instagram em 23/12/2026 às 07:30: vídeo 1 com 140 views, vídeo 2 com 1.509, vídeo 3 com 348, vídeo 4 com 380, vídeo 5 com 114 e vídeo 6 com 263.
 - Facebook, 23/12/2026 às 08:18: vídeos 1 a 6 com 206 a 244 reproduções cada. Usar os campos `blue_reels_play_count` e `fb_reels_total_plays` do Windsor; `post_video_views` volta sempre 0 para reels e não indica falha.
 - 23/12/2026: `gerador/v8` tem praia completa (areia, mar com ondas e espuma, palmeiras, castelo) com 6 climas por paleta (`luar`, `breu`, `manha`, `neve`, `seca`, `esp`) e mistura entre elas (`mc`), Lua com crateras que some e volta, controle remoto, filhotes de tartaruga, barco, régua da maré, globo com eixo, Terra e Lua lado a lado, laço e corda. Trilhas novas: `calipso`, `furtivo` e `orbita`.
 - Maré e onda não são a mesma coisa: onda vem do vento, e continuaria existindo sem a Lua. Se alguém comentar isso, a pessoa está certa.
 - Inclinação da Terra sem Lua: o estudo de 1993 fala em 0 a 85 graus; cálculos mais novos (Lissauer, 2012 em diante) dão variação menor, de 20 a 25 graus de faixa. O vídeo diz só "balançaria bem mais", sem número.
 - A geração do v8 levou cerca de 9 minutos em dois processos, e juntar as partes levou 4 minutos. O vídeo ficou pronto às 10:49 e, com a espera máxima de 20 minutos, saiu às 11:11.
 - Comentários de 23/12/2026 (até 11:13): 1 novo no Instagram (vídeo 7), elogio respondido. Nenhum pedido. O número de comentários de cada post (`media_comments_count`) atualiza antes do texto; para ler o texto novo, pedir só a data do post em `date_from` e `date_to`.
-- Medição do teste, 23/12/2026 às 11:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.308, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 0 (recém-enviado). Canal com 13 inscritos. TikTok (Windsor, 10:27): os 6 vídeos somam 6 views, de 0 a 2 cada.
-- Instagram em 23/12/2026: às 10:27, vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 411, vídeo 4 com 440 e vídeo 5 com 117; às 11:13, vídeo 6 com 281 e vídeo 7 com 992 (3 h no ar, melhor começo desde o vídeo 2). Facebook às 11:13: vídeos 1 a 6 com 197 a 231 reproduções e vídeo 7 com 113.
 - 23/12/2026: `gerador/v9` tem praça do Equador que rola sem fim com casas e árvores que o vento arranca, voo de lado, vaca (com e sem boia), marco de pedra, onda gigante, globo que engorda no Equador e troca o mar de lugar (`eaT`, `seT`), nuvens que giram soltas, fundo do mar seco com navio e corais, cidade alagada, cama com gorro, contador de dias, dinossauro com relógio e corrida em cima da Terra. Trilhas novas: `galope`, `suspense`, `tuba`, `ninar` e `selva`; efeitos `freio` e `mu`.
 - Velocidade no Equador: 1.667 km/h (Esri e Astronomy). A Space.com e o Smithsonian dizem 1.100 milhas por hora (1.770 km/h), número alto demais. Usar "quase 1.700".
 - A geração do v9 levou 12 minutos em dois processos e juntar levou 2 minutos. Dá para refazer só uma cena: gerar os quadros dela em separado e trocar na junção (ver `gerador/v9/junta.sh`).
 - Dois comandos de espera na mesma leva rodam juntos, não em sequência: conferir a hora antes de publicar.
-- Comentários de 23/12/2026 (até 13:30): nenhum novo nas quatro redes.
-- Medição do teste, 23/12/2026 às 14:13. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.312, vídeo 3 com 1.117, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 576 (3 h no ar, enviado pelo Windsor; eram 304 às 13:25). O vídeo 6 já passou da meta de 300 em 6 h. Canal com 13 inscritos. TikTok (13:26): vídeo 8 com 31 views em 2 h, melhor resultado da conta; os outros 6 têm de 0 a 2.
-- Instagram em 23/12/2026 às 13:26: vídeo 1 com 141 views, vídeo 2 com 1.512, vídeo 3 com 425, vídeo 4 com 492, vídeo 5 com 122, vídeo 6 com 295, vídeo 7 com 1.221 e vídeo 8 com 161 (2 h no ar). Facebook às 13:38: vídeos 1 a 6 com 207 a 245 reproduções, vídeo 7 com 164 e vídeo 8 com 120.
-- Os três vídeos de comparar planetas (2, 4 e 7) são os mais vistos do Instagram: 1.512, 492 e 1.221. Os outros cinco vão de 122 a 425.
 - 23/12/2026: o Windsor grátis aceita 1 envio por dia ao YouTube somando todos os canais da conta (zera à meia-noite do Pacífico, 5:00 de Brasília). Essa vaga é do Zé Órbita das 11:50. O canal FhaaB Gamer (Windsor, conta 254098) é de outro projeto, na pasta `monzy/`: nunca publicar o Zé Órbita nele.
 - 23/12/2026: o Buffer grátis aceita 1 vídeo de YouTube por canal a cada 24 horas corridas. O canal FhaaB Gamer, agora no Buffer, não gasta a vaga do Zé Órbita. Em "Limit reached", conferir list_posts antes de repetir.
 - 23/12/2026: `gerador/v10` tem guarda-chuva que a chuva come (`umM.alphaTest`, de 0 a 0,8, com armação que sobra), sistema de chuva por instâncias (`drops`, `setD`) com ácido, cubos de gelo seco, granizo, cacos de vidro, gotas de metano, diamantes e chuva comum, nuvens que caem ou correm de lado (`nuv`), chão de Vênus com chumbo que derrete (`PB`), balde, raspadinha, fio de cabelo ampliado, planeta azul do vidro, Zé que achata (`crush`) e bosque com poças. Trilhas novas: `pingos`, `tango` e `sinos`.
@@ -272,22 +265,15 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Gota de Titã: a revista Astronomy diz quase 1 cm contra 6 mm na Terra; a AGU diz cerca do dobro; o Space.com diz 3 cm contra 1,1 cm. Usar "quase o dobro".
 - A geração do v10 levou 17 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 17:57 e, com a espera máxima de 20 minutos, saiu às 18:17.
 - `chk.py` e a geração passam do tempo limite se rodarem presos ao comando: usar `setsid nohup ... &` e olhar o registro.
-- Comentários de 23/12/2026 (até 17:36): nenhum novo nas quatro redes.
-- Medição do teste, 23/12/2026 às 17:36. YouTube: vídeo 1 com 1.373 views, vídeo 2 com 1.314, vídeo 3 com 1.126, vídeo 4 com 4, vídeo 5 com 1 e vídeo 6 com 1.024 (6h20 no ar, passou da meta de 300 em 6 h). Canal com 13 inscritos. TikTok: vídeo 8 com 94 views em 6 h (31 às 13:26); os outros 6 têm de 0 a 2.
-- 23/12/2026 às 18:19. Instagram: vídeo 6 com 307 views, vídeo 7 com 1.251, vídeo 8 com 165 e vídeo 9 com 127. Às 17:36: vídeo 1 com 141, vídeo 2 com 1.514, vídeo 3 com 425, vídeo 4 com 500 e vídeo 5 com 124. Facebook: vídeos 1 a 9 com 205 a 245 reproduções.
 - Pesquisa de 23/12/2026 (YouTube, por views): "em cada planeta" continua dominando (um dia, dormir, pular, correr, pizza, embaixadinha, violão), e "como chove em cada planeta" já existe em canais daqui e de língua espanhola. Os títulos com VOCÊ em maiúsculas e um verbo do dia a dia se repetem.
 - Análise das views zeradas, 23/12/2026 às 19:26 (pedida pelo dono). TikTok: vídeos 3 a 6 com 0% de "Para você" (as poucas views vieram do perfil) e 1 e 2 com 0 views; vídeos 8 e 10 com 100% de "Para você" (121 views em 5h15; 18 em 1h08). Todos saíram pelo Buffer, com a mesma marca de IA, então a forma de envio e a marca de IA não explicam sozinhas. A distribuição começou em 23/12, com menos posts por dia e conta de 2 dias; a causa exata não está provada.
-- YouTube, mesma hora: vídeos 1, 2, 3 e 6 com 1.109 a 1.382 views (Windsor e Buffer); 4 (Metricool) com 4 e 5 (Zapier) com 1. Os dois foram também o 4º e o 5º envios em cerca de 20 h, então volume e forma de envio continuam misturados: a etapa 2 separa isso. Vídeo 10 (Buffer) com 4 views em 1h08: conferir na próxima execução.
 - Retenção: TikTok, média de 9 a 10 s por view e 2% a 5% até o fim. Instagram, média de 35 s no vídeo 2 e 33 s no 7 (os mais vistos), contra 10 a 26 s nos outros. Os de comparar planetas seguram mais. Reforçar os primeiros 10 s. Campos: `video_impression_sources_*`, `video_average_time_watched`, `media_reel_avg_watch_time` (milissegundos).
-- Dados de 23/12/2026 às 19:32, sobre quantidade por dia. YouTube: vídeo 10 com 51 views em 1h13 (eram 4 às 19:25). TikTok: dia com 5 ou mais posts, 0 a 2 views cada; dia com 2 posts, 121 (5h20) e 18 (1h14). Instagram, sempre com 5 por dia: os do horário das 8:50 têm 1.515 e 1.257 views; os outros já com mais de 5 h no ar têm de 125 a 501. Facebook: 205 a 245 por vídeo em qualquer horário, sem sinal de que o volume atrapalhe. Amostra pequena: o horário da manhã e o formato de comparar planetas estão misturados.
 - Testar no Instagram: um tema que não compare planetas às 8:50 e um de planetas à noite, para separar horário de tema.
 - 23/12/2026: `gerador/v11` tem barba que cresce (`beard(tamanho,t)`, sai por baixo do vidro do capacete), casinha com placa na barba, despertador com ponteiros (`CK`), Mercúrio com crateras, Zé andando em cima de um planeta (`bola`), Sol que nasce e se põe com o céu mudando (`hr`, `ng`), dois bolos, bandeja com três refeições, placas OESTE e LESTE, jipinho de gorro, Saturno com ondas no anel, Urano deitado com o Zé no polo, lanterna que apaga e torres de dias. Trilha nova: `relogio`, que acelera conforme o dia encurta.
 - Duração do dia: há dois jeitos de contar. Mercúrio gira em 58,6 dias, mas de um amanhecer ao outro são 176; em Vênus, 243 e 117. O vídeo usa de amanhecer a amanhecer nos dois. A soma da viagem (sem a Terra) dá cerca de 296 dias. Se alguém corrigir com 59 ou 243, a pessoa fala do giro e também está certa.
 - Noite no polo de Urano: a Universe Today diz 42 anos e a EarthSky diz 21. O vídeo diz "passa de vinte anos", que vale nas duas.
 - A geração do v11 levou 23 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 21:08 e, com a espera máxima de 20 minutos, saiu às 21:28.
 - Comentários de 23/12/2026 (até 20:35): 3 no Instagram (vídeos 8, 9 e 10), todos palmas da mesma pessoa, respondidos. Nenhum pedido. Quando a leitura por data vier sem o texto novo, pedir de novo com outra lista de campos e `last_2dT`: foi o que trouxe os comentários.
-- Medição do teste, 23/12/2026. YouTube às 21:28: vídeo 1 com 1.385 views, vídeo 2 com 1.316, vídeo 3 com 1.128, vídeo 4 com 4, vídeo 5 com 2, vídeo 6 com 1.136 e vídeo 10 com 489 (3h10 no ar, enviado pelo Buffer). Os vídeos 6 e 10 já passaram da meta de 300 em 6 h. Canal com 14 inscritos. TikTok às 20:35: vídeo 8 com 126 views em 6h20 (passou da meta de 100 em 24 h), vídeo 10 com 48 em 2h15; os outros 6 têm de 0 a 2.
-- Instagram em 23/12/2026 às 20:35: vídeo 1 com 142 views, vídeo 2 com 1.515, vídeo 3 com 426, vídeo 4 com 504, vídeo 5 com 125, vídeo 6 com 313, vídeo 7 com 1.257, vídeo 8 com 168, vídeo 9 com 130 e vídeo 10 com 173 (3h15 no ar). Facebook: 2.212 reproduções somadas. O vídeo 11, de planetas e à noite, serve para o teste de horário contra tema.
 - 24/12/2026: `gerador/v12` tem mirante com cidade e churrasqueira em 5 climas (`tarde`, `fogo`, `esc`, `gelo`, `dia`), luva (`GLV`), asteroide com crateras e cauda (`AST`, `AT`), Everest, impacto e fuligem que se espalham pelo globo (`FU`), chuva de pedras (`SK`), sistema de partículas (`PT`), onda com cidade, prancha, toca em corte com bichinhos (`bicho`), nave e órbita do Dimorphos e mapa de asteroides. Trilhas novas: `samba`, `gelo` e `sapato`.
 - Asteroide: o "28 °C a menos" e os "quase 2 anos" vêm de simulação (NCAR, 2017), não de medição. O Imperial College fala em até 26 °C. A altura da onda muda com o tempo: citar sempre o minuto. A DART mudou a órbita de uma lua de asteroide de uns 160 m; desviar um de 10 km seria muito mais difícil, por isso o vídeo diz "dá pra tentar".
 - Texturas em shader próprio precisam de `wrapS=RepeatWrapping`, senão aparecem riscos na emenda. Asteroide longe no céu: material com `fog:false`.
@@ -296,3 +282,5 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Medição do teste, 24/12/2026 às 07:26. YouTube: vídeo 1 com 1.392 views, vídeo 2 com 1.323, vídeo 3 com 1.165, vídeo 4 com 263, vídeo 5 com 278, vídeo 6 com 1.144 e vídeo 10 com 1.198 (13 h no ar). Canal com 16 inscritos. Os vídeos 4 (Metricool) e 5 (Zapier) saíram do zero sozinhos entre 21:28 e 07:26: o atraso não é bloqueio permanente dessas rotas, mas a etapa 2 continua valendo.
 - TikTok, mesma hora (Windsor): vídeo 8 com 152 views, vídeo 10 com 90 em 13 h; os outros 6 de 0 a 2.
 - Instagram, mesma hora: vídeo 1 com 142 views, 2 com 1.520, 3 com 428, 4 com 505, 5 com 125, 6 com 316, 7 com 1.258, 8 com 176, 9 com 135, 10 com 344 (média de 42 s, a maior do canal) e 11 com 223 em 10 h. O vídeo 11, de planetas e à noite, ficou bem abaixo do 2 e do 7, de planetas e às 8:50: sinal a favor do horário da manhã. O vídeo 12, sem comparar planetas às 8:50, completa a comparação. Facebook: 2.491 reproduções somadas.
+- 24/12/2026 (estudo): correção do sinal de horário acima. O vídeo 12 saiu às 8:16 sem comparar planetas e tinha 158 views no Instagram com cerca de 3 h; o vídeo 7, no mesmo horário e idade, tinha 992. O horário da manhã sozinho não garante views. É 1 contra 1: indício, não prova. Detalhes em `ESTUDO.md`.
+- Medições antigas ficam em `METRICAS.md`; lições de fora e de dentro, em `SABEDORIA.md`.
