@@ -15,7 +15,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Funciona nos outros, falta testar
 
-- YouTube, duração: em 60 vídeos de "em cada planeta" e "buraco que atravessa a Terra" (desde 05/12/2026, incluindo um do Zé), 10 de 21 com até 45 s passaram de 10 mil views, contra 2 de 25 com mais de 60 s. Os 10 vêm de 7 canais. A busca foi por mais vistos e os canais são diferentes: não prova causa. PRECISA DE AUTORIZAÇÃO DO DONO, porque a regra é 61 a 75 s.
+- YouTube, duração: em 60 vídeos de "em cada planeta" e "buraco que atravessa a Terra" (desde 05/12/2026, incluindo um do Zé), 10 de 21 com até 45 s passaram de 10 mil views, contra 2 de 25 com mais de 60 s. Os 10 vêm de 7 canais. A busca foi por mais vistos e os canais são diferentes: não prova causa. Autorizado pelo dono em 24/12/2026; teste previsto de 26 a 28/12.
 - YouTube, sequência: o canal E se cosmos (cerca de 280 inscritos) teve 222 mil views com o buraco que atravessa a Terra e fez três continuações, com celular (139 mil), outra pessoa (34 mil) e cachorro (23 mil em 17 h). Os outros 7 curtos do canal têm mediana de 3,6 mil. Lição: quando um tema estourar, repetir com um objeto comum novo.
 - YouTube, título: no canal Rastro (cerca de 430 inscritos, vídeos de 33 a 40 s), 9 de 10 vídeos passaram de 26 mil views. Quase todos começam com "E Se Você" e uma ação (pular, chutar, levantar peso). Duração curta e título estão misturados.
 - TikTok: o Brasil tem feed STEM, para ciência e tecnologia. https://newsroom.tiktok.com/pt-br/feed-stem-brasil
@@ -36,7 +36,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Fila de testes
 
-1. YouTube: 4 vídeos de 25 a 35 s, se o dono autorizar.
+1. YouTube: 4 vídeos de 25 a 35 s (autorizado; de 26 a 28/12, decisão em 31/12).
 2. Todas: final que emenda no começo, para a pessoa rever.
 3. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
 4. Instagram: às 8:50, alternar "em cada planeta" e outro tema, para separar horário de tema.

@@ -13,11 +13,19 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - Sem comentários: seguir a fila de ideias.
 - 1 parte tem 61 a 75 s. História de ~2 min vira partes 1 e 2; de ~3 min, partes 1, 2 e 3. Cada parte passa de 60 s, faz sentido sozinha e a parte 2 em diante abre com resumo de até 5 s. Partes saem em horários seguidos.
 - Personagens: Zé e Nina, aprovados. Vozes aprovadas.
+- AUTONOMIA (dono, 24/12/2026: "Faça o teste e vai melhorando sem minha permissão, apenas me relate todo dia os resultados e o que você fez"): a tarefa de estudo decide e troca experimentos sozinha, inclusive de duração, e conta ao dono todo dia. Continua fora disso: gastar dinheiro, mudar conta ou senha, engajamento falso, trocar personagens ou vozes e a quantidade de envios do teste de entrega.
+- EXCEÇÃO à regra de 61 a 75 s: vídeo do teste de duração, descrito em "EXPERIMENTOS ATIVOS", tem de 25 a 35 s e sai só no YouTube.
 
 ## EXPERIMENTOS ATIVOS (1 por rede; a tarefa de estudo cuida desta seção)
 
 - INSTAGRAM (abertura, vale no vídeo das quatro redes): em 4 vídeos, 2 de "em cada planeta" e 2 de outro tema, abrir com um objeto comum já dando errado na mão ou no corpo do Zé, visível no primeiro quadro (guarda-chuva derretendo, ovo carbonizado), em vez de algo que sumiu ou parou. "Nina!" pode ficar. Partida: 36% pulam (mediana de 12). Meta: 28% ou menos em 3 de 4. Decisão: 28/12.
 - YOUTUBE (só título): nos próximos 4 envios, começar com "E se você" + ação do dia a dia, sem hashtag no título, quando o vídeo cumprir isso. Partida: 1.148 a 1.392 views nos 5 que já estabilizaram. Meta: 1 de 4 acima de 2.500 em 48 h. Decisão: 28/12.
+- YOUTUBE, PRÓXIMO TESTE (vídeo curto, autorizado pelo dono em 24/12): começa só quando o teste de título tiver 4 envios. Previsto: 26/12 às 11:50, 27/12 às 11:50 e 18:50 e 28/12 às 11:50. O das 18:50 de 26/12 fica normal, por causa do teste do postador.
+  - Nesses horários, produzir o vídeo normal de 61 a 75 s para Instagram, Facebook e TikTok e uma versão de 25 a 35 s, do mesmo tema, só para o YouTube. Um envio só no YouTube: nunca os dois.
+  - A versão curta tem roteiro próprio, não é corte seco: caixa da pergunta e desastre no primeiro segundo, 2 ou 3 fatos, uma virada e fim. Reaproveitar cenas já geradas; fala que mudar é gravada de novo. O convite pode ser só o selo na tela.
+  - Título no mesmo estilo do teste de título, para mudar só a duração. Arquivo com final `_curto.mp4`. Em Publicados, marcar "EXP YouTube curto 1 de 4" e a duração.
+  - Se a versão curta não ficar pronta ou boa, publicar a normal, não contar como teste e tentar no envio seguinte.
+  - Partida: 1.148 a 1.392 views com 61 a 76 s. Meta: 2 de 4 acima de 2.500 em 48 h. Olhar também o percentual assistido. Decisão: 31/12.
 - TIKTOK (só legenda): nos próximos 4 envios, a primeira linha é a pergunta do jeito que se busca ("e se a lua sumisse") e uma das 5 hashtags é #aprendanotiktok. Partida: 97 views em 14 h e 159 em 21 h. Meta: 200 em 24 h em 2 de 4. Decisão: 28/12.
 - FACEBOOK (só legenda): nos próximos 4 vídeos, trocar a primeira linha "Pergunta do dia..." pelo fato mais espantoso do vídeo, em até 12 palavras; a pergunta vai na linha seguinte. Não pedir para marcar nem mandar a alguém. Partida: 195 a 253 reproduções e 0 compartilhamentos em 12 vídeos. Meta: 2 de 4 acima de 300 ou com compartilhamento, em 48 h. Decisão: 28/12.
 

@@ -48,7 +48,7 @@ Fontes: YouTube Data API (vídeos VsP1iMfR9_k, -X48TmE-E-M, aJ2Ek2z9IO0, pncqNAx
 
 ### Franqueza sobre as regras
 
-A regra de 61 a 75 s pode estar segurando o YouTube. Ela só se justifica por dinheiro no TikTok, que pede vídeo de 1 min e também 10 mil seguidores; ainda estamos longe disso. Proposta que depende do dono: 4 vídeos de 25 a 35 s só no YouTube, com o resto igual. Nada mudou sem autorização.
+A regra de 61 a 75 s pode estar segurando o YouTube. Ela só se justifica por dinheiro no TikTok, que pede vídeo de 1 min e também 10 mil seguidores; ainda estamos longe disso. Proposta: 4 vídeos de 25 a 35 s só no YouTube, com o resto igual. O dono autorizou às 13 h de 24/12 e deu autonomia para melhorar sem perguntar, com relato diário. Previsto: 26 a 28/12, depois do teste de título; decisão em 31/12.
 
 ### Experimentos
 
