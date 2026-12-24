@@ -10,6 +10,13 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Não repetir a mesma ideia com outra cor: cada Short do dia usa um FORMATO diferente da lista abaixo.
 - Bonecos, cards e raposa só na parte do Monzy, e de preferência também com a tela real do Monzy.
 
+## Estilo sem gravação (24/12/2026, AGUARDANDO APROVAÇÃO DO DONO)
+
+- O dono disse que não vai gravar a tela ("não tem como ficar gravando") e pediu para criar a partir da pesquisa. Alternativa feita em `monzy/v3`: animação gráfica com números, relógio, quiz e avisos do jogo, sem nenhum personagem. Nomes de Pokémon só em texto.
+- Prontos, NÃO publicados: `monzy_05_24_mil_pontos.mp4` (dados), `monzy_06_qual_inicial.mp4` (quiz, voz pf_dora), `monzy_07_tres_erros.mp4` (contagem). Publicar só depois do sim do dono.
+- Se aprovado, este estilo passa a valer quando não houver gravação, sempre com formato visual novo.
+- Outros ganchos confirmados no site oficial: 18 ginásios (campeão ganha +25% de dano do tipo); 25 bosses lendários; bicicleta de até +250% de velocidade; guerra de guilds automática todo dia às 19h de Brasília; 1.277 espécies; 796 formas shiny; PvP de Bronze a Challenger a partir do nível 80.
+
 ## Montagem com gravação real
 
 - Tela em pé: gravação do jogo ocupa a largura toda, com zoom no que importa (o Pokémon, o brilho, a barra de vida, o número). Nada de tela inteira do PC pequenininha no meio.
