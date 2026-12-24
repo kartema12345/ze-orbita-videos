@@ -178,15 +178,14 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
 
-1. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado; abrir com o bolo dando errado)
-2. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
-3. E se você caísse num buraco negro? (roteiro no kit, alongar)
-4. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-5. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-6. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-7. E se o sistema solar nunca tivesse existido?
-8. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
-9. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
+1. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
+2. E se você caísse num buraco negro? (roteiro no kit, alongar)
+3. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+4. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+5. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+6. E se o sistema solar nunca tivesse existido?
+7. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
+8. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -211,6 +210,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 
 - 12 E se o asteroide dos dinossauros caísse hoje? (24/12/2026, horário das 8:50). Arquivo `videos/ze_orbita_12_asteroide_dos_dinossauros.mp4`. Fontes para a descrição do YouTube: https://www.nationalgeographic.com/animals/article/what-happened-day-dinosaurs-died-chicxulub-drilling-asteroid-science (64.000 km/h; pedras caindo pouco mais de 8 min depois, a 1.000 km), https://www.planetary.org/articles/will-an-asteroid-hit-earth (10 a 15 km), https://physicstoday.aip.org/quick-study/the-tsunami-triggered-by-the-chicxulub-impact (onda de 4,5 km aos 2,5 min e de 1,5 km aos 10 min), https://www.colorado.edu/today/2017/08/21/dinosaur-killing-asteroid-could-have-thrust-earth-2-years-darkness (quase 2 anos de escuro, 28 °C a menos em terra, quem se escondeu no chão), https://www.smithsonianmag.com/science-nature/dinosaur-killing-asteroid-impact-chicxulub-crater-timeline-destruction-180973075/ (75% das espécies), https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space (DART), https://www.cbc.ca/lite/story/1.7571724 (mais de 95% dos de 1 km ou mais; nenhum conhecido com chance relevante em 100 anos)
 
+- 14 Quantos anos você teria em cada planeta? (24/12/2026, horário das 14:50). Arquivo `videos/ze_orbita_14_quantos_anos_em_cada_planeta.mp4`. Fontes para a descrição do YouTube: https://spaceplace.nasa.gov/years-on-other-planets/ (ano de cada planeta em dias: 88, 225, 687, 4.333, 10.756, 30.687 e 60.190), https://science.nasa.gov/solar-system/temperatures-across-our-solar-system (Vênus, 464 °C), https://science.nasa.gov/missions/hubble/neptune-completes-its-first-circuit-around-the-sun-since-its-discovery (Netuno: descoberto em 1846, primeira volta em 2011), https://www.arxiv.org/abs/1707.04549 (K2-137 b, ano de 4,3 horas), https://science.nasa.gov/sun/facts (Sol: 230 milhões de anos por volta na galáxia), https://www.livescience.com/space/cosmology/how-many-times-has-the-sun-traveled-around-the-milky-way (cerca de 20 voltas, estimativa)
+
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
@@ -229,6 +230,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 24/12/2026 08:16 | 12 E se o asteroide dos dinossauros caísse hoje? | 75 s | IG 18175019404473905 | FB 1574605759061146_122100845019594318 (vídeo 4722261004726072) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Viu? Salvei o planeta! Me segue, que alguém tem que espalhar isso!" | Capa: "NÃO VAI CABER!" com a luva e o asteroide em brasa (hipótese: desproporção cômica chama mais que explosão) | Patinho: entre os asteroides, embaixo à direita da Terra (cerca de 57 a 64 s)
 
 - 24/12/2026 11:12 | 13 E se você saísse da nave sem traje? | 75 s | IG 18155114329600303 | FB 1574605759061146_122100951243594318 (vídeo 1327846619523669) | YT WpQXRpqvCv0 (Windsor), título "E se você abrisse a porta errada numa nave espacial?" (tipo: história) | TikTok Buffer 6b2d28362880381f195fcbce | EXP: YouTube 1 de 4, TikTok 1 de 4 e Facebook 1 de 4. Instagram não contou: o vídeo ficou pronto antes de a regra da abertura entrar na pauta | Convite: "Ó, me segue aí, vai, que eu ainda não achei o banheiro!" | Capa: "PORTA ERRADA!" com o Zé inchado, de pijama (hipótese: roupa comum no lugar errado chama mais que o perigo) | Patinho: boiando à esquerda do Zé, na cena do cronômetro (cerca de 7 a 11 s)
+
+- 24/12/2026 14:16 | 14 Quantos anos você teria em cada planeta? | 74 s | IG 17863731153697312 | FB 1574605759061146_122101081275594318 (vídeo 1007030685480350) | YT e TikTok: fora, por causa do teste de entrega | EXP: Instagram 1 de 4 (tema "em cada planeta", abre com o bolo soltando faíscas) e Facebook 2 de 4 | Convite: "Ó, me segue aí, vai, que eu não quero cantar parabéns sozinho!" | Capa: "EU FIZ 124 ANOS!" com barba branca e o bolo (hipótese: número absurdo com objeto comum chama mais que o planeta) | Patinho: em cima do bolo azul, à esquerda do Zé, na cena dos cinco bolos (cerca de 55 a 60 s)
 
 ## Aprendizados
 
@@ -307,3 +310,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Antes de publicar, rodar `git fetch` e reler a pauta: em 24/12 as regras de legenda mudaram durante a espera.
 - Comentários de 24/12/2026 (até 10:30): 1 novo no Instagram (vídeo 12), palmas de quem já comenta sempre, respondido curto. Nenhum pedido. Nada novo nas outras redes.
 - Medição do teste, 24/12/2026 às 10:28. YouTube: vídeo 1 com 1.392 views, 2 com 1.323, 3 com 1.176, 4 com 276, 5 com 279, 6 com 1.144 e 10 com 1.202. TikTok (Windsor): vídeo 8 com 155 e vídeo 10 com 96 (16 h no ar); os outros 6 de 0 a 2. Instagram: vídeo 10 com 495 (eram 344 às 07:26), vídeo 11 com 228 e vídeo 12 com 150 (2 h no ar).
+- 24/12/2026: `gerador/v14` tem bolos com velas e faíscas (`cake`, `sparks`), bolo que derrete com pingos e poça, chapéu de festa (`HAT`, `hatTo`), barba e bigode brancos, bengala, lousa e boné em Marte, cadeirão e babador em Júpiter, touca de bebê em Saturno, prato vazio e placa em Netuno, planeta e Sol com rosto (`face`), órbita com contador de dias ou anos, mundo de estrela anã vermelha, galáxia com o Sol dando voltas, sala de festa com bandeirinhas e balões, e o placar "idade" no alto da tela. Trilhas novas: `baiao`, `calor` e `recreio`.
+- Idades: conta com 30 anos da Terra, dias da Nasa e só anos completos (124, 48, 15, 2, 1, 0 e 0). Em Marte dá 15,95: quem disser 16 arredondou. As 20 voltas do Sol são estimativa; a órbita dele mudou com o tempo. Vela comum não acenderia em Mercúrio, sem ar: a do vídeo é de faísca. Se alguém comentar isso, a pessoa está certa.
+- Para trocar uma cena sem gerar tudo: `render.py seg INICIO FIM v14/c.mp4` e a junção com `trim` em `v14/junta.sh` (levou 2 minutos).
+- A geração do v14 levou 14 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 13:56 e, com a espera máxima de 20 minutos, saiu às 14:16.
+- Comentários de 24/12/2026 (até 14:17): nenhum novo nas quatro redes. Nenhum pedido e nenhuma diferença entre a contagem do Instagram e os comentários lidos.
+- Medição do teste, 24/12/2026 às 14:17. YouTube: vídeo 1 com 1.398 views, 2 com 1.326, 3 com 1.205, 4 com 741 (eram 276 às 10:28), 5 com 363, 6 com 1.149, 10 com 1.202 e 13 com 884 (3 h no ar, passou da meta de 300 em 6 h). TikTok (13:26): vídeo 8 com 159, 10 com 101 em 19 h (passou da meta de 100 em 24 h) e 13 com 38 em 2 h; os outros 6 de 0 a 2.
+- Mesma hora, Instagram: vídeo 10 com 1.206 (eram 495 às 10:28), 11 com 252, 12 com 231 e 13 com 94 (3 h no ar). Taxa de pulo do vídeo 13: 26%, contra 36% de mediana. Facebook: vídeo 13 com 183 reproduções em 3 h; vídeos 1 a 12 com 210 a 268.
