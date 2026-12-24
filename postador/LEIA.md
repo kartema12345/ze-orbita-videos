@@ -4,7 +4,7 @@ Roda sozinho no GitHub Actions, sem computador ligado. Envia os vídeos da fila 
 
 ## Como funciona
 
-- A cada 30 minutos lê `postador/fila/*.json`. Vídeos das próximas 12 horas sobem já programados; o YouTube publica na hora marcada.
+- A cada 30 minutos lê `postador/fila/*.json`. Vídeos das próximas 16 horas sobem já programados; o YouTube publica na hora marcada.
 - Depois que o vídeo sai, publica o comentário do canal. Fixar o comentário é manual: a API não tem essa função.
 - `config.json`: canais, limite em 24 h e `ligado`. Só posta em canal ligado e com o `channel_id` certo.
 - `estado.json`: o que já foi enviado. Não editar. Vídeo com `erro` ou `conferir` não é reenviado sozinho: conferir no YouTube Studio e, para tentar de novo, criar outro arquivo na fila.

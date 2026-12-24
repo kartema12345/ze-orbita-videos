@@ -6,7 +6,7 @@ API = os.environ.get('YT_API_BASE', 'https://www.googleapis.com')
 TOKEN = os.environ.get('YT_TOKEN_URL', 'https://oauth2.googleapis.com/token')
 GIT = os.environ.get('POSTADOR_GIT', '1') == '1'
 AGORA = dt.datetime.now(dt.timezone.utc)
-ANTECEDENCIA = dt.timedelta(hours=12)
+ANTECEDENCIA = dt.timedelta(hours=16)
 ATRASO_MAX = dt.timedelta(hours=24)
 
 
