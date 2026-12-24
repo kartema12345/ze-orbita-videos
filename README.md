@@ -48,3 +48,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v10/` gera o vídeo 10, "Como chove em cada planeta?" (75 s). Mesmos comandos, trocando `v1` por `v10`; `v10/capa.py` gera a capa, `v10/chk.py` confere as cenas e `v10/junta.sh` junta as partes com o som.
 
 `gerador/v11/` gera o vídeo 11, "Quanto dura um dia em cada planeta?" (74 s). Mesmos comandos, trocando `v1` por `v11`; `v11/capa.py` gera a capa, `v11/chk.py` confere as cenas e `v11/junta.sh` junta as partes com o som.
+
+`gerador/v12/` gera o vídeo 12, "E se o asteroide dos dinossauros caísse hoje?" (75 s). Mesmos comandos, trocando `v1` por `v12`; `v12/capa.py` gera a capa, `v12/chk.py` confere as cenas e `v12/junta.sh` junta as partes com o som.
