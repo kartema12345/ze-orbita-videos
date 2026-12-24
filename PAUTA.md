@@ -202,14 +202,13 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
 
-1. E se você jogasse bola em cada planeta? (até onde vai o chute; "em cada planeta" com ação do dia a dia)
-2. E se você caísse num buraco negro? (roteiro no kit, alongar)
-3. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-4. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-5. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-6. E se o sistema solar nunca tivesse existido?
-7. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
-8. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
+1. E se você caísse num buraco negro? (roteiro no kit, alongar)
+2. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+3. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+4. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+5. E se o sistema solar nunca tivesse existido?
+6. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
+7. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -256,6 +255,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 24/12/2026 11:12 | 13 E se você saísse da nave sem traje? | 75 s | IG 18155114329600303 | FB 1574605759061146_122100951243594318 (vídeo 1327846619523669) | YT WpQXRpqvCv0 (Windsor), título "E se você abrisse a porta errada numa nave espacial?" (tipo: história) | TikTok Buffer 6b2d28362880381f195fcbce | EXP: YouTube 1 de 4, TikTok 1 de 4 e Facebook 1 de 4. Instagram não contou: o vídeo ficou pronto antes de a regra da abertura entrar na pauta | Convite: "Ó, me segue aí, vai, que eu ainda não achei o banheiro!" | Capa: "PORTA ERRADA!" com o Zé inchado, de pijama (hipótese: roupa comum no lugar errado chama mais que o perigo) | Patinho: boiando à esquerda do Zé, na cena do cronômetro (cerca de 7 a 11 s)
 
 - 24/12/2026 14:16 | 14 Quantos anos você teria em cada planeta? | 74 s | IG 17863731153697312 | FB 1574605759061146_122101081275594318 (vídeo 1007030685480350) | YT e TikTok: fora, por causa do teste de entrega | EXP: Instagram 1 de 4 (tema "em cada planeta", abre com o bolo soltando faíscas) e Facebook 2 de 4 | Convite: "Ó, me segue aí, vai, que eu não quero cantar parabéns sozinho!" | Capa: "EU FIZ 124 ANOS!" com barba branca e o bolo (hipótese: número absurdo com objeto comum chama mais que o planeta) | Patinho: em cima do bolo azul, à esquerda do Zé, na cena dos cinco bolos (cerca de 55 a 60 s)
+
+- 24/12/2026 18:18 | 15 E se você jogasse bola em cada planeta? | 71 s | IG 18126450598945148 | FB 1574605759061146_122101225545594318 (vídeo 1897960247887653) | YT 6_7s6QRJqPg (Buffer 6b2d8cab17c09749fe2029e9, 18:21), título igual à pergunta (tipo: curiosidade, "E se você" + ação do dia a dia) | TikTok Buffer 6b2d8c12a2e99338950ae0d0 | EXP: Instagram 2 de 4 (tema "em cada planeta", abre com a bola derretida no pé), YouTube 2 de 4, TikTok 2 de 4 e Facebook 3 de 4 | Convite: "Gente, segue o Zé, vai! Meu time tá sem goleiro!" | Capa: "DERRETEU NO MEU PÉ!" (hipótese: a mesma imagem do primeiro quadro, com objeto comum destruído, chama mais que o planeta) | Patinho: em cima da pedra da direita na barreira de Marte (cerca de 22 a 26 s)
 
 ## Aprendizados
 
@@ -341,3 +342,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Comentários de 24/12/2026 (até 14:17): nenhum novo nas quatro redes. Nenhum pedido e nenhuma diferença entre a contagem do Instagram e os comentários lidos.
 - Medição do teste, 24/12/2026 às 14:17. YouTube: vídeo 1 com 1.398 views, 2 com 1.326, 3 com 1.205, 4 com 741 (eram 276 às 10:28), 5 com 363, 6 com 1.149, 10 com 1.202 e 13 com 884 (3 h no ar, passou da meta de 300 em 6 h). TikTok (13:26): vídeo 8 com 159, 10 com 101 em 19 h (passou da meta de 100 em 24 h) e 13 com 38 em 2 h; os outros 6 de 0 a 2.
 - Mesma hora, Instagram: vídeo 10 com 1.206 (eram 495 às 10:28), 11 com 252, 12 com 231 e 13 com 94 (3 h no ar). Taxa de pulo do vídeo 13: 26%, contra 36% de mediana. Facebook: vídeo 13 com 183 reproduções em 3 h; vídeos 1 a 12 com 210 a 268.
+- 24/12/2026: `gerador/v15` tem bola de futebol própria (`BO`) que derrete ou murcha (`deform('derrete'|'murcha', k)`), chute com a perna (`kick`, `swing`, `F_` põe cada pé onde quiser), trave com rede (`goal`), linhas de campo que seguem o relevo (`risco`, `hy`), voo da bola com placar de metros (`placar`), barreira de pedras com olhos (`BAR`), cartão amarelo, setas de pressão, Zé agarrado na trave com vento, Deimos com crateras (`DB`), camisa 10 (`N10`), Estação Espacial por dentro com dois cosmonautas inventados (`boneco`) e estádio com torcida. Trilha nova: `torcida`; efeitos `apito`, `chute`, `quique` e `galera`. Caixa da pergunta menor, sem véu no quadro 0.
+- Cenas de chute: olhar da câmera em y perto de 1, para o pé e a bola ficarem acima da legenda.
+- Distâncias do chute (209 m em Mercúrio, 46 m na Terra) são conta nossa: bola de 430 g a 100 km/h e 45 graus, com freio do ar só na Terra. Em Marte o estudo de Leicester diz que o efeito some; NÃO achamos fonte para "a curva inverte". A bola que foi à Estação em 2018 foi usada na cerimônia de abertura da Copa, não no jogo. A bola que escapa de Deimos continua em volta de Marte: se alguém comentar isso, a pessoa está certa.
+- A geração do v15 levou 12 minutos em dois processos e juntar levou 2 minutos. Ficou pronto às 17:56 e, com a espera máxima de 20 minutos, saiu às 18:18. O YouTube pelo Buffer só abre 24 h depois do último envio por ele: em 25/12 a vaga abre às 18:21, mas o das 18:50 sai pelo postador.
+- Comentários de 24/12/2026 (até 18:21): 1 novo no Instagram (vídeo 14), só palmas de quem sempre comenta. Reexibido por garantia e registrado sem resposta, para o dono curtir. Nenhum pedido e nenhuma diferença entre a contagem do Instagram e os comentários lidos.
+- Medição do teste, 24/12/2026 às 17:43. YouTube: vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.206, 4 com 1.079 (eram 741 às 14:17), 5 com 460, 6 com 1.150, 10 com 1.206 e 13 com 1.292 (6h30 no ar). Os 3 enviados durante o teste de entrega (6, 10 e 13) passaram de 1.000, e o 4 se recuperou sozinho. Canal com 28 inscritos (20 de manhã). TikTok (cerca de 17:35): vídeo 8 com 226, 10 com 107 e 13 com 169 em 6 h, com 16 s de média; os outros 6 de 0 a 2.
+- Mesma hora, Instagram: vídeo 10 com 1.220, 11 com 260, 12 com 329, 13 com 138 (7 h) e 14 com 181 (4 h). Facebook às 18:21: vídeo 12 com 241, 13 com 217 e 14 com 63 em 4 h.
