@@ -103,6 +103,10 @@ Só para a tarefa de estudo; a produção pode pular esta seção. Prioridade: a
 - Guardar o que já foi aprendido em `SABEDORIA.md`, por rede e por assunto, sem repetir: "comprovado no Zé", "funciona nos outros, falta testar" e "testado e não funcionou". Ler antes de pesquisar e buscar só o que falta.
 - As lições boas entram em uma fila de testes, da mais promissora para a menos. Continua valendo 1 teste por rede de cada vez.
 
+## Comentários ocultos pelo Instagram (pedido do dono, 24/12/2026)
+
+O dono não quer comentário bom escondido. O filtro do Instagram oculta alguns e o Windsor não entrega o texto nem o id deles, só os conta em `media_comments_count`. A cada rodada, comparar por vídeo `media_comments_count` com os comentários e respostas recebidos (`comment_id`). Se a conta for maior, dizer no resumo ao dono em qual vídeo e quantos podem estar ocultos, para ele tocar em Reexibir; avisar uma vez por diferença nova. A diferença também pode ser atraso na leitura: dizer "podem estar ocultos". Nunca usar `hide_comment` nem `delete_comment` sem o dono pedir.
+
 ## Pergunta boa
 
 Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, espaço, corpo, Terra) e não repete vídeo recente. Recusar: perigo que alguém possa imitar, violência, sexo, política, religião, pessoa real, personagem ou marca de terceiros, saúde individual.
