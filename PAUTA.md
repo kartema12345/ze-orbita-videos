@@ -126,14 +126,13 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 ## Fila de ideias
 
-1. E se você passasse um dia em cada planeta? (quanto dura o dia; o formato "em cada planeta" é o que mais rende)
-2. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
-3. E se o asteroide dos dinossauros caísse hoje?
-4. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-5. E se você caísse num buraco negro? (roteiro no kit, alongar)
-6. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-7. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado)
-8. E se o sistema solar nunca tivesse existido?
+1. E se você saísse da nave sem traje? (roteiro no kit, alongar; não ensinar nada imitável)
+2. E se o asteroide dos dinossauros caísse hoje?
+3. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+4. E se você caísse num buraco negro? (roteiro no kit, alongar)
+5. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+6. Quantos anos você teria em cada planeta? (festa de aniversário que dá errado)
+7. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -154,6 +153,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 
 - 09 E se a Terra parasse de girar? (23/12/2026, horário das 14:50). Arquivo `videos/ze_orbita_09_e_se_a_terra_parasse_de_girar.mp4`. Fontes para a descrição do YouTube: https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/ (1.668 km/h no Equador, ar e água continuam, ventos), https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen (só fica o que está preso na rocha; meio ano de dia e meio de noite), https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning (barriga de água de 8 km, mar nos polos, Canadá, Europa e Rússia cobertos), https://www.utoronto.ca/news/astrophysicists-reveal-why-earths-day-was-constant-over-billion-years (1,7 milésimo de segundo por século), https://newatlas.com/science/dinosaurs-shorter-days-longer-years-fossil-shells (dia de 23,5 h há 70 milhões de anos)
 
+- 11 Quanto dura um dia em cada planeta? (23/12/2026, horário das 21:50). Arquivo `videos/ze_orbita_11_quanto_dura_um_dia_em_cada_planeta.mp4`. Fontes para a descrição do YouTube: https://spaceplace.nasa.gov/all-about-venus/ (Sol nasce no oeste, a cada 117 dias), https://coolcosmos.ipac.caltech.edu/ask/23-How-long-is-a-day-on-Mercury- (176 dias, o dobro do ano de Mercúrio), https://www.popsci.com/?p=33582 (o amanhecer em Mercúrio anda a 2,2 milhas por hora, cerca de 3,5 km/h), https://csmonitor.com/Science/2012/0904/What-is-it-like-to-live-on-Mars-time-One-family-finds-out (Marte: 39 min 35 s a mais), https://www.universetoday.com/articles/days-of-the-planets (Júpiter 9 h 55 min, Netuno 16 h), https://www.jpl.nasa.gov/news/scientists-finally-know-what-time-it-is-on-saturn/ (Saturno 10 h 33 min 38 s, 2019), https://www.universetoday.com/articles/how-long-is-a-year-on-uranus (42 anos de noite no polo de Urano)
+
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
@@ -166,6 +167,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 23/12/2026 11:11 | 08 E se a Lua sumisse? | 75 s | IG 18165208963511936 | FB 1574605759061146_122100118155594318 (vídeo 1717879099848059) | YT fora, por causa do teste de entrega | TikTok Buffer 6b2bd699ff3a78fdea533ec1 | Convite: "Me segue, vai! Alguém tem que me ajudar com essa corda!" | Patinho: na fila das tartarugas, à esquerda do Zé (cerca de 16 a 21 s)
 - 23/12/2026 14:13 | 09 E se a Terra parasse de girar? | 75 s | IG 17967666177080575 | FB 1574605759061146_122100237765594318 (vídeo 1593235602837172) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Me segue agora, vai, que eu não posso parar pra pedir de novo!" | Patinho: no fundo do mar, entre os corais, à esquerda do Zé (cerca de 35 a 37 s)
 - 23/12/2026 18:17 | 10 Como chove em cada planeta? | 75 s | IG 18125089550600985 | FB 1574605759061146_122100395595594318 (vídeo 1170805768891752) | YT 8nWuDMXLTyY (Buffer 6b2c3a9f3503cc1080ca91fe), título "Em qual planeta a chuva NUNCA chega ao chão?" (tipo: curiosidade) | TikTok Buffer 6b2c3a940af4bcbb626356ef | Convite: "Ó, me segue aí, vai, que hoje eu só levei chuva!" | Capa: "CHUVA DE ÁCIDO!" com o guarda-chuva furado (hipótese: objeto comum destruído chama mais que o planeta) | Patinho: no lago de Titã, à direita do Zé (cerca de 45 a 53 s)
+
+- 23/12/2026 21:28 | 11 Quanto dura um dia em cada planeta? | 74 s | IG 18138863548737256 | FB 1574605759061146_122100491331594318 (vídeo 1181572364616724) | YT e TikTok: fora, por causa do teste de entrega | Convite: "Ó, me segue aí, vai, que alguém tem que me avisar que dia é hoje!" | Capa: "MEU DIA NÃO ACABA!" com o Zé barbudo, o Sol e o despertador (hipótese: mudança absurda no personagem chama mais que o planeta) | Patinho: andando no anel de Saturno (cerca de 43 a 49 s)
 
 ## Aprendizados
 
@@ -247,3 +250,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Retenção: TikTok, média de 9 a 10 s por view e 2% a 5% até o fim. Instagram, média de 35 s no vídeo 2 e 33 s no 7 (os mais vistos), contra 10 a 26 s nos outros. Os de comparar planetas seguram mais. Reforçar os primeiros 10 s. Campos: `video_impression_sources_*`, `video_average_time_watched`, `media_reel_avg_watch_time` (milissegundos).
 - Dados de 23/12/2026 às 19:32, sobre quantidade por dia. YouTube: vídeo 10 com 51 views em 1h13 (eram 4 às 19:25). TikTok: dia com 5 ou mais posts, 0 a 2 views cada; dia com 2 posts, 121 (5h20) e 18 (1h14). Instagram, sempre com 5 por dia: os do horário das 8:50 têm 1.515 e 1.257 views; os outros já com mais de 5 h no ar têm de 125 a 501. Facebook: 205 a 245 por vídeo em qualquer horário, sem sinal de que o volume atrapalhe. Amostra pequena: o horário da manhã e o formato de comparar planetas estão misturados.
 - Testar no Instagram: um tema que não compare planetas às 8:50 e um de planetas à noite, para separar horário de tema.
+- 23/12/2026: `gerador/v11` tem barba que cresce (`beard(tamanho,t)`, sai por baixo do vidro do capacete), casinha com placa na barba, despertador com ponteiros (`CK`), Mercúrio com crateras, Zé andando em cima de um planeta (`bola`), Sol que nasce e se põe com o céu mudando (`hr`, `ng`), dois bolos, bandeja com três refeições, placas OESTE e LESTE, jipinho de gorro, Saturno com ondas no anel, Urano deitado com o Zé no polo, lanterna que apaga e torres de dias. Trilha nova: `relogio`, que acelera conforme o dia encurta.
+- Duração do dia: há dois jeitos de contar. Mercúrio gira em 58,6 dias, mas de um amanhecer ao outro são 176; em Vênus, 243 e 117. O vídeo usa de amanhecer a amanhecer nos dois. A soma da viagem (sem a Terra) dá cerca de 296 dias. Se alguém corrigir com 59 ou 243, a pessoa fala do giro e também está certa.
+- Noite no polo de Urano: a Universe Today diz 42 anos e a EarthSky diz 21. O vídeo diz "passa de vinte anos", que vale nas duas.
+- A geração do v11 levou 23 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 21:08 e, com a espera máxima de 20 minutos, saiu às 21:28.
+- Comentários de 23/12/2026 (até 20:35): 3 no Instagram (vídeos 8, 9 e 10), todos palmas da mesma pessoa, respondidos. Nenhum pedido. Quando a leitura por data vier sem o texto novo, pedir de novo com outra lista de campos e `last_2dT`: foi o que trouxe os comentários.
+- Medição do teste, 23/12/2026. YouTube às 21:28: vídeo 1 com 1.385 views, vídeo 2 com 1.316, vídeo 3 com 1.128, vídeo 4 com 4, vídeo 5 com 2, vídeo 6 com 1.136 e vídeo 10 com 489 (3h10 no ar, enviado pelo Buffer). Os vídeos 6 e 10 já passaram da meta de 300 em 6 h. Canal com 14 inscritos. TikTok às 20:35: vídeo 8 com 126 views em 6h20 (passou da meta de 100 em 24 h), vídeo 10 com 48 em 2h15; os outros 6 têm de 0 a 2.
+- Instagram em 23/12/2026 às 20:35: vídeo 1 com 142 views, vídeo 2 com 1.515, vídeo 3 com 426, vídeo 4 com 504, vídeo 5 com 125, vídeo 6 com 313, vídeo 7 com 1.257, vídeo 8 com 168, vídeo 9 com 130 e vídeo 10 com 173 (3h15 no ar). Facebook: 2.212 reproduções somadas. O vídeo 11, de planetas e à noite, serve para o teste de horário contra tema.

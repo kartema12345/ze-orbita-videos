@@ -46,3 +46,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v9/` gera o vídeo 9, "E se a Terra parasse de girar?" (75 s). Mesmos comandos, trocando `v1` por `v9`; `v9/capa.py` gera a capa, `v9/chk.py` confere as cenas e `v9/junta.sh` junta as partes com o som.
 
 `gerador/v10/` gera o vídeo 10, "Como chove em cada planeta?" (75 s). Mesmos comandos, trocando `v1` por `v10`; `v10/capa.py` gera a capa, `v10/chk.py` confere as cenas e `v10/junta.sh` junta as partes com o som.
+
+`gerador/v11/` gera o vídeo 11, "Quanto dura um dia em cada planeta?" (74 s). Mesmos comandos, trocando `v1` por `v11`; `v11/capa.py` gera a capa, `v11/chk.py` confere as cenas e `v11/junta.sh` junta as partes com o som.
