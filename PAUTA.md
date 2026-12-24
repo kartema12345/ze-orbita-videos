@@ -123,8 +123,8 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
   - Elogio: "Valeu demais!", "Obrigado, mano 🙏". Pergunta: o fato direto, em 1 frase, como no WhatsApp. Pedido bom: "Boa, vou fazer esse 👊". Correção certa: "Verdade, vacilo meu. Valeu!".
   - Mesma pessoa com vários comentários ou emojis: responder um só, curto. Registrar os outros com "sem resposta".
   - Não precisa responder tudo. Emoji solto pode ficar sem resposta.
-  - Convite para seguir: uma vez por pessoa. Na primeira resposta a alguém novo, terminar com um convite curto e falado, variando entre pessoas. Ex.: "Valeu! Me segue aí pra não perder os próximos 🚀", "Boa! Segue aí que tem mais". No YouTube, "se inscreve aí".
-  - Quem já recebeu o convite não recebe de novo, em nenhum vídeo. Também não convidar quem disse que já segue nem quem comenta sempre: para essas pessoas, só a reação ("Tmj 👊", "😂😂").
+  - Convite para seguir (correção do dono, 24/12/2026: "tem que parar de ficar pedindo pra seguir toda hora se ele já segue"): as ferramentas não mostram quem segue. Por isso, só convidar na PRIMEIRA resposta da vida a uma pessoa, e só se o comentário não der sinal de que ela já segue. Se já houver qualquer resposta do canal a ela, em qualquer vídeo, ou se ela já comentou antes, nunca convidar. Na dúvida, não convidar. Convite curto e falado: "Valeu! Me segue aí pra não perder os próximos 🚀". No YouTube, "se inscreve aí".
+  - Já segue, confirmado pelo dono: a pessoa que escreveu o comentário 18146045887724339 do Instagram (é quem mais comenta). Nunca mais convidar, em nenhum vídeo.
   - Sinais de texto de IA, para cortar: duas frases certinhas em série, exclamação em tudo, emoji temático no fim, repetir o que a pessoa disse, piada elaborada, agradecimento longo.
   - Teste antes de enviar: "eu digitaria isso com o polegar em 3 segundos?" Se não, encurtar.
   - Base: em 24/12, lidos 298 fios de 3 canais do nicho (Seu Universo, OssudoLab, FatoInsano). Só 23 respostas, quase todas entre o público, com mediana de 2 palavras; nenhum dos 3 donos respondeu nessa amostra. Um 4º canal responde com textos longos cheios de emoji: é o que não fazer.
