@@ -56,14 +56,22 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 ## Prontos sem publicar
 
-- 02 `monzy/monzy_02_jogo_que_luta_sozinho.mp4` | 43 s
-- 03 `monzy/monzy_03_shiny_1_em_24_mil.mp4` | 42 s
-- 04 `monzy/monzy_04_qual_hunt_escolher.mp4` | 40 s
+- 03 `monzy/monzy_03_shiny_1_em_24_mil.mp4` | 42 s | título e descrição em `monzy/monzy_03_descricao.txt` | entregue ao dono em 24/12 para ele subir à mão, se quiser: conferir no canal antes de enviar
+- 04 `monzy/monzy_04_qual_hunt_escolher.mp4` | 40 s | título e descrição em `monzy/monzy_04_descricao.txt` | mesma observação
+
+## Limite de envio (descoberto em 24/12/2026)
+
+- O Buffer recusou o 2º e o 3º Short do dia: "maximum number of posts YouTube allows in a day (1)". Zapier e Metricool estão ligados só ao canal do Zé Órbita: não usar para o Monzy.
+- Para chegar a 3 por dia, o dono precisa ligar o FhaaB Gamer em outra rota (sugestão: uma segunda conexão do YouTube no Zapier). Até lá: 1 por dia pelo Buffer e os outros entregues prontos.
+
+## Agendados
+
+- 24/12/2026 11:40 | 02 Esse jogo de Pokémon luta sozinho enquanto você toma café | Buffer 6b2cff572880381f195115cf | `monzy/monzy_02_jogo_que_luta_sozinho.mp4` | confirmar se saiu e passar para Publicados
 
 ## Publicados
 
-- 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1`
-- 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12/2026
+- 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1` | 5 views em 24/12 8:17
+- 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12, 46 em 24/12 8:17
 
 ## Comentários respondidos (ids)
 
