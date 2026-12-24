@@ -2,6 +2,42 @@
 
 Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
 
+## REPROVADO PELO DONO (24/12/2026, vale acima de tudo)
+
+- Bonecos inventados estão PROIBIDOS nos vídeos sobre o jogo: "não tem nada a ver com o jogo", "ninguém vai querer jogar". Os vídeos 02, 03 e 04 foram reprovados: não publicar. O 02 está como rascunho no Buffer (6b2cff572880381f195115cf).
+- O jogo é de Pokémon e o vídeo tem de mostrar o jogo de verdade: GRAVAÇÃO DE TELA real do PokeIdle.io, feita pelo dono, em `monzy/gravacoes/`. Não desenhar Pokémon nem imitar a tela do jogo, e não baixar vídeo de outros canais.
+- Sem gravação que sirva para o roteiro: não produzir nem publicar. Lembrar o dono, em uma frase, de qual gravação falta.
+- Não repetir a mesma ideia com outra cor: cada Short do dia usa um FORMATO diferente da lista abaixo.
+- Bonecos, cards e raposa só na parte do Monzy, e de preferência também com a tela real do Monzy.
+
+## Montagem com gravação real
+
+- Tela em pé: gravação do jogo ocupa a largura toda, com zoom no que importa (o Pokémon, o brilho, a barra de vida, o número). Nada de tela inteira do PC pequenininha no meio.
+- Cortes a cada 2 a 3 s. Abrir pelo melhor momento da gravação. Manter o som do jogo baixo sob a voz.
+- Legendas, voz, trilha e cartão final: reaproveitar `monzy/v2` (voz.py, legenda, planos, fim).
+- Esconder nick, chat, e-mail e saldo, se aparecerem.
+
+## Formatos e ideias (jogo na maior parte, Monzy nos últimos 8 a 10 s)
+
+1. FLAGRA: shiny aparecendo e sendo capturado | Monzy: aviso de shiny no Mercado
+2. ESCOLHA: Bulbasaur, Charmander ou Squirtle? Vota nos comentários | Monzy: guia Começando agora
+3. DUELO: 10 minutos na hunt A contra 10 na hunt B, com os números reais na tela | Monzy: avaliador de hunts
+4. ADIVINHA: quanto vale esse shiny? Pausa e chuta | Monzy: Precificador
+5. ERRO QUE CUSTA CARO: o time inteiro caiu e lá se foram 10% do XP do nível | Monzy: avaliador de hunts
+6. CONTAGEM: 30 segundos para jogar a bola antes de o corpo sumir | Monzy: 4 contas numa janela
+7. ANTES E DEPOIS: a evolução ao vivo | Monzy: guia
+8. CHEFÃO: o Pokémon gigante contra o meu time | Monzy: 4 contas
+9. QUEM GANHA?: PvP automático, para no meio e pergunta | Monzy: 4 contas
+10. DO ZERO: primeiros 5 minutos numa conta nova, em 40 segundos | Monzy: grátis com 1 conta
+
+## Fatos a mais (blog de fã https://pokeidle.blog.br, verificado por eles em 22/12/2026; conferir na gravação)
+
+- Só para maiores de 18. Iniciais: Bulbasaur, Charmander e Squirtle.
+- Área acima do nível do treinador fica trancada. O time todo caiu: perde 10% do XP do nível atual e volta ao Centro Pokémon com cura grátis.
+- Evoluir pede o nível certo e uma pedra do tipo.
+- DIVERGÊNCIA: PvP a partir do nível 80 (site oficial) ou 150 (blog). Não citar nível até conferir.
+- Planos do Monzy: o vitalício saiu de venda por decisão do dono em 23/12. Não citar. Conferir os planos no site.
+
 ## Regras do dono (24/12/2026, valem acima das anteriores)
 
 - 3 SHORTS por dia no YouTube, canal FhaaB Gamer (UCi8CZ6fV7Ei6evgk2FBpruQ). Leitura e comentários: Windsor `youtube`, conta 254098. Nunca usar a conta 243498 (Zé Órbita).
@@ -16,7 +52,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Vertical, 1080x1920, 30 a 55 s, 30 quadros por segundo. Links de Shorts não são clicáveis (https://support.google.com/youtube/answer/13748639): mostrar os endereços na tela.
 - Um assunto por Short, gancho visual nos 2 primeiros segundos, pergunta no final. Não repetir roteiro.
 - Partir de `monzy/v2`: roteiro.py (falas dos 3), voz.py, main.js (cenas; `?v=a|b|c`), render.py (`python3 render.py a still 1 5` ou `python3 render.py a saida.mp4`). Servidor local na porta 8798, dentro da pasta da versão. Cada vídeo leva cerca de 1 minuto.
-- Usar gravações de tela reais assim que o dono mandar. Até lá, "telas ilustrativas" e bichinhos inventados.
+- Usar gravações de tela reais assim que o dono mandar. Sem gravação, não produzir.
 
 ## Fatos confirmados do jogo (lidos em https://pokeidle.io em 24/12/2026)
 
@@ -38,26 +74,11 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Não divulgar o farming de pontos da Twitch e da Kick: simular audiência é o tipo de coisa que essas plataformas combatem.
 - Não divulgar o up automático (Auto) até o dono confirmar que leu os Termos do PokeIdle.io e que é permitido.
 - Avisar no vídeo ou na descrição que é um projeto independente, não oficial.
-- Fatos de preço: grátis, 1 conta; mensal R$ 4,90, 4 contas, 30 dias, sem renovação automática; vitalício R$ 99,90. Conferir o site antes de cada vídeo.
-
-## Fila (jogo primeiro, Monzy no final)
-
-1. PvP automático: como funciona a partir do nível 80 | Monzy: 4 contas
-2. XP Share da casa: treinar um pokémon sem usar ele | Monzy: guia Começando agora
-3. Grátis de verdade? O que é pago e o que não é | Monzy: grátis com 1 conta
-4. Primeiros níveis: o que fazer primeiro (dicas do dono) | Monzy: guia Começando agora
-5. Quanto vale o seu shiny? | Monzy: Precificador (Pro)
-6. Conta principal em XP e as outras em shiny | Monzy: 4 contas lado a lado
-7. 30 segundos: por que você perde captura | Monzy: aviso de shiny
-8. PC ou celular: dá pra usar a mesma conta | Monzy: programa de Windows
-9. Do Bronze ao Challenger: os ranks do PvP | Monzy: 4 contas
-10. Shiny barato no Mercado da Comunidade | Monzy: Ajudante do Mercado
-11. Como instalar o Monzy com segurança e o aviso do Windows
+- Fatos de preço: grátis, 1 conta; mensal R$ 4,90, 4 contas, 30 dias, sem renovação automática. Conferir o site antes de cada vídeo.
 
 ## Prontos sem publicar
 
-- 03 `monzy/monzy_03_shiny_1_em_24_mil.mp4` | 42 s | título e descrição em `monzy/monzy_03_descricao.txt` | entregue ao dono em 24/12 para ele subir à mão, se quiser: conferir no canal antes de enviar
-- 04 `monzy/monzy_04_qual_hunt_escolher.mp4` | 40 s | título e descrição em `monzy/monzy_04_descricao.txt` | mesma observação
+(nenhum: 02, 03 e 04 reprovados)
 
 ## Limite de envio (descoberto em 24/12/2026)
 
@@ -66,7 +87,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 ## Agendados
 
-- 24/12/2026 11:40 | 02 Esse jogo de Pokémon luta sozinho enquanto você toma café | Buffer 6b2cff572880381f195115cf | `monzy/monzy_02_jogo_que_luta_sozinho.mp4` | confirmar se saiu e passar para Publicados
+(nenhum)
 
 ## Publicados
 
