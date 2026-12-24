@@ -2,6 +2,18 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 24/12/2026 (14:30, diagnóstico pedido pelo dono, 2 pesquisadores e 1 revisor)
+
+Pergunta: por que Facebook para em 200, e Instagram e YouTube não passam de 2 mil?
+
+- Facebook: 12 Reels entre 210 e 268 plays, 4 seguidores, média de 2,6 a 10 s. Provável Página nova somada a pouca retenção; não provado. Tempo e plays têm correlação de 0,65 (12 vídeos).
+- Instagram: 3 de 12 passaram de mil (02, 07 e 10), com média de 33 a 35 s; os outros ficam em até 26 s. Correlação de postos: tempo 0,77, pulo -0,63. Os 3 são "em cada planeta", mas o 11 também é e fez 252. Cerca de 98% das views vêm de não seguidores.
+- YouTube: 5 vídeos entre 1.149 e 1.398, quase parados. No vídeo 1, 56% das views foram engajadas, 60% assistido, e a maior perda ocorre entre 4 e 13 s (113% para 78%). É 1 vídeo só.
+- Duração, contagem do revisor, passaram de 10 mil: até 30 s, 34 de 38; 31 a 45 s, 15 de 24; 46 a 60 s, 8 de 36; mais de 60 s, 1 de 19. Outra amostra (195 vídeos, 8 canais) não mostrou vantagem dos curtos acima de 31 s e não foi reconferida. 34 dos 38 vêm de 2 canais; o Simulador do Fim, com 42 a 62 s, fez 0 de 18. Indício, não prova.
+- TikTok: no segundo 3 ficam 43% (vídeos 8 e 10) e 55% (13). Sem revisão.
+
+Reprovado pelo revisor: "duração pesa pouco" e "catástrofe não passa de 2 mil" (Crônicas do Infinito: 430 mil, 148 mil e 88 mil, em 20 a 30 s). A virada do canal Ciência Curiosa trocou ciência por terror infantil: não serve de modelo.
+
 ## 24/12/2026 (11 h, primeiro estudo, 3 agentes)
 
 Foco: por que canal novo para em 1.200 views, e os primeiros 3 segundos.

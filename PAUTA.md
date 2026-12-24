@@ -31,6 +31,11 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - TIKTOK (só legenda): nos próximos 4 envios, a primeira linha é a pergunta do jeito que se busca ("e se a lua sumisse") e uma das 5 hashtags é #aprendanotiktok. Partida: 97 views em 14 h e 159 em 21 h. Meta: 200 em 24 h em 2 de 4. Decisão: 28/12.
 - FACEBOOK (só legenda): nos próximos 4 vídeos, trocar a primeira linha "Pergunta do dia..." pelo fato mais espantoso do vídeo, em até 12 palavras; a pergunta vai na linha seguinte. Não pedir para marcar nem mandar a alguém. Partida: 195 a 253 reproduções e 0 compartilhamentos em 12 vídeos. Meta: 2 de 4 acima de 300 ou com compartilhamento, em 48 h. Decisão: 28/12.
 
+- PRIMEIRO QUADRO (revisão de 24/12, todos os vídeos): sem véu claro, tela branca ou escurecida no quadro 0; o estrago já aparece na imagem, e não só no texto. Caixa da pergunta pequena, sem cobrir o Zé, e sem outra placa disputando nos 3 primeiros segundos. A imagem cumpre a fala: se o Zé diz que explodiu, explode. Mudar de cena antes dos 5 s. Erros vistos nos vídeos 13 e 14.
+- Vídeo curto do YouTube: mirar 25 a 30 s. Não estrear outra mudança junto (nada de final emendado).
+- PRÓXIMOS TESTES, nesta ordem: Facebook, versão de 20 a 30 s em 4 vídeos, alternada com 4 normais, a partir de 29/12 (meta: 2 de 4 acima de 500 em 48 h; se nenhum passar de 300, a causa provável é a Página). YouTube, após 31/12, na duração vencedora: 4 vídeos de objeto comum em lugar extremo ("soltei meu celular em Júpiter") contra 4 de catástrofe.
+- Medir o YouTube também em 72 h: o vídeo 4 foi de 276 para 758 views já com quase 2 dias.
+
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)

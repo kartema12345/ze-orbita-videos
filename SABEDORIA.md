@@ -22,6 +22,10 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Facebook: a Meta diz que prevê se a pessoa passa de 10 s, termina, curte, compartilha no WhatsApp ou segue. https://transparency.meta.com/features/explaining-ranking/fb-reels/
 - Instagram: tempo assistido, curtidas e envios pesam; envios pesam um pouco mais para quem não segue (Mosseri, 22/01/2025, pela imprensa). https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-for-2025/738034/
 
+- YouTube, objeto comum em lugar extremo: Nino Imagina (1.210 inscritos), "joguei/soltei/deixei cair" fez 22 a 142 mil e a melancia no fundo do mar, 292 mil em 34 s. (24/12/2026, revisado)
+- YouTube, catástrofe também estoura quando é curta: Crônicas do Infinito (7.750 inscritos), 20 a 30 s, 88 a 430 mil.
+- Final com placar para enviar a alguém ("quanto você duraria em cada planeta"): ideia sem prova.
+
 ## Regras das redes
 
 - YouTube, monetização: série é aceita se cada vídeo tiver história ou foco próprio. Vídeos trocáveis, feitos por molde, não monetizam. IA é aceita com visão criativa. https://support.google.com/youtube/answer/1311392
