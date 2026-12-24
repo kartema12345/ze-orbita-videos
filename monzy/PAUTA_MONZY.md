@@ -16,6 +16,10 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Primeira gravação que chegar: refazer os três com o jogo em tela cheia e mostrar ao dono antes de publicar.
 - Outros ganchos confirmados no site oficial: 18 ginásios (campeão ganha +25% de dano do tipo); 25 bosses lendários; bicicleta de até +250% de velocidade; guerra de guilds automática todo dia às 19h de Brasília; 1.277 espécies; 796 formas shiny; PvP de Bronze a Challenger a partir do nível 80.
 
+## Vídeo de teste, AGUARDANDO O DONO (24/12/2026)
+
+- 08 `monzy/monzy_08_rota_charmander.mp4` | 47 s | rota do Charmander do 1 ao 150 em 4 hunts, cena contínua numa estrada (`monzy/v4`) | não publicar sem o sim dele. Rota é relato de youtubers em https://pokeidle.blog.br/onde-upar-pokeidle/ (Paras 1-20, Bulbasaur 20-40, Ivysaur 40-50, Parasect 50-150; evolui no 40 e no 80). Rotas prontas para os próximos: Squirtle (Geodude, Diglett, Rhyhorn, Onix, Charizard) e Bulbasaur (Geodude, Diglett, Rhyhorn, Rhydon ou Onix).
+
 ## Gameplay real que pode ser reutilizado (conferido na API do YouTube em 24/12/2026)
 
 Canal Lorde Dos Games, licença Creative Commons (reutilização permitida com crédito), HD, sobre o PokeIdle.io:
