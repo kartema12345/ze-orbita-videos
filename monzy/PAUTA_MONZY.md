@@ -131,13 +131,13 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Avisar no vídeo ou na descrição que é um projeto independente, não oficial.
 - Fatos de preço: grátis, 1 conta; mensal R$ 4,90, 4 contas, 30 dias, sem renovação automática. Conferir o site antes de cada vídeo.
 
-## Prontos sem publicar: FALTA SÓ CONFERIR O PREÇO (25/12/2026)
+## Shorts 11, 12 e 13 (25/12/2026, enviados à fila)
 
-- Motivo: a leitura de https://monzy-app.pages.dev foi bloqueada nesta rodada (pedido de permissão sem resposta) e a regra é conferir o mensal de R$ 4,90 antes de programar. Nada foi programado em 25/12.
-- Para liberar: conferido o preço (ou com o ok do dono), acertar a data em "quando" e mover os arquivos de `monzy/aguardando_preco/` para `postador/fila/`.
-- 11 `monzy_11_charizard_x_gengar.mp4` | 44,5 s | DUELO de fichas: Charizard x Gengar, placar 2 a 2 | previsto 11:40
-- 12 `monzy_12_fraqueza_x4.mp4` | 37,3 s | DICA: ler fraqueza no Hunt Analyser, Larvesta x pedra ×4 | previsto 16:40
-- 13 `monzy_13_quanto_pedem.mp4` | 40,4 s | ADIVINHA: preço pedido, de 1.100 a 130 mil Gemas | previsto 20:40
+- PREÇO CONFERIDO em 25/12 11:45 no site: 30 dias R$ 4,90 (lançamento até 23/03/2027, depois R$ 11,90), 7 dias R$ 1,90, 90 dias R$ 12,90. Pro = 4 contas; grátis = 1. No Pix nada renova sozinho; assinatura no cartão é opcional. Na descrição, dizer "no Pix, não renova sozinho".
+- De madrugada a leitura do site pode ser bloqueada por falta de aprovação: nesse caso, deixar os vídeos em `monzy/aguardando_preco/` e avisar o dono.
+- 11 `monzy_11_charizard_x_gengar.mp4` | 44,5 s | DUELO de fichas: Charizard x Gengar, placar 2 a 2 | 25/12 12:14
+- 12 `monzy_12_fraqueza_x4.mp4` | 37,3 s | DICA: ler fraqueza no Hunt Analyser, Larvesta x pedra ×4 | 25/12 16:40
+- 13 `monzy_13_quanto_pedem.mp4` | 40,4 s | ADIVINHA: preço pedido, de 1.100 a 130 mil Gemas | 25/12 20:40
 - Projeto dos três: `monzy/v7` (rodar `sh quadros.sh`, `python3 voz.py`, servidor na 8798, `python3 render.py a|b|c saida.mp4`; `folha.py` faz a grade de conferência).
 - Trechos usados: 11 = fichas, cidade_charizard 8-13 s, monzy (lista 4/4). 12 = luta_dano 2,4-4 s, mapa inteiro, cidade_tyranitar, luta_dano2, luta_tyranitar. 13 = cidade_tyranitar, merc_limpo, tela_tyra, luta_tyranitar.
 - MATERIAL QUASE ESGOTADO: sobram poucas ideias sem gravação nova. Pedir: shiny aparecendo e sendo capturado, uma luta de PvP inteira, boss, ginásio, e os primeiros minutos de uma conta nova.
