@@ -5,6 +5,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
 - LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
+- COMO APRESENTAR O MONZY (pedido do dono, 25/12/2026, vale para todos os próximos Shorts): dizer na fala e mostrar na tela que o Monzy é "o melhor deck do PokeIdle". Na voz, escrever "déqui". É a frase de divulgação do dono: logo depois, mostrar um motivo real na tela (4 contas numa janela, Precificador, aviso de shiny). Não citar concorrentes nem inventar ranking, prêmio ou número de usuários. Começa no Short 14; os 11, 12 e 13 saíram sem ela.
 - SEM LINK NA TELA e sem link no título (pedido do dono). No final: "LINK NOS COMENTÁRIOS" na tela e na fala. O comentário o dono cola e fixa: o postador publica o comentário, e ele só fixa. Links ficam fora da descrição também.
 - Aviso dado ao dono: em Shorts, links em comentários e descrição NÃO são clicáveis (https://support.google.com/youtube/answer/13748639); clicáveis são os do perfil do canal e o "vídeo relacionado". Se ele confirmar que pôs os links no perfil, trocar a frase final para "link no perfil do canal".
 - ASSUNTO PEDIDO PELO DONO: convencer pelas vantagens do jogo: vender shiny, Mercado, torneios, prêmio mensal, PvP. Usar números da tela do jogo ou do site oficial.
