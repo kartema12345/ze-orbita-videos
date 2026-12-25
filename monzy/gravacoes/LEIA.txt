@@ -2,3 +2,4 @@ Recortes limpos das gravações do dono (24/12/2026), sem som, sem chat, sem sal
 Mundo (1148x664): cidade_charizard (Mega Charizard Y shiny voando aos 7-13 s), cidade_tyranitar, hunt_larvesta, luta_tyranitar, luta_dano (o 1o segundo mostra o mapa: pular), luta_dano2.
 Janelas: mapa (Hunt Analyser), ficha (Mega Charizard Y shiny), ficha2 (Mega Gengar shiny), merc (Mercado da Comunidade, só shiny), monzy (janela do Monzy com o jogo), barra_monzy.jpg (menu lateral).
 Os originais não ficam aqui: o repositório é público e um deles mostra uma notificação pessoal no canto da tela.
+merc_limpo: o mesmo merc, com os nomes dos vendedores cobertos. Usar este, nunca o merc.mp4.

@@ -118,6 +118,10 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Mercado da Comunidade cobra em Gemas. Gemas envolvem dinheiro real e cripto: não falar em ganhar dinheiro nem em saque.
 - Limite de 4 contas por pessoa: informado pelo dono. A página de Termos (https://pokeidle.io/terms) não abriu em 24/12; tentar de novo.
 
+## Fatos novos do site oficial (25/12/2026, https://pokeidle.io e /app)
+
+- Comissão do Mercado: 15% em Coins e 15% em Gema. Cadastro exige 18 anos ou mais. PvP a partir do nível 80, oito ranks. Ginásio a partir do nível 150. Mercado da tela: Vespiquen 1.100, Charmander 1.781, Gastly 3.300, Kabutops 3.350, Mega Steelix 7.000, Gengar 8.700, Mega Venusaur 125 mil, Mega Camerupt 102 mil (preços pedidos).
+
 ## O que pode e o que não pode
 
 - Só falar de recurso que já está na versão pública (https://github.com/kartema12345/monzy-atualizacoes/releases) e confirmado na memória ou no site.
@@ -127,9 +131,17 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Avisar no vídeo ou na descrição que é um projeto independente, não oficial.
 - Fatos de preço: grátis, 1 conta; mensal R$ 4,90, 4 contas, 30 dias, sem renovação automática. Conferir o site antes de cada vídeo.
 
-## Prontos sem publicar
+## Prontos sem publicar: FALTA SÓ CONFERIR O PREÇO (25/12/2026)
 
-(nenhum)
+- Motivo: a leitura de https://monzy-app.pages.dev foi bloqueada nesta rodada (pedido de permissão sem resposta) e a regra é conferir o mensal de R$ 4,90 antes de programar. Nada foi programado em 25/12.
+- Para liberar: conferido o preço (ou com o ok do dono), acertar a data em "quando" e mover os arquivos de `monzy/aguardando_preco/` para `postador/fila/`.
+- 11 `monzy_11_charizard_x_gengar.mp4` | 44,5 s | DUELO de fichas: Charizard x Gengar, placar 2 a 2 | previsto 11:40
+- 12 `monzy_12_fraqueza_x4.mp4` | 37,3 s | DICA: ler fraqueza no Hunt Analyser, Larvesta x pedra ×4 | previsto 16:40
+- 13 `monzy_13_quanto_pedem.mp4` | 40,4 s | ADIVINHA: preço pedido, de 1.100 a 130 mil Gemas | previsto 20:40
+- Projeto dos três: `monzy/v7` (rodar `sh quadros.sh`, `python3 voz.py`, servidor na 8798, `python3 render.py a|b|c saida.mp4`; `folha.py` faz a grade de conferência).
+- Trechos usados: 11 = fichas, cidade_charizard 8-13 s, monzy (lista 4/4). 12 = luta_dano 2,4-4 s, mapa inteiro, cidade_tyranitar, luta_dano2, luta_tyranitar. 13 = cidade_tyranitar, merc_limpo, tela_tyra, luta_tyranitar.
+- MATERIAL QUASE ESGOTADO: sobram poucas ideias sem gravação nova. Pedir: shiny aparecendo e sendo capturado, uma luta de PvP inteira, boss, ginásio, e os primeiros minutos de uma conta nova.
+- `merc.mp4` mostra nomes de vendedores em letra pequena: usar só `merc_limpo.mp4`. O original segue no repositório público; decisão do dono se quer tirar.
 
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
@@ -141,13 +153,15 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 24/12/2026 16:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | id 2iqdGo4Hl5A | postador
+(nenhum)
 
 ## Publicados
 
-- 24/12/2026 09:49 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | id 0RjOpxzlpdE | https://www.youtube.com/shorts/0RjOpxzlpdE | postador
-- 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1` | 5 views em 24/12 8:17
-- 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12, 46 em 24/12 8:17
+- 24/12/2026 16:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | id 2iqdGo4Hl5A | comentário publicado | 140 views em 25/12 6h
+- 24/12/2026 09:49 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | id 0RjOpxzlpdE | https://www.youtube.com/shorts/0RjOpxzlpdE | postador | comentário publicado | 9 views em 25/12 6h
+- 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1` | 5 views em 24/12 8:17, 26 em 25/12 6h
+- 22/12/2026 11:46 | Short "Como upar no PokeIdle.io dormindo", postado fora desta rotina | id FuK11zsHuok | 37 views em 23/12, 46 em 24/12 8:17, 47 em 25/12 6h
 
 ## Comentários respondidos (ids)
 
+(nenhum até 25/12/2026: só há comentários do próprio canal)
