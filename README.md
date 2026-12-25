@@ -60,3 +60,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v16/` gera o vídeo 16, "E se você caísse num buraco negro?" (74 s). Mesmos comandos, trocando `v1` por `v16`; antes, `v16/build.py` monta o `main.js` a partir de `v16/cenas.js`. `v16/capa.py` gera a capa, `v16/chk.py` confere as cenas e `v16/junta.sh` junta as partes com o som.
 
 `gerador/v17/` gera o vídeo 17, "Como seria o Natal em cada planeta?" (75 s). Mesmos comandos, trocando `v1` por `v17`; antes, `v17/build.py` monta o `main.js` a partir de `v17/cenas.js`. `v17/capa.py` gera a capa, `v17/chk.py` confere as cenas e `v17/junta.sh` junta as partes com o som.
+
+`gerador/v18/` gera o vídeo 18, "E se você entregasse todos os presentes do Natal em uma noite?" (69 s). Mesmos comandos, trocando `v1` por `v18`; antes, `v18/build.py` monta o `main.js` a partir de `v18/cenas.js` e das peças do `v17`. `v18/capa.py` gera a capa, `v18/chk.py` confere as cenas e `v18/junta.sh` junta as partes com o som.
