@@ -202,13 +202,12 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 
 Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
 
-1. E se você caísse num buraco negro? (roteiro no kit, alongar)
-2. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
-3. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-4. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
-5. E se o sistema solar nunca tivesse existido?
-6. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
-7. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
+1. Que som você ouviria em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós)
+2. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+3. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação)
+4. E se o sistema solar nunca tivesse existido?
+5. Quando é Ano-Novo em cada planeta? (o Zé tenta estourar um espumante sem álcool; quanto dura o ano em cada um; bom para 30 ou 31/12)
+6. Dá pra chorar e tomar banho no espaço? (a água não cai; o tema aparece no topo da busca do nicho)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -235,6 +234,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 
 - 14 Quantos anos você teria em cada planeta? (24/12/2026, horário das 14:50). Arquivo `videos/ze_orbita_14_quantos_anos_em_cada_planeta.mp4`. Fontes para a descrição do YouTube: https://spaceplace.nasa.gov/years-on-other-planets/ (ano de cada planeta em dias: 88, 225, 687, 4.333, 10.756, 30.687 e 60.190), https://science.nasa.gov/solar-system/temperatures-across-our-solar-system (Vênus, 464 °C), https://science.nasa.gov/missions/hubble/neptune-completes-its-first-circuit-around-the-sun-since-its-discovery (Netuno: descoberto em 1846, primeira volta em 2011), https://www.arxiv.org/abs/1707.04549 (K2-137 b, ano de 4,3 horas), https://science.nasa.gov/sun/facts (Sol: 230 milhões de anos por volta na galáxia), https://www.livescience.com/space/cosmology/how-many-times-has-the-sun-traveled-around-the-milky-way (cerca de 20 voltas, estimativa)
 
+- 16 E se você caísse num buraco negro? (24/12/2026, horário das 21:50). Arquivo `videos/ze_orbita_16_cair_num_buraco_negro.mp4`. Serve para o teste de título do YouTube como está. Fontes para a descrição do YouTube: https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/ (4,3 milhões de sóis; 12,8 s da borda até virar espaguete; os pequenos rasgam antes da borda; visto de longe, parece congelar; 36 minutos mais novo num passeio de 6 horas), https://www.aol.com/articles/physics-no-return-actually-happens-115100758.html (a imagem avermelha até sumir; quem cai não nota nada), https://www.space.com/closest-black-hole-to-earth-gaia-mission (Gaia BH1, 1.560 anos-luz)
+
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
@@ -257,6 +258,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 24/12/2026 14:16 | 14 Quantos anos você teria em cada planeta? | 74 s | IG 17863731153697312 | FB 1574605759061146_122101081275594318 (vídeo 1007030685480350) | YT e TikTok: fora, por causa do teste de entrega | EXP: Instagram 1 de 4 (tema "em cada planeta", abre com o bolo soltando faíscas) e Facebook 2 de 4 | Convite: "Ó, me segue aí, vai, que eu não quero cantar parabéns sozinho!" | Capa: "EU FIZ 124 ANOS!" com barba branca e o bolo (hipótese: número absurdo com objeto comum chama mais que o planeta) | Patinho: em cima do bolo azul, à esquerda do Zé, na cena dos cinco bolos (cerca de 55 a 60 s)
 
 - 24/12/2026 18:18 | 15 E se você jogasse bola em cada planeta? | 71 s | IG 18126450598945148 | FB 1574605759061146_122101225545594318 (vídeo 1897960247887653) | YT 6_7s6QRJqPg (Buffer 6b2d8cab17c09749fe2029e9, 18:21), título igual à pergunta (tipo: curiosidade, "E se você" + ação do dia a dia) | TikTok Buffer 6b2d8c12a2e99338950ae0d0 | EXP: Instagram 2 de 4 (tema "em cada planeta", abre com a bola derretida no pé), YouTube 2 de 4, TikTok 2 de 4 e Facebook 3 de 4 | Convite: "Gente, segue o Zé, vai! Meu time tá sem goleiro!" | Capa: "DERRETEU NO MEU PÉ!" (hipótese: a mesma imagem do primeiro quadro, com objeto comum destruído, chama mais que o planeta) | Patinho: em cima da pedra da direita na barreira de Marte (cerca de 22 a 26 s)
+
+- 24/12/2026 21:09 | 16 E se você caísse num buraco negro? | 74 s | IG 17914337772599772 | FB 1574605759061146_122101298535594318 (vídeo 2681795175620372) | YT e TikTok: fora, por causa do teste de entrega | EXP: Instagram 3 de 4 (outro tema, abre com a pizza esticando na mão; falta 1 de outro tema) e Facebook 4 de 4 | Convite: "Gente, me segue, vai! A Nina já desistiu de mim!" | Capa: "VIREI MACARRÃO!" com as pernas esticadas (hipótese: corpo deformado e engraçado chama mais que o buraco negro) | Patinho: no parapeito da janela da nave, à direita da Nina (cerca de 38 a 42 s)
 
 ## Aprendizados
 
@@ -349,3 +352,9 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - Comentários de 24/12/2026 (até 18:21): 1 novo no Instagram (vídeo 14), só palmas de quem sempre comenta. Reexibido por garantia e registrado sem resposta, para o dono curtir. Nenhum pedido e nenhuma diferença entre a contagem do Instagram e os comentários lidos.
 - Medição do teste, 24/12/2026 às 17:43. YouTube: vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.206, 4 com 1.079 (eram 741 às 14:17), 5 com 460, 6 com 1.150, 10 com 1.206 e 13 com 1.292 (6h30 no ar). Os 3 enviados durante o teste de entrega (6, 10 e 13) passaram de 1.000, e o 4 se recuperou sozinho. Canal com 28 inscritos (20 de manhã). TikTok (cerca de 17:35): vídeo 8 com 226, 10 com 107 e 13 com 169 em 6 h, com 16 s de média; os outros 6 de 0 a 2.
 - Mesma hora, Instagram: vídeo 10 com 1.220, 11 com 260, 12 com 329, 13 com 138 (7 h) e 14 com 181 (4 h). Facebook às 18:21: vídeo 12 com 241, 13 com 217 e 14 com 63 em 4 h.
+- 24/12/2026: `gerador/v16` tem buraco negro realista (`hole(x,y,z,tamanho,giro,paleta)`): o caminho da luz é calculado uma vez ao abrir (`bhLUT`) e o disco gira no shader, com duas paletas e opção sem disco (`dq`). Tem ainda pizza que estica (`estica`), fios (`fio`), pernas de macarrão (`F_` com o pé longe e `wav`), pizza inteira, relógios (`mkR`), lanterna com luz que cai, touca e chupeta, janela da nave com luneta, foguete em volta do buraco, Zé que avermelha e some (`tinta`) e pizzaria. Trilhas novas: `tarantela` e `abismo`.
+- Buraco negro: a sombra escura que se vê é maior que a borda de verdade (cerca de 2,6 vezes); no vídeo, a linha "BORDA" segue a sombra, por simplicidade. O Gaia BH1 está quieto, sem disco brilhante: por isso aparece só preto, com a estrela vizinha. Os 12,8 s valem para o do centro da galáxia; em outro tamanho o tempo muda. Lá de dentro, nenhum sinal sai: a conversa do Zé com a Nina depois da borda é licença da piada. Se alguém comentar isso, a pessoa está certa.
+- A geração do v16 levou 8 minutos em dois processos e juntar levou 2 minutos. Ficou pronto às 20:48 e, com a espera máxima de 20 minutos, saiu às 21:09.
+- Comentários de 24/12/2026 (até 21:12): 2 novos no Instagram (vídeo 15), da pessoa que sempre comenta: um com texto, respondido, e uma reação sem resposta. 1 no TikTok (vídeo 13), só palmas, o primeiro da rede, sem resposta. Nenhum pedido e nenhuma diferença entre a contagem do Instagram e os comentários lidos.
+- Medição do teste, 24/12/2026 às 20:26. YouTube: vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.206, 4 com 1.081, 5 com 563, 6 com 1.152, 10 com 1.221, 13 com 1.299 e 15 com 336 em 2 h (passou da meta de 300 em 6 h). TikTok: vídeo 8 com 258, 10 com 117, 13 com 232 em 9 h (passou da meta de 200 em 24 h) e 15 com 43 em 2 h; os outros 6 de 0 a 2. O TikTok está entregando: não precisa do aviso de "Relatar um problema".
+- Instagram às 21:12: vídeo 12 com 504 (eram 329 às 17:43), 13 com 141, 14 com 201 e 15 com 321 em 4 h. Pulo: 28% no 14 e 28% no 15, os dois na meta do teste. Facebook: 11 com 258, 12 com 246, 13 com 218, 14 com 66 e 15 com 144 em 3 h.
