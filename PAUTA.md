@@ -198,6 +198,26 @@ Tem resposta científica confiável, dá imagem forte, cabe no tema (ciência, e
 - Um detalhe escondido no fundo gerou grande parte dos comentários de um vídeo.
 - O público corrige erros: a Lua não é planeta, e Júpiter e Saturno não têm chão. Usar isso como piada e acertar.
 
+## Datas comemorativas (pedido do dono, 24/12/2026: "Quando for datas comemorativas faça os videos com tema da data")
+
+Vale acima da ordem da fila. Conferir aqui no começo de cada execução.
+
+- A data entra como pergunta de ciência de verdade, no formato que já funciona: objeto da festa em apuros no primeiro quadro, "em cada planeta" ou "e se você". Figurino e cenário da data, sem trocar o Zé, a Nina nem as vozes. Só parabenizar não rende vídeo.
+- Quantidade: data grande, 2 vídeos no dia ou na véspera, e os outros horários seguem a fila. Data menor, 1 vídeo. No YouTube e no TikTok, a data usa um dos envios permitidos do dia, sem aumentar o total.
+- Quando: datas que as pessoas preparam (Ano-Novo, Carnaval, Dia das Mães, eclipse) começam de 1 a 3 dias antes. No dia, publicar até 11:50. Depois da data, não publicar o tema.
+- Continua contando nos experimentos se cumprir o que o teste pede. Marcar "DATA" em Publicados: a data muda o público, então o estudo analisa esses vídeos também à parte.
+- Público com crianças: nunca dizer nem insinuar que Papai Noel, Coelhinho da Páscoa ou parecidos não existem. Respeitar a parte religiosa, sem piada com ela.
+- Nada de personagem de filme, música famosa ou marca. Luto, tragédia, política e religião não viram tema. Aniversário de acidente espacial, não.
+- O estudo diário olha 10 dias à frente, põe as ideias de data aqui com os fatos já conferidos e, depois de cada data, compara com os vídeos comuns da mesma semana. Se render menos em duas datas grandes seguidas, reduzir e contar ao dono.
+
+Próximas:
+
+- 25/12/2026, NATAL. Horário das 8:50 (Instagram e Facebook): "Como seria o Natal em cada planeta?" (a árvore, a ceia ou o presente sofrendo em cada lugar). Horário das 11:50 (quatro redes): "E se você entregasse todos os presentes do Natal em uma noite?" (velocidade, calor do ar, fusos que dão mais horas; o Zé ajuda o Papai Noel, que dá conta e ele não). O título serve ao teste do YouTube. Conferir todos os números. Se um deles não ficar bom a tempo, sai só o outro; à tarde e à noite, fila normal.
+- 30 e 31/12, ANO-NOVO: "Quando é Ano-Novo em cada planeta?" (item da fila) e "E se você passasse a virada na estação espacial?" (quantas viradas cabem num dia lá; conferir).
+- 06/02/2027, sábado de Carnaval, ECLIPSE DO SOL: parcial em todo o Brasil e anel completo só no extremo sul (Santa Vitória do Palmar e Chuí). É a melhor data do canal: preparar 3 vídeos entre 03 e 06/02. Conferir horário e cobertura por região em timeanddate.com ou NASA. Em TODOS, dizer na fala e na legenda que não se olha para o Sol sem filtro próprio (ISO 12312-2): óculos escuros, chapa de raio X e celular não protegem.
+- 09/02/2027, CARNAVAL: 1 vídeo (confete e serpentina no vácuo ou em cada planeta).
+- 28/03 PÁSCOA (chocolate em cada planeta). 12/04 primeiro humano no espaço. 09/05 DIA DAS MÃES. 12/06 DIA DOS NAMORADOS. 24/06 SÃO JOÃO (fogueira e balão em cada planeta; na Terra, soltar balão é crime e perigoso: dizer). 30/06 Dia do Asteroide. 20/07 chegada à Lua. 08/08 DIA DOS PAIS. 04/10 primeiro satélite. 12/10 DIA DAS CRIANÇAS. 31/10 HALLOWEEN. 25/12 NATAL.
+
 ## Fila de ideias
 
 Ordem revista em 24/12/2026 pelo estudo: primeiro o que põe um objeto comum nas mãos do Zé.
