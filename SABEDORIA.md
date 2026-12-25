@@ -4,16 +4,27 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Comprovado no Zé
 
-(nada ainda: os vídeos têm no máximo 3 dias)
+(nada ainda: os vídeos têm no máximo 4 dias)
 
 ## Indícios no Zé (faltam testes)
 
-- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 11 vídeos, correlação de postos de -0,77 entre a taxa de pulo e as views, e de 0,77 entre o tempo médio e as views. Correlação, não causa. (24/12/2026)
-- Instagram, abertura: os 4 vídeos que abrem com objeto ou corpo em apuros à vista (capacete, ovo, avião, guarda-chuva) têm 22% a 28% de pulo. Os que abrem com algo que sumiu, freou ou não anoitece têm 36% a 50%. O vídeo 12 (dois sóis) tem 28%. Padrão visto depois dos dados: por isso virou teste.
+- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 16 vídeos, correlação de postos de cerca de -0,8 entre a taxa de pulo e as views, e de 0,76 entre o tempo médio e as views. Correlação, não causa. (25/12/2026)
+- Instagram, abertura: os 4 vídeos que abrem com objeto ou corpo em apuros à vista (capacete, ovo, avião, guarda-chuva) têm 22% a 28% de pulo. Os que abrem com algo que sumiu, freou ou não anoitece têm 36% a 50%. O vídeo 12 (dois sóis) tem 28%. Padrão visto depois dos dados: por isso virou teste. No teste, só 1 de 3 repetiu (33%, 22% e 41%): objeto em apuros sozinho não garante a abertura.
 - "Nina!" no começo não parece ser o problema: está em três dos quatro melhores (4, 7 e 10) e falta no vídeo 1, que tem 37% de pulo.
 - TikTok, abertura: 56% a 57% saem até o segundo 3 e cerca de 80% até o segundo 10 (2 vídeos, 256 views).
 
+- Instagram, tema: os 4 vídeos acima de 1.200 views são "em cada planeta" com o Zé fazendo algo com o corpo (respirar, voar, chuva, bola). O quinto desse tipo, o ovo, fez 508. Os 2 que contam tempo (dia, idade) fizeram 264 e 238, e nenhum fora de "em cada planeta" passou de 805. Visto depois dos dados; vira teste em 28/12. (16 vídeos, 25/12/2026)
+- YouTube, meio do começo: em 3 vídeos com curva, a audiência cai 15 a 31 pontos entre 7% e 12% da duração (5 a 9 s). É a maior queda em 2 dos 3. Causa não provada. (25/12/2026)
+- YouTube, final: nos 3 vídeos a audiência desaba nos últimos 5 a 7 s, com a despedida (43% para 16%, 31% para 9%, 33% para 7%). Cortar a despedida renderia pouco: 1 a 2 pontos se o público ficasse até o novo fim. E o vídeo que mais trouxe inscritos (9) tem convite falado: não há prova de que ele atrapalhe.
+
 ## Funciona nos outros, falta testar
+
+- YouTube, virada de canal parado: FatoInsano (criado em 12/11/2026) teve 38 curtos de 13 a 25/11 sem nenhum acima de 5 mil e, de 17 a 23/12, 20 curtos de 20 a 32 s com mediana de 52 mil. Tema, idade do canal e duração mudaram juntos. O estilo dele, de astros que falam, não é para copiar.
+- YouTube, contraprova: Teoria de Papel (343 inscritos), 34 vídeos de 24 a 32 s: 9 passaram de 10 mil e 16 ficaram entre 1 e 2,3 mil. Curto sozinho não basta. Dos 9, 8 mudam tamanho, posição ou inclinação de um astro.
+- YouTube, patamar: canais com menos de mil inscritos têm mediana de 1.312 views (10.827 Shorts; amostra favorece vídeo já visto). https://virlo.ai/data/youtube-shorts-algorithm
+- Facebook: Páginas de marcas com 1 a 5 mil seguidores têm média de 264 views por Reel (jan a jun/2026). Os nossos 181 a 268 não provam nem descartam punição. https://www.socialinsider.io/social-media-benchmarks/social-media-video-statistics
+- Facebook, duração: na mesma fonte, 2.825 views até 30 s e 3.455 de 60 a 90 s, com Páginas de tamanhos misturados. Encurtar ali não tem apoio nas médias: tratar como diagnóstico.
+- Final emendado: a Emplifi ligou replays a mais alcance em Reels de até 7 s, e o efeito cai com a duração. Pouca esperança em 61 a 75 s. https://emplifi.io/resources/facebook-reels-data/
 
 - YouTube, duração: em 60 vídeos de "em cada planeta" e "buraco que atravessa a Terra" (desde 05/12/2026, incluindo um do Zé), 10 de 21 com até 45 s passaram de 10 mil views, contra 2 de 25 com mais de 60 s. Os 10 vêm de 7 canais. A busca foi por mais vistos e os canais são diferentes: não prova causa. Autorizado pelo dono em 24/12/2026; teste previsto de 26 a 28/12.
 - YouTube, sequência: o canal E se cosmos (cerca de 280 inscritos) teve 222 mil views com o buraco que atravessa a Terra e fez três continuações, com celular (139 mil), outra pessoa (34 mil) e cachorro (23 mil em 17 h). Os outros 7 curtos do canal têm mediana de 3,6 mil. Lição: quando um tema estourar, repetir com um objeto comum novo.
@@ -41,10 +52,19 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 ## Fila de testes
 
 1. YouTube: 4 vídeos de 25 a 35 s (autorizado; de 26 a 28/12, decisão em 31/12).
-2. Todas: final que emenda no começo, para a pessoa rever.
-3. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
-4. Instagram: às 8:50, alternar "em cada planeta" e outro tema, para separar horário de tema.
-5. Todas: pergunta final mais fácil de responder. Hoje quase não há comentários.
+2. Instagram: "em cada planeta" com ação do corpo, 4 vídeos de 28 a 31/12 (decisão em 02/01).
+3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
+4. YouTube: astro mudado à vista no primeiro quadro contra objeto comum em lugar extremo, após 31/12.
+5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
+6. Todas: pergunta final mais fácil de responder. Hoje quase não há comentários.
+7. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
+
+## Regras novas lidas em 25/12/2026
+
+- YouTube: cada início ou replay conta como view pública, mas as views engajadas não contam repetição. https://support.google.com/youtube/answer/12220281
+- YouTube, a partir de 01/02/2027: receita de anúncios pedirá 8 mil horas em 365 dias ou 20 milhões de views qualificadas de Shorts em 90 dias, e a receita de Shorts, 10 milhões em 90 dias (lido por um agente; reler antes de avisar o dono). https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+- Facebook: a tela de Suporte da Página mostra se ela corre risco de perder recomendação. Só o dono abre. https://creators.facebook.com/blog/combating-unoriginal-content
+- Instagram, Reels de teste: exigem 200 ou mil seguidores, conforme a fonte (secundárias). Com 39, não serve ainda.
 
 ## Falta descobrir
 

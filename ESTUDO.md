@@ -2,6 +2,58 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 25/12/2026 (4:45, 2 pesquisadores e 1 revisor)
+
+Foco: segurar até o fim e fazer rever.
+
+| Rede | Views por vídeo | Soma | Seguidores (24/12 às 11 h → agora) | Situação |
+|---|---|---|---|---|
+| YouTube (9) | 567 a 1.399; 8 entre 1.081 e 1.399 | 10.511 | 20 → 33 | cresce em inscritos, parado no patamar |
+| Instagram (16) | 130 a 1.539; 4 acima de 1.200 | 8.805 (5.516 em 24/12, com 12 vídeos) | 5 → 39 | a que mais cresce; origem dos seguidores não identificada |
+| Facebook (16) | 181 a 268 | 3.581 | 4 → 4 | parada |
+| TikTok (10) | 117 a 276 nos 4 que entregam; 0 a 2 nos outros | 781 | 2 | começou a entregar em 23/12, sobe devagar |
+
+Leitura do YouTube na hora; as outras pelo cache do Windsor. Compartilhamentos: 1 no YouTube (vídeo 3, dado até 22/12) e 0 nas outras três.
+
+### Experimentos
+
+| Rede | Feitos | Parcial | Decisão |
+|---|---|---|---|
+| Instagram, abertura | 3 de 4 | pulo de 33%, 22% e 41%; a meta (28% em 3 de 4) ficou fora de alcance. O vídeo 14 abriu com véu claro, então o teste não foi limpo | 28/12 |
+| YouTube, título | 2 de 4 | 1.313 em 17 h e 1.232 em 10 h; mesmo patamar | 28/12 |
+| TikTok, legenda | 2 de 4 | 1 já passou da meta (232 em 9 h) | 28/12 |
+| Facebook, legenda | 4 de 4 | 218, 181, 208 e 199; nenhum compartilhamento | 28/12 |
+
+A produção aplicou os quatro como pedido nos vídeos 13 a 16.
+
+### O que aprendi
+
+1. Medido (3 vídeos): a audiência cai 15 a 31 pontos entre 5 e 9 s. Hipótese: a explicação esfria a cena.
+2. Medido (3 vídeos): os últimos 5 a 7 s perdem mais da metade de quem ainda estava. Mas consertar isso rende só 1 a 2 pontos, e o convite falado está no vídeo que mais trouxe inscritos. O convite fica; a despedida encurta.
+3. Indício (16 vídeos): no Instagram, rende o Zé fazendo algo em cada planeta; contar dia ou idade não.
+4. Hipótese contrária à minha aposta de ontem: vídeo curto não basta. Teoria de Papel tem 16 de 34 curtos presos no mesmo patamar que nós.
+5. TikTok, no segundo 3: 45% (8), 43% (10), 53% (13) e 58% (15). Melhorou nos dois do teste, mas tema e abertura mudaram junto com a legenda.
+
+### Revisor
+
+10 lições: 2 aprovadas (teste de abertura fora da meta; final emendado perde prioridade), 8 corrigidas, 0 reprovadas. Principal correção: cortar a despedida subiria o percentual, mas tiraria segundos assistidos; por isso ela só encurta. Também barrou "planeta que responde ao Zé": é personagem novo e parecido com o de outro canal.
+
+O que mais atrapalhou: 14, mesmo plano até uns 5 s e depois diagrama; 15, 10 s de despedida; 16, vira explicação aos 7 s.
+
+### Decisões
+
+- De 26/12 em diante: segundo estrago entre 5 e 9 s e despedida de até 5 s, nos vídeos de 61 a 75 s. É ajuste, não teste.
+- Fila: ação do corpo primeiro. Ano-Novo de "quando é" para "soltar fogos em cada planeta".
+- Próximo teste do Instagram definido (28 a 31/12). Curto no Facebook adiado de 29/12 para 01/01, depois do resultado do YouTube.
+- Data nova: periélio, 02/01/2027.
+
+### Próximos passos
+
+- 26/12: ler as curvas dos vídeos 4 a 10 quando o Analytics liberar; foco em título e capa.
+- Ver se os 34 seguidores novos do Instagram continuam.
+
+Buscas e leituras de fora: 65 de 100 (agentes 62, coordenação 3). Não deu para ver como terminam os vídeos dos concorrentes, e o TikTok do nicho não foi pesquisado. Links em `SABEDORIA.md`; canais FatoInsano (43qDzA_8KuE) e Teoria de Papel (LQ85AWJkq68) lidos pela API do YouTube.
+
 ## 24/12/2026 (14:30, diagnóstico pedido pelo dono, 2 pesquisadores e 1 revisor)
 
 Pergunta: por que Facebook para em 200, e Instagram e YouTube não passam de 2 mil?
