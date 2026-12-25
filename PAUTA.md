@@ -229,14 +229,13 @@ Próximas:
 
 Ordem revista em 25/12/2026 pelo estudo: primeiro o Zé fazendo algo com o corpo. Os 4 primeiros servem também ao curto do YouTube ("E se você" + ação).
 
-1. E se você desse um grito em cada planeta? (som em Marte, em Vênus e o silêncio do espaço; usar só gravação ou estudo confirmado, com som criado por nós; substitui "Que som você ouviria em cada planeta?")
-2. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-3. E se você tomasse banho no espaço? (a água não cai; dá para chorar?; o tema aparece no topo da busca do nicho)
-4. E se você soltasse pipa em cada planeta? (vento, ar fino em Marte, ar pesado em Vênus; conferir)
-5. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação; mudança visível no primeiro quadro. Já existe em outros canais: roteiro próprio)
-6. E se a Terra tivesse o dobro do tamanho? (peso, prédios, foguete)
-7. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
-8. E se o sistema solar nunca tivesse existido?
+1. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
+2. E se você tomasse banho no espaço? (a água não cai; dá para chorar?; o tema aparece no topo da busca do nicho)
+3. E se você soltasse pipa em cada planeta? (vento, ar fino em Marte, ar pesado em Vênus; conferir)
+4. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação; mudança visível no primeiro quadro. Já existe em outros canais: roteiro próprio)
+5. E se a Terra tivesse o dobro do tamanho? (peso, prédios, foguete)
+6. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
+7. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -267,6 +266,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 
 - 17 Como seria o Natal em cada planeta? (25/12/2026, horário das 8:50). Arquivo `videos/ze_orbita_17_natal_em_cada_planeta.mp4`. É tema de data: não reaproveitar depois do Natal. Fontes: https://science.nasa.gov/solar-system/temperatures-across-our-solar-system (Vênus, 464 °C), https://source.washu.edu/2004/02/heavy-metal-snow-on-venus-is-lead-sulfide/ (geada de metal nas montanhas de Vênus: evidência plausível, não confirmada), https://www.nasa.gov/solar-system/nasa-explores-a-winter-wonderland-on-mars/ (Marte: -123 °C, floco em cubo menor que um fio de cabelo), https://earthsky.org/space/jupiter-doesnt-have-a-surface-how/ (Júpiter sem chão, esmaga e derrete), https://www.esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter (2,5 vezes a gravidade), https://phys.org/news/2011-10-enceladus-weather-flurries-powder.html (Encélado: cerca de 100 m de neve em uma área, grão de 1 ou 2 mícrons), https://science.nasa.gov/neptune/facts (165 anos), https://www.smithsonianmag.com/history/day-two-astronauts-said-they-saw-ufo-santa-suit-109444898/ (Gemini 6, piloto de roupa vermelha, gaita e sininhos), https://environment.yale.edu/news/article/Yale-study-reveals-there-are-3-trillion-trees-on-earth (3 trilhões de árvores)
 
+- 19 E se você desse um grito em cada planeta? (25/12/2026, horário das 14:50). Arquivo `videos/ze_orbita_19_grito_em_cada_planeta.mp4`. Título "E se você" + ação: serve para o YouTube como está. Fontes para a descrição do YouTube: https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/ (Marte: o som falha em 8 m, contra 65 m na Terra), https://sites.harvard.edu/sitn/2018/05/25/talk-another-planet-sound/ (Marte: voz mais baixa e rouca; Titã: voz mais forte), https://www.southampton.ac.uk/news/2012/04/the-sounds-of-mars-and-venus.page (Vênus: voz bem mais grossa, mas que parece de alguém pequeno), https://www.popsci.com/story/space/voice-on-other-planets-moons/ (Titã: a voz iria longe), https://www.childrensmuseum.org/stories/why-cant-astronauts-whistle-space (sem ar não há som; astronautas usam rádio), https://www.astronomy.com/observing/what-would-the-sun-sound-like/ (Sol: cerca de 100 decibéis, estimativa)
+
 ## Publicados
 
 - 21/12/2026 22:13 | 01 E se o Sol sumisse agora? | 62 s | IG 17896283193455427 | FB 1574605759061146_122098638675594318 (vídeo 2115872982426871) | YT NnyT04GG7T0 (Windsor) | TikTok Buffer 6b29cf00b3fbd43a63a2aca3
@@ -295,6 +296,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 25/12/2026 08:16 | 17 Como seria o Natal em cada planeta? | 75 s | DATA (Natal) | IG 18127009388318872 | FB 1574605759061146_122101654845594318 (vídeo 1449851053574663) | YT e TikTok: fora, por causa do teste de entrega | EXP: nenhum (o Instagram só espera 1 vídeo de outro tema) | Convite: "Segue o Zé, que ainda sobrou panetone!" | Capa: "MINHA ÁRVORE DERRETEU!" (hipótese: objeto da festa destruído, igual ao primeiro quadro) | Patinho: em cima da pedra, atrás do boneco de neve quadrado, em Marte (cerca de 13 a 16 s)
 
 - 25/12/2026 11:09 | 18 E se você entregasse todos os presentes do Natal em uma noite? | 69 s | DATA (Natal) | IG 18084714917742456 | FB 1574605759061146_122101783341594318 (vídeo 1748707800202079) | YT PV6ABm1YcnA (Windsor), título "E se você entregasse TODOS os presentes do Natal em uma noite?" (tipo: alto risco) | TikTok Buffer 6b2e7905b153ef714d30084e | EXP: Instagram 4 de 4 (outro tema, abre com o presente pegando fogo na mão), YouTube 3 de 4 e TikTok 3 de 4 | Convite: "Gente, segue o Zé, que ele me conhece bem!" | Capa: "O PRESENTE PEGOU FOGO!" (hipótese: objeto da festa em apuros, igual ao primeiro quadro) | Patinho: no alto da balança dos elefantes (cerca de 48 a 51 s)
+
+- 25/12/2026 14:08 | 19 E se você desse um grito em cada planeta? | 69 s | IG 18142225441824726 | FB 1574605759061146_122101954767594318 (vídeo 1165569369726436) | YT e TikTok: fora, por causa do teste de entrega | EXP: nenhum (Instagram e Facebook já fecharam a conta) | Convite: "Ó, me segue aí, vai, que gritar não resolveu!" | Capa: "NINGUÉM ME OUVIU!" com o foguete indo embora (hipótese: ser deixado para trás chama mais que o planeta) | Patinho: no lago de Titã, à esquerda do Zé (cerca de 31 a 34 s)
 
 ## Aprendizados
 
@@ -395,3 +398,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - A geração do v18 levou cerca de 10 minutos em dois processos e juntar levou 1 minuto e meio. O vídeo ficou pronto às 10:47 e, com a espera máxima de 20 minutos, saiu às 11:09.
 - Comentários de 25/12/2026 (até 10:33): 2 novos no Instagram (vídeo 17), da pessoa que sempre comenta: um com texto, respondido, e palmas sem resposta. Os dois foram reexibidos por garantia. Nenhum pedido. O YouTube conta 4 comentários no vídeo 1 (2 do público e 2 respostas), sem diferença.
 - Medição de 25/12/2026 às 10:40. YouTube (na hora): vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.207, 4 com 1.082, 5 com 567, 6 com 1.201, 10 com 1.223, 13 com 1.316 e 15 com 1.248 (sem crescer desde as 7:42). TikTok (Windsor): 8 com 278, 10 com 117, 13 com 260 e 15 com 150. Instagram (Windsor): 12 com 1.011, 13 com 155, 14 com 257, 15 com 1.307, 16 com 188 (41% de pulo) e 17 com 145 (2 h no ar, 33% de pulo).
+- 25/12/2026: `gerador/v19` tem foguete com porta que abre e tela de texto (`RK`, `PO`, `TL`), megafone que derrete (`MG`, `mole(0,k)`), letras 3D de blocos (`pal('VOLTA!',cor)`; o alfabeto `FT` só tem A B E L M O R T V e !), ondas de som (`onda`), régua de metros, mala com roupas voando, rádio, Saturno ao fundo, Sol com rosto que berra e Terra de abafador (`SO`, `TE`), painel de ondas na tela (`painel`) e pedestal. Voz grossa do Zé: falas marcadas com `v` em `voz.py`. Grito mudo: falas com `s` (a boca mexe e o som some). `som.py` corta música e efeitos nesse trecho (1,6 s de silêncio). Trilhas novas: `eco` e `grave`; efeitos `bip` e `chiado`.
+- Som: as distâncias de Marte são "o som começa a falhar", não um limite exato. A voz de Vênus e Titã vem de modelo de computador, e a do vídeo é efeito nosso. Os 100 dB do Sol são conta de um cientista, "se o som viajasse no espaço". Não achamos fonte sobre a voz em Júpiter, Saturno e Netuno: por isso ficaram fora. Titã é lua. Ninguém ouviria nada de fora sem capacete, e o Zé está de traje: é licença da piada.
+- A geração do v19 levou 9 minutos em dois processos e juntar levou 1 minuto e meio. O vídeo ficou pronto às 13:49 e, com a espera máxima de 20 minutos, saiu às 14:08.
+- Comentários de 25/12/2026 (até 13:25): 1 novo no Instagram (vídeo 18), palmas, reexibido por garantia e sem resposta. Nenhum pedido. YouTube, Facebook e TikTok sem novidade. Nenhuma diferença entre a conta de comentários e os textos lidos.
+- Medição de 25/12/2026 às 13:34. YouTube (na hora): vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.207, 4 com 1.081, 5 com 565, 6 com 1.201, 10 com 1.224, 13 com 1.313, 15 com 1.234 e 18 com 256 em 2 h 25 min. TikTok (Windsor): 8 com 292, 10 com 117, 13 com 263, 15 com 182 e 18 com 41 em 2 h. Instagram: 12 com 1.014, 13 com 159, 14 com 278, 15 com 1.310, 16 com 200, 17 com 184 (31% de pulo) e 18 com 130 (38% de pulo, 2 h). Facebook: 11 com 246, 12 com 254, 13 com 206, 14 com 175, 15 com 203, 16 com 193, 17 com 36 e 18 com 14.
