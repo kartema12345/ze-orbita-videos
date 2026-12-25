@@ -21,14 +21,14 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 ## EXPERIMENTOS ATIVOS (1 por rede; a tarefa de estudo cuida desta seção)
 
 - INSTAGRAM (abertura, vale no vídeo das quatro redes): em 4 vídeos, 2 de "em cada planeta" e 2 de outro tema, abrir com um objeto comum já dando errado na mão ou no corpo do Zé, visível no primeiro quadro (guarda-chuva derretendo, ovo carbonizado), em vez de algo que sumiu ou parou. "Nina!" pode ficar. Partida: 36% pulam (mediana de 12). Meta: 28% ou menos em 3 de 4. Decisão: 28/12. PARCIAL 25/12: 1 de 3 (vídeo 14 com 33%, 15 com 22%, 16 com 41%). A meta não dá mais para bater, a não ser que o número mude: o vídeo que faltava (outro tema) saiu em 25/12, é o 18: parar de contar. Não virar regra.
-- YOUTUBE (só título): nos próximos 4 envios, começar com "E se você" + ação do dia a dia, sem hashtag no título, quando o vídeo cumprir isso. Partida: 1.148 a 1.392 views nos 5 que já estabilizaram. Meta: 1 de 4 acima de 2.500 em 48 h. Decisão: 28/12. PARCIAL 25/12: 2 enviados, 1.313 (17 h) e 1.232 (10 h). O 3º saiu em 25/12 às 11:09 (vídeo 18). Falta 1: o das 18:50 de 25/12.
+- YOUTUBE (só título): nos próximos 4 envios, começar com "E se você" + ação do dia a dia, sem hashtag no título, quando o vídeo cumprir isso. Partida: 1.148 a 1.392 views nos 5 que já estabilizaram. Meta: 1 de 4 acima de 2.500 em 48 h. Decisão: 28/12. PARCIAL 25/12: 2 enviados, 1.313 (17 h) e 1.232 (10 h). O 3º saiu em 25/12 às 11:09 (vídeo 18). O 4º é o vídeo 20, programado para 25/12 às 18:50: teste completo, só medir.
 - YOUTUBE, PRÓXIMO TESTE (vídeo curto, autorizado pelo dono em 24/12): começa só quando o teste de título tiver 4 envios. Previsto: 26/12 às 11:50, 27/12 às 11:50 e 18:50 e 28/12 às 11:50. O das 18:50 de 26/12 fica normal, por causa do teste do postador.
   - Nesses horários, produzir o vídeo normal de 61 a 75 s para Instagram, Facebook e TikTok e uma versão de 25 a 35 s, do mesmo tema, só para o YouTube. Um envio só no YouTube: nunca os dois.
   - A versão curta tem roteiro próprio, não é corte seco: caixa da pergunta e desastre no primeiro segundo, 2 ou 3 fatos, uma virada e fim. Reaproveitar cenas já geradas; fala que mudar é gravada de novo. O convite pode ser só o selo na tela.
   - Título no mesmo estilo do teste de título, para mudar só a duração. Arquivo com final `_curto.mp4`. Em Publicados, marcar "EXP YouTube curto 1 de 4" e a duração.
   - Se a versão curta não ficar pronta ou boa, publicar a normal, não contar como teste e tentar no envio seguinte.
   - Partida: 1.148 a 1.392 views com 61 a 76 s. Meta: 2 de 4 acima de 2.500 em 48 h. Olhar também o percentual assistido. Decisão: 31/12.
-- TIKTOK (só legenda): nos próximos 4 envios, a primeira linha é a pergunta do jeito que se busca ("e se a lua sumisse") e uma das 5 hashtags é #aprendanotiktok. Partida: 97 views em 14 h e 159 em 21 h. Meta: 200 em 24 h em 2 de 4. Decisão: 28/12. PARCIAL 25/12: vídeo 13 passou (232 em 9 h); 15 com 125 em até 10 h. O 3º saiu em 25/12 às 11:09 (vídeo 18). Falta 1: o das 18:50 de 25/12.
+- TIKTOK (só legenda): nos próximos 4 envios, a primeira linha é a pergunta do jeito que se busca ("e se a lua sumisse") e uma das 5 hashtags é #aprendanotiktok. Partida: 97 views em 14 h e 159 em 21 h. Meta: 200 em 24 h em 2 de 4. Decisão: 28/12. PARCIAL 25/12: vídeo 13 passou (232 em 9 h); 15 com 125 em até 10 h. O 3º saiu em 25/12 às 11:09 (vídeo 18). O 4º saiu em 25/12 às 18:07 (vídeo 20): teste completo, só medir.
 - FACEBOOK (só legenda): nos próximos 4 vídeos, trocar a primeira linha "Pergunta do dia..." pelo fato mais espantoso do vídeo, em até 12 palavras; a pergunta vai na linha seguinte. Não pedir para marcar nem mandar a alguém. Partida: 195 a 253 reproduções e 0 compartilhamentos em 12 vídeos. Meta: 2 de 4 acima de 300 ou com compartilhamento, em 48 h. Decisão: 28/12. PARCIAL 25/12: os 4 já saíram, com 218, 181, 208 e 199 e nenhum compartilhamento. Até a decisão, manter a legenda como está, sem novo teste.
 - INSTAGRAM, PRÓXIMO TESTE (tema; começa em 28/12, depois da decisão): 1 vídeo por dia, de 28 a 31/12, "em cada planeta" com o Zé FAZENDO algo com o corpo em cada lugar (como respirar, voar, tomar chuva, chutar), e não contando tempo ou idade. Os outros horários do dia ficam com outros temas, para comparar. Partida: 4 de 5 vídeos assim passaram de 1.200 views; nenhum dos outros 11 passou de 805. Meta: 3 de 4 acima de 1.000 em 48 h. Decisão: 02/01. Mudar cenário, objeto e piada em cada um.
 
@@ -227,15 +227,14 @@ Próximas:
 
 ## Fila de ideias
 
-Ordem revista em 25/12/2026 pelo estudo: primeiro o Zé fazendo algo com o corpo. Os 3 primeiros servem também ao curto do YouTube ("E se você" + ação).
+Ordem revista em 25/12/2026 pelo estudo: primeiro o Zé fazendo algo com o corpo. Os 2 primeiros servem também ao curto do YouTube ("E se você" + ação).
 
-1. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
-2. E se você tomasse banho no espaço? (a água não cai; dá para chorar?; o tema aparece no topo da busca do nicho)
-3. E se você soltasse pipa em cada planeta? (vento, ar fino em Marte, ar pesado em Vênus; conferir)
-4. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação; mudança visível no primeiro quadro. Já existe em outros canais: roteiro próprio)
-5. E se a Terra tivesse o dobro do tamanho? (peso, prédios, foguete)
-6. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
-7. E se o sistema solar nunca tivesse existido?
+1. E se você tomasse banho no espaço? (a água não cai; dá para chorar?; o tema aparece no topo da busca do nicho)
+2. E se você soltasse pipa em cada planeta? (vento, ar fino em Marte, ar pesado em Vênus; conferir)
+3. E se Júpiter ficasse no lugar da Lua? (tamanho no céu, maré, radiação; mudança visível no primeiro quadro. Já existe em outros canais: roteiro próprio)
+4. E se a Terra tivesse o dobro do tamanho? (peso, prédios, foguete)
+5. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
+6. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
@@ -298,6 +297,8 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - 25/12/2026 11:09 | 18 E se você entregasse todos os presentes do Natal em uma noite? | 69 s | DATA (Natal) | IG 18084714917742456 | FB 1574605759061146_122101783341594318 (vídeo 1748707800202079) | YT PV6ABm1YcnA (Windsor), título "E se você entregasse TODOS os presentes do Natal em uma noite?" (tipo: alto risco) | TikTok Buffer 6b2e7905b153ef714d30084e | EXP: Instagram 4 de 4 (outro tema, abre com o presente pegando fogo na mão), YouTube 3 de 4 e TikTok 3 de 4 | Convite: "Gente, segue o Zé, que ele me conhece bem!" | Capa: "O PRESENTE PEGOU FOGO!" (hipótese: objeto da festa em apuros, igual ao primeiro quadro) | Patinho: no alto da balança dos elefantes (cerca de 48 a 51 s)
 
 - 25/12/2026 14:08 | 19 E se você desse um grito em cada planeta? | 69 s | IG 18142225441824726 | FB 1574605759061146_122101954767594318 (vídeo 1165569369726436) | YT e TikTok: fora, por causa do teste de entrega | EXP: nenhum (Instagram e Facebook já fecharam a conta) | Convite: "Ó, me segue aí, vai, que gritar não resolveu!" | Capa: "NINGUÉM ME OUVIU!" com o foguete indo embora (hipótese: ser deixado para trás chama mais que o planeta) | Patinho: no lago de Titã, à esquerda do Zé (cerca de 31 a 34 s)
+
+- 25/12/2026 18:07 | 20 E se você pegasse uma colher de estrela de nêutrons? | 65 s | IG 17986347948140952 | FB 1574605759061146_122102132025594318 (vídeo 1142228251974350) | YT lnd0F6wxjLI (postador próprio, item `2026-12-25_zeorbita_20`, enviado às 17:46 e programado para 18:50), título igual à pergunta (tipo: curiosidade, "E se você" + ação) | TikTok Buffer 6b2edb0e3b7750b7eab52a7f | EXP: YouTube 4 de 4 e TikTok 4 de 4 | Convite: "Ó, me segue aí, vai, que eu tô sem cozinha!" (despedida inteira em 5 s, regra nova) | Capa: "FUROU O CHÃO!" (hipótese: objeto comum com efeito absurdo, igual ao primeiro quadro) | Patinho: em cima do predinho roxo, embaixo à direita, na cena da cidade (cerca de 34 a 37 s)
 
 ## Aprendizados
 
@@ -403,3 +404,10 @@ Vídeos que saíram só no Instagram e no Facebook durante o teste. Podem ser us
 - A geração do v19 levou 9 minutos em dois processos e juntar levou 1 minuto e meio. O vídeo ficou pronto às 13:49 e, com a espera máxima de 20 minutos, saiu às 14:08.
 - Comentários de 25/12/2026 (até 13:25): 1 novo no Instagram (vídeo 18), palmas, reexibido por garantia e sem resposta. Nenhum pedido. YouTube, Facebook e TikTok sem novidade. Nenhuma diferença entre a conta de comentários e os textos lidos.
 - Medição de 25/12/2026 às 13:34. YouTube (na hora): vídeo 1 com 1.399 views, 2 com 1.328, 3 com 1.207, 4 com 1.081, 5 com 565, 6 com 1.201, 10 com 1.224, 13 com 1.313, 15 com 1.234 e 18 com 256 em 2 h 25 min. TikTok (Windsor): 8 com 292, 10 com 117, 13 com 263, 15 com 182 e 18 com 41 em 2 h. Instagram: 12 com 1.014, 13 com 159, 14 com 278, 15 com 1.310, 16 com 200, 17 com 184 (31% de pulo) e 18 com 130 (38% de pulo, 2 h). Facebook: 11 com 246, 12 com 254, 13 com 206, 14 com 175, 15 com 203, 16 com 193, 17 com 36 e 18 com 14.
+- 25/12/2026: `gerador/v20` tem cozinha completa (`Co`: parede de azulejo com rachaduras `RC`, janela, prateleira, geladeira `GE_`, fogão `FO`, mesa quebrada `ME`, pudim `PU`), piso de ladrilhos soltos que afunda ou despenca (`piso(x,z,afundamento,raio,tempo)`), colher (`CO`), estrela de nêutrons com rosto bravo ou feliz (`astro`), bolha de campo de força (`CPO`), gangorra com o Everest (`Ba`), multidão de 340 pessoinhas (`GC`, `GH`, `gen`), cubinho de açúcar (`AC`), Terra com explosão (`TE`), cidade à noite (`Ci`), marshmallow no espeto (`MM`, `ES`), riscos que apontam para a estrela (`puxo`), duas estrelas que batem e viram ouro (`PO2`) e medalha no peito do Zé (`MD`). Fuligem só no traje, sem escurecer a pele do Zé. O final volta à imagem do começo.
+- Estrela de nêutrons: o peso muda com a fonte (Nasa: cubinho com 1 bilhão de toneladas e colher de chá igual ao Everest; Gizmodo: 10 bilhões na colher de chá). O vídeo diz "mais de um bilhão". A gravidade de 100 bilhões de vezes é a da estrela Cas A; outra fonte diz 200 bilhões. Fora da estrela a matéria explodiria na hora: o campo de força da Nina é licença da piada, e furar o chão é conta nossa pelo peso. O ouro "pode" vir dessas batidas; não é a única origem possível. Se alguém comentar isso, a pessoa está certa.
+- A palavra "marshmallow" é falada pela voz como "marchimélou" (`Y` em `v20/voz.py`): a legenda fica certa e o som também. Usar o mesmo truque para palavra estrangeira.
+- A geração do v20 levou 10 minutos em dois processos e juntar levou 2 minutos. O vídeo ficou pronto às 17:46 e, com a espera máxima de 20 minutos, saiu às 18:07 no Instagram, no Facebook e no TikTok.
+- Postador próprio: o primeiro envio do Zé levou menos de 1 minuto depois do push da fila. Ele deixa o vídeo programado para o horário exato, sem a espera de 20 minutos.
+- Comentários de 25/12/2026 (até 18:07): nenhum novo nas quatro redes, nenhum pedido e nenhuma diferença na conta do Instagram.
+- Medição de 25/12/2026 às 17:32. YouTube (na hora): vídeo 1 com 1.401 views, 2 com 1.329, 3 com 1.208, 4 com 1.081, 5 com 565, 6 com 1.201, 10 com 1.224, 13 com 1.317, 15 com 1.236 e 18 com 466 em 6 h 20 min (passou da meta de 300 em 6 h). TikTok (Windsor): 8 com 311, 10 com 117, 13 com 264, 15 com 270 (passou de 200 em cerca de 20 h) e 18 com 78 em 3 h ou mais. Instagram: 12 com 1.019, 13 com 165, 14 com 282, 15 com 1.318, 16 com 214, 17 com 219, 18 com 134 e 19 com 95.
