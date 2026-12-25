@@ -66,3 +66,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v19/` gera o vídeo 19, "E se você desse um grito em cada planeta?" (69 s). Mesmos comandos, trocando `v1` por `v19`; antes, `v19/build.py` monta o `main.js` a partir de `v19/cenas.js` e de peças do `v14`, `v17` e `v18`. `v19/capa.py` gera a capa, `v19/chk.py` confere as cenas e `v19/junta.sh` junta as partes com o som.
 
 `gerador/v20/` gera o vídeo 20, "E se você pegasse uma colher de estrela de nêutrons?" (65 s). Mesmos comandos, trocando `v1` por `v20`; antes, `v20/build.py` monta o `main.js` a partir de `v20/cenas.js` e da base do `v19`. `v20/capa.py` gera a capa, `v20/chk.py` confere as cenas e `v20/junta.sh` junta as partes com o som.
+
+`gerador/v21/` gera o vídeo 21, "E se você tomasse banho no espaço?" (66 s). Mesmos comandos, trocando `v1` por `v21`; antes, `v21/build.py` monta o `main.js` a partir de `v21/cenas.js` e da base do `v19`. `v21/capa.py` gera a capa, `v21/chk.py` confere as cenas e `v21/junta.sh` junta as partes com o som.
