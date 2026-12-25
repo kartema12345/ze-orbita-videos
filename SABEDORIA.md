@@ -11,7 +11,8 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, abertura: quem menos perde gente no começo tem mais views. Em 16 vídeos, correlação de postos de cerca de -0,8 entre a taxa de pulo e as views, e de 0,76 entre o tempo médio e as views. Correlação, não causa. (25/12/2026)
 - Instagram, abertura: os 4 vídeos que abrem com objeto ou corpo em apuros à vista (capacete, ovo, avião, guarda-chuva) têm 22% a 28% de pulo. Os que abrem com algo que sumiu, freou ou não anoitece têm 36% a 50%. O vídeo 12 (dois sóis) tem 28%. Padrão visto depois dos dados: por isso virou teste. No teste, só 1 de 3 repetiu (33%, 22% e 41%): objeto em apuros sozinho não garante a abertura.
 - "Nina!" no começo não parece ser o problema: está em três dos quatro melhores (4, 7 e 10) e falta no vídeo 1, que tem 37% de pulo.
-- TikTok, abertura: 56% a 57% saem até o segundo 3 e cerca de 80% até o segundo 10 (2 vídeos, 256 views).
+- TikTok, abertura (4 vídeos, 775 views, 25/12/2026): 15% a 23% saem no primeiro segundo, 42% a 57% até o 3 e 63% a 72% até o 5. Nos 4, a imagem quase não muda por 4 a 6 s. A bola (15) perdeu 29% de quem restava entre o segundo 3 e o 4, na explicação da temperatura sobre a mesma imagem.
+- TikTok, prazo: o vídeo 13 ("tem uns dez segundos!" e cronômetro) é o que mais segura: 29% no segundo 10, contra 19% a 23% nos outros, e 15 s de média. É 1 vídeo: vira teste em 29/12.
 
 - Instagram, tema: os 4 vídeos acima de 1.200 views são "em cada planeta" com o Zé fazendo algo com o corpo (respirar, voar, chuva, bola). O quinto desse tipo, o ovo, fez 508. Os 2 que contam tempo (dia, idade) fizeram 264 e 238, e nenhum fora de "em cada planeta" passou de 805. Visto depois dos dados; vira teste em 28/12. (16 vídeos, 25/12/2026)
 - YouTube, meio do começo: em 3 vídeos com curva, a audiência cai 15 a 31 pontos entre 7% e 12% da duração (5 a 9 s). É a maior queda em 2 dos 3. Causa não provada. (25/12/2026)
@@ -41,6 +42,9 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 - YouTube, monetização: série é aceita se cada vídeo tiver história ou foco próprio. Vídeos trocáveis, feitos por molde, não monetizam. IA é aceita com visão criativa. https://support.google.com/youtube/answer/1311392
 - Instagram: até 5 hashtags, e elas não aumentam o alcance, segundo Mosseri (18/12/2025, pela imprensa). Vídeos de até 3 min podem ir a quem não segue. https://creators.instagram.com/faq
+- TikTok, tamanho das coisas: em 2 milhões de vídeos de 2025, contas de 1 a 5 mil seguidores tiveram média de 350 views (Socialinsider, lido em fonte secundária). Outra base, da Metricool, dá números bem maiores: as duas não batem. https://brasilgeo.ai/leadlovers2026/redes-sociais/tiktok/
+- TikTok, origem das views: 73% do "Para você" e 4% da busca, em 2,3 milhões de posts (Metricool 2026, pela imprensa). A legenda para busca tem teto baixo. https://laboratoriodeperiodismo.org/tiktok-concentra-el-valor-para-los-medios-en-el-video-breve-el-algoritmo-y-los-primeros-diez-dias-de-vida-de-cada-publicacion/
+- TikTok bloqueia leitura automática das páginas de vídeo e de busca (18 de 18 em 25/12). Não insistir: pedir ao dono o vídeo salvo ou a gravação de tela.
 - TikTok: seguidores e sucessos anteriores não são fatores diretos; terminar um vídeo longo é sinal forte (18/06/2020). https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you
 - TikTok, pagamento: 10 mil seguidores, 100 mil views em 30 dias e vídeos de 1 min ou mais (fonte secundária, 26/11/2026; a página oficial não abriu). https://blog.cielo.com.br/vender/como-monetizar-o-tiktok/
 - Etiqueta de IA no Instagram não reduz a distribuição, segundo a Meta (02/12/2026, pela imprensa). Nas outras redes, não confirmado.
@@ -63,7 +67,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 - YouTube: cada início ou replay conta como view pública, mas as views engajadas não contam repetição. https://support.google.com/youtube/answer/12220281
 - YouTube, a partir de 01/02/2027: receita de anúncios pedirá 8 mil horas em 365 dias ou 20 milhões de views qualificadas de Shorts em 90 dias, e a receita de Shorts, 10 milhões em 90 dias (lido por um agente; reler antes de avisar o dono). https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
-- Facebook: a tela de Suporte da Página mostra se ela corre risco de perder recomendação. Só o dono abre. https://creators.facebook.com/blog/combating-unoriginal-content
+- Facebook: a tela de Suporte da Página mostra se ela corre risco de perder recomendação. Só o dono abre: em 25/12 ele conferiu e não há restrição. https://creators.facebook.com/blog/combating-unoriginal-content
 - Instagram, Reels de teste: exigem 200 ou mil seguidores, conforme a fonte (secundárias). Com 39, não serve ainda.
 
 ## Falta descobrir

@@ -47,6 +47,13 @@ O que mais atrapalhou: 14, mesmo plano até uns 5 s e depois diagrama; 15, 10 s 
 - Próximo teste do Instagram definido (28 a 31/12). Curto no Facebook adiado de 29/12 para 01/01, depois do resultado do YouTube.
 - Data nova: periélio, 02/01/2027.
 
+### Complemento, a pedido do dono: TikTok
+
+- Restrição no Facebook descartada: o dono conferiu.
+- As páginas do TikTok não abrem para leitura automática, então nenhum vídeo de terceiros foi analisado. Analisados os 4 nossos, segundo a segundo.
+- Medido: 63% a 72% saem até o segundo 5, com a imagem quase igual nesse trecho. O vídeo 13, com prazo de dez segundos, segura mais (29% no segundo 10; os outros, 19% a 23%).
+- Decisão: imagem muda até o segundo 3, a partir de 26/12; teste de prazo à vista em 29/12.
+
 ### Próximos passos
 
 - 26/12: ler as curvas dos vídeos 4 a 10 quando o Analytics liberar; foco em título e capa.
