@@ -227,7 +227,7 @@ Próximas:
 
 ## Fila de ideias
 
-Ordem revista em 25/12/2026 pelo estudo: primeiro o Zé fazendo algo com o corpo. Os 4 primeiros servem também ao curto do YouTube ("E se você" + ação).
+Ordem revista em 25/12/2026 pelo estudo: primeiro o Zé fazendo algo com o corpo. Os 3 primeiros servem também ao curto do YouTube ("E se você" + ação).
 
 1. E se você pegasse uma colher de estrela de nêutrons? (tema pedido pelo público em canal do nicho: 18 curtidas)
 2. E se você tomasse banho no espaço? (a água não cai; dá para chorar?; o tema aparece no topo da busca do nicho)
