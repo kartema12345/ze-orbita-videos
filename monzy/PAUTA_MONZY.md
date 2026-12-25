@@ -153,7 +153,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-(nenhum)
+- 25/12/2026 12:14 | 11 Mega CHARIZARD x Mega GENGAR | duelo de fichas | id jWlkA_UsYLs | postador
+- 25/12/2026 16:40 | 12 415 mil de dano com Mega TYRANITAR | dica do Hunt Analyser | id Eb8g2EuADPs | postador
+- 25/12/2026 20:40 | 13 Quanto pedem num Mega TYRANITAR shiny? | adivinha | id WyxvtxoWTHk | postador
 
 ## Publicados
 
