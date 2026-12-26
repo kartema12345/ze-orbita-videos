@@ -70,3 +70,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v21/` gera o vídeo 21, "E se você tomasse banho no espaço?" (66 s). Mesmos comandos, trocando `v1` por `v21`; antes, `v21/build.py` monta o `main.js` a partir de `v21/cenas.js` e da base do `v19`. `v21/capa.py` gera a capa, `v21/chk.py` confere as cenas e `v21/junta.sh` junta as partes com o som.
 
 `gerador/v22/` gera o vídeo 22, "E se Júpiter ficasse no lugar da Lua?" (70 s). Mesmos comandos, trocando `v1` por `v22`; antes, `v22/build.py` monta o `main.js` a partir de `v22/cenas.js` e da base do `v21`. `v22/capa.py` gera a capa, `v22/chk.py` confere as cenas e `v22/junta.sh` junta as partes com o som.
+
+`gerador/v23/` gera o vídeo 23, "E se você soltasse pipa em cada planeta?" (68 s), e a versão curta do YouTube (26 s). Mesmos comandos, trocando `v1` por `v23`; antes, `v23/build.py` monta o `main.js` a partir de `v23/cenas.js` e da base do `v21`. Versão curta: `voz.py c`, `som.py c` e `CV=c` antes de `render.py` e `chk.py`. `v23/capa.py` gera a capa e `v23/junta.sh` junta as partes com o som (uso no topo do arquivo).
