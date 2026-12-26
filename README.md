@@ -76,3 +76,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v24/` gera o vídeo 24, "E se você fosse a pé até a Lua?" (73 s). Mesmos comandos, trocando `v1` por `v24`; antes, `v24/build.py` monta o `main.js` a partir de `v24/cenas.js`, da base do `v21` e da barba do `v11`. `v24/capa.py` gera a capa, `v24/chk.py` confere as cenas e `bash v24/junta.sh a b '' saida.mp4` junta as partes com o som.
 
 `gerador/v25/` gera o vídeo 25, "E se a Terra tivesse o dobro do tamanho?" (70 s). Mesmos comandos, trocando `v1` por `v25`; antes, `v25/build.py` monta o `main.js` a partir de `v25/cenas.js`, da base do `v21` e de peças do `v24` e do `v22`. `v25/capa.py` gera a capa, `v25/chk.py` confere as cenas e `bash v25/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+`gerador/v26/` gera o vídeo 26, "E se você descesse um tobogã em cada planeta?" (71 s). Mesmos comandos, trocando `v1` por `v26`; antes, `v26/build.py` monta o `main.js` a partir de `v26/cenas.js`, da base do `v21` e de peças do `v24` e do `v25`. `v26/capa.py` gera a capa, `v26/chk.py` confere as cenas e `bash v26/junta.sh a b '' saida.mp4` junta as partes com o som.
