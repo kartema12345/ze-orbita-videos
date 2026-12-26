@@ -144,13 +144,14 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - MATERIAL QUASE ESGOTADO: sobram poucas ideias sem gravação nova. Pedir: shiny aparecendo e sendo capturado, uma luta de PvP inteira, boss, ginásio, e os primeiros minutos de uma conta nova.
 - `merc.mp4` mostra nomes de vendedores em letra pequena: usar só `merc_limpo.mp4`. O original segue no repositório público; decisão do dono se quer tirar.
 
-## Shorts 14, 15 e 16 (26/12/2026): PRONTOS, AGUARDANDO O PREÇO, NÃO PROGRAMADOS
+## Shorts 14, 15 e 16 (26/12/2026)
 
-- Motivo: em 26/12 às 6h15 o site https://monzy-app.pages.dev não abriu (pedido de permissão sem resposta) e o R$ 4,90 não pôde ser conferido. Vídeos e textos em `monzy/aguardando_preco/`.
-- PARA LIBERAR: conferir o mensal no site (ou o dono confirmar R$ 4,90), acertar `quando` se o horário já passou (2 h entre eles) e mover os três `.json` para `postador/fila/`. O campo `arquivo` já aponta para `monzy/aguardando_preco/`. O 15 (Mundial) perde a validade em 29/12: publicar antes ou descartar.
-- 14 `monzy_14_dez_regioes.mp4` | 41,7 s | CONTAGEM: as 10 regiões e o nível de cada | previsto 11:40
-- 15 `monzy_15_mundial_ou_amador.mp4` | 43 s | DÁ PRA ENTRAR?: Mundial (300+) ou Amador (100+) | previsto 16:40
-- 16 `monzy_16_iv_escondido.mp4` | 43,1 s | RAIO-X: o IV de cada atributo na ficha do Charizard | previsto 20:40
+- PREÇO CONFERIDO em 26/12 às 7h08 no site, com o dono presente (a leitura veio de cópia guardada de 25/12): 30 dias R$ 4,90, preço de lançamento até 23/03/2027. De madrugada o pedido de permissão ficou sem resposta.
+- Vídeos em `monzy/aguardando_preco/`; a fila aponta para lá: não mover nem apagar antes de publicar.
+- LIMITE DO POSTADOR: 3 vídeos em 23h30. O 14 foi recusado às 11:40 porque o 11 saiu às 12:14 da véspera; passou para 11:50. Conferir essa conta antes de marcar o primeiro do dia.
+- 14 `monzy_14_dez_regioes.mp4` | 41,7 s | CONTAGEM: as 10 regiões e o nível de cada | 11:50
+- 15 `monzy_15_mundial_ou_amador.mp4` | 43 s | DÁ PRA ENTRAR?: Mundial (300+) ou Amador (100+) | 16:40
+- 16 `monzy_16_iv_escondido.mp4` | 43,1 s | RAIO-X: o IV de cada atributo na ficha do Charizard | 20:40
 - Projeto: `monzy/v8` (mesmos comandos da v7). Trechos usados: 14 = voo, mapa (abas e lista de Kanto), registro da Larvesta em luta_dano, luta_dano2, luta_tyranitar, cidade_charizard 3-6 s. 15 = tela_mund, tela_amad, cidade_charizard, cidade_tyranitar, lutas ao fundo. 16 = ficha (atributos e texto do IV), tela_tyra (só a ficha), hunt_larvesta 0,3-0,9 s, luta_dano.
 - NA TELA DO JOGO: Kanto 1, Outland 150, Johto 200, Hoenn 500, Sinnoh 1.000, Unova 5.000, Kalos 10.000, Alola 25.000, Galar 40.000, Paldea 75.000. IV sorteado por atributo na captura, de 1 a 32, soma até 192. Larvesta: 15.607.797 XP com evento e boosts.
 - A voz não foi conferida por transcrição (modelo bloqueado na rede). Nomes escritos por som no roteiro: ouvir Outland, Johto, Hoenn e Sinnoh.
@@ -171,7 +172,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-(nenhum; 14, 15 e 16 aguardam o preço)
+- 26/12/2026 11:50 | 14 Do nível 1 ao 75 MIL: as 10 regiões | contagem | id em postador/estado.json | postador
+- 26/12/2026 16:40 | 15 Dia 31 tem MUNDIAL | dá pra entrar? | id 2gKnlW_QQnY | postador
+- 26/12/2026 20:40 | 16 Mega CHARIZARD com IV 5 | raio-x da ficha | id FpI_By1XUds | postador
 
 ## Publicados
 
