@@ -72,3 +72,5 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v22/` gera o vídeo 22, "E se Júpiter ficasse no lugar da Lua?" (70 s). Mesmos comandos, trocando `v1` por `v22`; antes, `v22/build.py` monta o `main.js` a partir de `v22/cenas.js` e da base do `v21`. `v22/capa.py` gera a capa, `v22/chk.py` confere as cenas e `v22/junta.sh` junta as partes com o som.
 
 `gerador/v23/` gera o vídeo 23, "E se você soltasse pipa em cada planeta?" (68 s), e a versão curta do YouTube (26 s). Mesmos comandos, trocando `v1` por `v23`; antes, `v23/build.py` monta o `main.js` a partir de `v23/cenas.js` e da base do `v21`. Versão curta: `voz.py c`, `som.py c` e `CV=c` antes de `render.py` e `chk.py`. `v23/capa.py` gera a capa e `v23/junta.sh` junta as partes com o som (uso no topo do arquivo).
+
+`gerador/v24/` gera o vídeo 24, "E se você fosse a pé até a Lua?" (73 s). Mesmos comandos, trocando `v1` por `v24`; antes, `v24/build.py` monta o `main.js` a partir de `v24/cenas.js`, da base do `v21` e da barba do `v11`. `v24/capa.py` gera a capa, `v24/chk.py` confere as cenas e `bash v24/junta.sh a b '' saida.mp4` junta as partes com o som.
