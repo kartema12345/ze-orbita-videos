@@ -2,6 +2,60 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 26/12/2026 (4:45, 1 pesquisador e 1 revisor)
+
+Rede do dia: Facebook, a pior. O foco em título e capa, previsto para hoje, não foi feito: fica para 27/12.
+
+| Rede | Soma de views (25/12 → 26/12) | Vídeos de ontem | Seguidores | Situação |
+|---|---|---|---|---|
+| Instagram (21) | 8.805 → 12.732 | 20 com 1.376 e 21 com 1.450; 17, 18 e 19 com 405, 157 e 132 | 39 → 50 | a que mais cresce |
+| YouTube (11) | 10.511 → 12.765 | 20 com 1.399 em 10 h; 18 com 766 em 17 h | 33 → 36 | mesmo patamar, começo mais rápido |
+| TikTok (12) | 781 → 1.604 | 20 com 243 em 10 h; 18 com 111 | 2 → 2 | dobrou; o 15 chegou a 494, recorde |
+| Facebook (21) | 3.581 → 4.530 | 20 com 375, recorde; 17 e 18 com 38 e 98 | 4 → 4 | parada, com 1 exceção |
+
+YouTube lido na hora; as outras pelo Windsor. Compartilhamentos: 2 no YouTube (vídeos 3 e 10, em 7 com dado) e 0 nas outras três.
+
+### Experimentos
+
+| Rede | Feitos | Resultado até agora | Decisão |
+|---|---|---|---|
+| Instagram, abertura | 4 de 4 | pulo de 31%, 22%, 42% e 40%: falhou (1 de 4) | 28/12 |
+| YouTube, título | 4 de 4 | 1.326, 1.243, 766 e 1.399; meta de 2.500 longe | 28/12 |
+| TikTok, legenda | 4 de 4 | 3 de 4 acima de 200 em 24 h, mas sem valor de prova | 28/12 |
+| Facebook, legenda | 4 de 4 | 218, 181, 208 e 200, sem compartilhamento: a caminho de falhar | 28/12 |
+
+A produção aplicou os experimentos como pedido e já usou a despedida curta nos vídeos 20 e 21.
+
+### O que aprendi
+
+1. Medido (21 vídeos): no Instagram, 7 dos 9 com até 29% de pulo passaram de mil; dos 12 acima, nenhum. Associação, não causa.
+2. ERRO MEU de 25/12: "em cada planeta" não é o segredo. O 12, o 20 e o 21 passaram de mil sem ele, e o 19, com ele, fez 132.
+3. ERRO MEU de 24/12: o teste de legenda do TikTok quase não mudou nada. #aprendanotiktok já estava em todas as legendas desde o vídeo 1; só saiu o "❓" do começo.
+4. Medido (5 vídeos): a curva do YouTube esconde parte de quem sai no começo. O trecho plano até 5 s não prova boa abertura.
+5. Indício: 8:50 e 18:50 renderam mais no Instagram (6 de 8 acima de mil, contra 0 de 8 às 11:50 e 14:50), misturado com a qualidade da abertura.
+6. Natal (2 vídeos): 405 e 157 no Instagram, 38 e 98 no Facebook, abaixo do 20 e do 21. É a primeira data grande; a regra pede duas antes de reduzir. O dia de Natal e o tema estão misturados: o 19, fora do tema, também foi mal.
+7. Facebook: nada de fora explica os 200 com prova. O recorde do 20 veio junto com bom resultado nas quatro redes: indício de que o vídeo pesa, não só a Página. É 1 vídeo.
+
+### Revisor
+
+7 pontos: 1 aprovado com ajuste, 6 corrigidos, 0 reprovados. Principal correção: eu ia culpar a troca de cena no segundo 3 pelo pulo; ele mostrou que 5, 11, 16 e 18 não trocam e também vão mal. Também pediu vídeos de comparação no próximo teste. Um reparo ao revisor: o vídeo 15 tinha 270 views em 23 h, então bateu a meta no prazo.
+
+O que mais atrapalhou: 19, a imagem mostra um foguete e a pergunta é sobre grito; 20, a legenda cobre a ponta da colher; 21, a água parece vidro no primeiro quadro. Visto só até o segundo 7.
+
+### Decisões
+
+- Teste do Instagram trocado antes de começar: abertura caseira com efeito no corpo, 4 vídeos contra 4 de comparação, decisão em 02/01.
+- Regra do começo corrigida antes de ser usada: mesmo lugar e mesmo problema até 5 s.
+- Fila: 4 ideias caseiras novas, com fatos ainda por conferir.
+- Curto do YouTube começa hoje às 11:50, sem mudança.
+
+### Próximos passos
+
+- 27/12: título e capa, com pesquisa em YouTube; ver o primeiro curto; ler curvas do 13 e do 15.
+- 28/12: decidir os quatro testes.
+
+Buscas e leituras de fora: 32 de 100 (pesquisador 25, revisor 6, coordenação 1). Duas páginas oficiais não abriram. Links em `SABEDORIA.md`.
+
 ## 25/12/2026 (4:45, 2 pesquisadores e 1 revisor)
 
 Foco: segurar até o fim e fazer rever.

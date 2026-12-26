@@ -4,19 +4,25 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Comprovado no Zé
 
-(nada ainda: os vídeos têm no máximo 4 dias)
+(nada ainda: os vídeos têm no máximo 5 dias)
 
 ## Indícios no Zé (faltam testes)
 
-- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 16 vídeos, correlação de postos de cerca de -0,8 entre a taxa de pulo e as views, e de 0,76 entre o tempo médio e as views. Correlação, não causa. (25/12/2026)
+- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 21 vídeos, correlação de postos de -0,88 entre pulo e views e de 0,84 entre tempo médio e views. Com até 29% de pulo, 7 de 9 passaram de mil; acima disso, 0 de 12. O corte de 29% foi escolhido depois dos dados e os 5 mais novos têm menos de 24 h: associação, não causa. (26/12/2026)
 - Instagram, abertura: os 4 vídeos que abrem com objeto ou corpo em apuros à vista (capacete, ovo, avião, guarda-chuva) têm 22% a 28% de pulo. Os que abrem com algo que sumiu, freou ou não anoitece têm 36% a 50%. O vídeo 12 (dois sóis) tem 28%. Padrão visto depois dos dados: por isso virou teste. No teste, só 1 de 3 repetiu (33%, 22% e 41%): objeto em apuros sozinho não garante a abertura.
 - "Nina!" no começo não parece ser o problema: está em três dos quatro melhores (4, 7 e 10) e falta no vídeo 1, que tem 37% de pulo.
 - TikTok, abertura (4 vídeos, 775 views, 25/12/2026): 15% a 23% saem no primeiro segundo, 42% a 57% até o 3 e 63% a 72% até o 5. Nos 4, a imagem quase não muda por 4 a 6 s. A bola (15) perdeu 29% de quem restava entre o segundo 3 e o 4, na explicação da temperatura sobre a mesma imagem.
-- TikTok, origem no Zé (25/12/2026): nos 5 vídeos que entregam, 99% a 100% das views vêm do "Para você" e 0% da busca. Se a legenda de busca bater a meta em 28/12, não foi pela busca: não creditar a ela.
-- TikTok, prazo: o vídeo 13 ("tem uns dez segundos!" e cronômetro) é o que mais segura: 29% no segundo 10, contra 19% a 23% nos outros, e 15 s de média. É 1 vídeo: vira teste em 29/12.
+- TikTok, origem no Zé (26/12/2026): nos 6 vídeos que entregam, 99% a 100% das views vêm do "Para você" e 0% da busca. A meta do teste de legenda foi batida, mas não pela busca: não creditar a ela.
+- TikTok, vida longa: o vídeo 15 foi de 125 (10 h) para 270 (23 h) e 494 (34 h); o 8, de 159 (24 h) para 367 em 2 dias e meio. Medir também em 48 h. (26/12/2026)
+- TikTok, prazo: o vídeo 13 ("tem uns dez segundos!" e cronômetro) é o que mais segura: 29% no segundo 10, contra 19% a 23% nos outros, e 15 s de média. É 1 vídeo: vira teste em 29/12. Em 26/12, o vídeo 20 (colher, chão rachando) segura mais no segundo 5 (42%) e igual no 10 (30%), sem cronômetro: o prazo não é o único caminho.
 
-- Instagram, tema: os 4 vídeos acima de 1.200 views são "em cada planeta" com o Zé fazendo algo com o corpo (respirar, voar, chuva, bola). O quinto desse tipo, o ovo, fez 508. Os 2 que contam tempo (dia, idade) fizeram 264 e 238, e nenhum fora de "em cada planeta" passou de 805. Visto depois dos dados; vira teste em 28/12. (16 vídeos, 25/12/2026)
-- YouTube, meio do começo: em 3 vídeos com curva, a audiência cai 15 a 31 pontos entre 7% e 12% da duração (5 a 9 s). É a maior queda em 2 dos 3. Causa não provada. (25/12/2026)
+- Instagram, tema (corrigido em 26/12): "em cada planeta" não é preciso nem basta. Passaram de mil sem ele os vídeos 12, 20 e 21; não passaram com ele o 4, 11, 14, 17 e 19. A lição de 25/12, de que nenhum outro tema passava de 805, caiu em um dia.
+- Instagram, horário: 6 dos 8 vídeos das 8:50 e 18:50 passaram de mil, 0 dos 8 das 11:50 e 14:50 e 1 dos 4 das 21:50. Só 1 dos 8 do meio do dia tinha boa abertura: horário e abertura estão misturados. Não mudar horário; o teste de 28 a 30/12 alterna os dois. (26/12/2026)
+- Instagram, começo: 6, 8 e 9 abrem calmos, sem estrago no quadro 0, e têm 36% a 50% de pulo. Os 9 melhores ficam no mesmo lugar e no mesmo problema até uns 5 s. Mas 5, 11, 16 e 18 também ficam e têm 38% a 42%: ajuda a evitar erro, não garante. (26/12/2026)
+- Descartado: imagem clara ou escura no começo não explica o pulo (correlação de -0,25, sem significado, em 21 vídeos). (26/12/2026)
+- YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
+- YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
+- YouTube, origem: 97% das views (6.550 de 6.770) vêm do feed de Shorts e 2% da busca. (26/12/2026)
 - YouTube, final: nos 3 vídeos a audiência desaba nos últimos 5 a 7 s, com a despedida (43% para 16%, 31% para 9%, 33% para 7%). Cortar a despedida renderia pouco: 1 a 2 pontos se o público ficasse até o novo fim. E o vídeo que mais trouxe inscritos (9) tem convite falado: não há prova de que ele atrapalhe.
 
 ## Funciona nos outros, falta testar
@@ -52,12 +58,13 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Testado e não funcionou
 
-(nenhum teste terminado)
+- Instagram, abrir com objeto comum já dando errado na mão (24 a 25/12, 4 vídeos): 31%, 22%, 42% e 40% de pulo; meta de 28% em 3 de 4. Falhou: 1 de 4. Só pôr objeto em apuros não basta.
+- TikTok, legenda para busca com #aprendanotiktok (24 a 25/12, 4 vídeos): 3 de 4 bateram a meta, mas o teste foi mal montado, porque a hashtag já existia em todas as legendas. Sem conclusão. Lição para os próximos: conferir a partida antes de começar.
 
 ## Fila de testes
 
 1. YouTube: 4 vídeos de 25 a 35 s (autorizado; de 26 a 28/12, decisão em 31/12).
-2. Instagram: "em cada planeta" com ação do corpo, 4 vídeos de 28 a 31/12 (decisão em 02/01).
+2. Instagram: abertura caseira com efeito no corpo, 4 vídeos e 4 de comparação, de 27 a 31/12 (decisão em 02/01). O teste de ação do corpo em cada planeta ficou para depois.
 3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
 4. YouTube: astro mudado à vista no primeiro quadro contra objeto comum em lugar extremo, após 31/12.
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
@@ -71,7 +78,17 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Facebook: a tela de Suporte da Página mostra se ela corre risco de perder recomendação. Só o dono abre: em 25/12 ele conferiu e não há restrição. https://creators.facebook.com/blog/combating-unoriginal-content
 - Instagram, Reels de teste: exigem 200 ou mil seguidores, conforme a fonte (secundárias). Com 39, não serve ainda.
 
+## Lido em 26/12/2026
+
+- Facebook: a Meta diz mostrar 50% mais Reels publicados no próprio dia e aprender o interesse da pessoa sem depender da duração (07/10/2025, oficial). Hipótese: as primeiras horas pesam mais. https://about.fb.com/news/2025/10/finding-sharing-reels-facebook-just-got-easier-more-fun/
+- Facebook: perde prioridade quem duplica ou mexe pouco em conteúdo de OUTRO criador (13/03/2026, oficial). A página não fala de publicar o próprio vídeo também no Instagram: não culpar isso sem prova. https://about.fb.com/br/news/2026/03/recompensando-criadores-originais-no-facebook/
+- Facebook: a referência de 264 views por Reel é frágil: outra página da mesma Socialinsider dá média de 10 para Páginas de 1 a 5 mil seguidores. Comparar o Zé com ele mesmo. https://www.socialinsider.io/blog/facebook-reels-algorithm/
+- Facebook: nenhum caso confiável, com números, de Página pequena que saiu dos 200; nenhuma orientação oficial recente para Página nova. Não repetir a busca antes de 10 dias.
+- YouTube: tempo médio e percentual assistido usam só views engajadas (oficial). https://support.google.com/youtube/answer/9314415?hl=en
+
 ## Falta descobrir
+
+- Facebook: o que têm em comum capa, primeira linha e duração dos Reels de ciência que passam da média (não pesquisado em 26/12).
 
 - Datas da falha de Shorts com 0 views e se ela atingiu os vídeos 4 e 5: https://support.google.com/youtube/thread/482113939 (o texto não abriu).
 - Se a etiqueta de IA muda o alcance no YouTube e no TikTok.
