@@ -144,6 +144,23 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - MATERIAL QUASE ESGOTADO: sobram poucas ideias sem gravação nova. Pedir: shiny aparecendo e sendo capturado, uma luta de PvP inteira, boss, ginásio, e os primeiros minutos de uma conta nova.
 - `merc.mp4` mostra nomes de vendedores em letra pequena: usar só `merc_limpo.mp4`. O original segue no repositório público; decisão do dono se quer tirar.
 
+## Shorts 14, 15 e 16 (26/12/2026): PRONTOS, AGUARDANDO O PREÇO, NÃO PROGRAMADOS
+
+- Motivo: em 26/12 às 6h15 o site https://monzy-app.pages.dev não abriu (pedido de permissão sem resposta) e o R$ 4,90 não pôde ser conferido. Vídeos e textos em `monzy/aguardando_preco/`.
+- PARA LIBERAR: conferir o mensal no site (ou o dono confirmar R$ 4,90), acertar `quando` se o horário já passou (2 h entre eles) e mover os três `.json` para `postador/fila/`. O campo `arquivo` já aponta para `monzy/aguardando_preco/`. O 15 (Mundial) perde a validade em 29/12: publicar antes ou descartar.
+- 14 `monzy_14_dez_regioes.mp4` | 41,7 s | CONTAGEM: as 10 regiões e o nível de cada | previsto 11:40
+- 15 `monzy_15_mundial_ou_amador.mp4` | 43 s | DÁ PRA ENTRAR?: Mundial (300+) ou Amador (100+) | previsto 16:40
+- 16 `monzy_16_iv_escondido.mp4` | 43,1 s | RAIO-X: o IV de cada atributo na ficha do Charizard | previsto 20:40
+- Projeto: `monzy/v8` (mesmos comandos da v7). Trechos usados: 14 = voo, mapa (abas e lista de Kanto), registro da Larvesta em luta_dano, luta_dano2, luta_tyranitar, cidade_charizard 3-6 s. 15 = tela_mund, tela_amad, cidade_charizard, cidade_tyranitar, lutas ao fundo. 16 = ficha (atributos e texto do IV), tela_tyra (só a ficha), hunt_larvesta 0,3-0,9 s, luta_dano.
+- NA TELA DO JOGO: Kanto 1, Outland 150, Johto 200, Hoenn 500, Sinnoh 1.000, Unova 5.000, Kalos 10.000, Alola 25.000, Galar 40.000, Paldea 75.000. IV sorteado por atributo na captura, de 1 a 32, soma até 192. Larvesta: 15.607.797 XP com evento e boosts.
+- A voz não foi conferida por transcrição (modelo bloqueado na rede). Nomes escritos por som no roteiro: ouvir Outland, Johto, Hoenn e Sinnoh.
+
+## Medição de 26/12/2026, 6h20 (views)
+
+- 11 Charizard x Gengar 366 | 09 Charizard shiny 171 | 01 4 contas 73 | 12 Hunt Analyser 62 | FuK11zsHuok 48 | 13 quanto pedem 17 (saiu às 20:40) | 10 US$ 1.000 12
+- Leitura: o duelo de fichas foi o melhor. Dinheiro no título rendeu pouco até aqui.
+- 11, 12 e 13 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -154,12 +171,13 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 25/12/2026 12:14 | 11 Mega CHARIZARD x Mega GENGAR | duelo de fichas | id jWlkA_UsYLs | postador
-- 25/12/2026 16:40 | 12 415 mil de dano com Mega TYRANITAR | dica do Hunt Analyser | id Eb8g2EuADPs | postador
-- 25/12/2026 20:40 | 13 Quanto pedem num Mega TYRANITAR shiny? | adivinha | id WyxvtxoWTHk | postador
+(nenhum; 14, 15 e 16 aguardam o preço)
 
 ## Publicados
 
+- 25/12/2026 12:14 | 11 Mega CHARIZARD x Mega GENGAR | duelo de fichas | id jWlkA_UsYLs | postador
+- 25/12/2026 16:40 | 12 415 mil de dano com Mega TYRANITAR | dica do Hunt Analyser | id Eb8g2EuADPs | postador
+- 25/12/2026 20:40 | 13 Quanto pedem num Mega TYRANITAR shiny? | adivinha | id WyxvtxoWTHk | postador
 - 24/12/2026 16:40 | 09 Mega Charizard SHINY nível 3 mil no PokeIdle | apresentação do jogo | id 2iqdGo4Hl5A | comentário publicado | 140 views em 25/12 6h
 - 24/12/2026 09:49 | 10 Tem gente pedindo US$ 1.000 nesse CHARIZARD do PokeIdle | dinheiro e torneios | id 0RjOpxzlpdE | https://www.youtube.com/shorts/0RjOpxzlpdE | postador | comentário publicado | 9 views em 25/12 6h
 - 23/12/2026 16:55 | 01 PokeIdle.io: 4 contas em 1 janela com o Monzy (mensal em promoção: R$ 4,90) | id I-4T_Y-0E14 | https://www.youtube.com/watch?v=I-4T_Y-0E14 | Buffer 6b2c274bee91708c6ecb0b3a | 74 s | arquivo `monzy/monzy_01.mp4`, projeto `monzy/v1` | 5 views em 24/12 8:17, 26 em 25/12 6h

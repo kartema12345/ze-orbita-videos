@@ -1,6 +1,4 @@
-v5/f/
-v5/mix_*
-v6/f/
-v6/mix_*
+v*/f/
+v*/mix_*
 v*/s_*
 __pycache__/
