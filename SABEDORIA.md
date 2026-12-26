@@ -69,7 +69,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
 4. YouTube: astro mudado à vista no primeiro quadro contra objeto comum em lugar extremo, após 31/12.
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
-6. Todas: pergunta final mais fácil de responder. Hoje quase não há comentários.
+6. Todas: pergunta de escolha entre 10 e 20 s, repetida no final (pedido do dono, em uso desde 26/12). Hipótese: quase ninguém comenta porque a pergunta só vinha no fim, depois de a maioria sair.
 7. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
 
 ## Regras novas lidas em 25/12/2026
