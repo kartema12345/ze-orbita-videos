@@ -131,6 +131,7 @@ Só para a tarefa de estudo; a produção pode pular esta seção. Prioridade: a
 - Assuntos em rodízio, um foco por dia: primeiros 3 segundos; segurar até o fim e fazer rever; título e capa; tema e formato de série; compartilhar e salvar; comentários; horário e frequência; busca dentro de cada rede; o que fez canal novo sair do zero.
 - Olhar também fora do nicho (humor, animação, história, curiosidades) e em outras línguas, para achar formato que ainda não chegou aqui. Aproveitar a estrutura, nunca copiar roteiro, personagem ou cena.
 - Guardar o que já foi aprendido em `SABEDORIA.md`, por rede e por assunto, sem repetir: "comprovado no Zé", "funciona nos outros, falta testar" e "testado e não funcionou". Ler antes de pesquisar e buscar só o que falta.
+- SEGUIDORES DO INSTAGRAM (dono, 26/12/2026): ele segue contas por conta própria, e parte segue de volta. Em todo relato, mostrar seguidores e quantas contas o canal segue (`followers_count` e `follows_count` no Windsor), com a mudança desde o dia anterior. Partida em 26/12: 50 seguidores, 90 seguindo. Não tratar a subida de seguidores como mérito dos vídeos nem abrir o relato com ela; para medir os vídeos, usar views, pulo e tempo assistido. No YouTube, os inscritos vieram sem ação dele e continuam valendo como sinal.
 - As lições boas entram em uma fila de testes, da mais promissora para a menos. Continua valendo 1 teste por rede de cada vez.
 
 ## Agentes do estudo diário (dono, 24/12/2026; vale acima do texto da tarefa)
