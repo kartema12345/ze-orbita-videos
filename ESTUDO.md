@@ -8,7 +8,7 @@ Rede do dia: Facebook, a pior. O foco em título e capa, previsto para hoje, nã
 
 | Rede | Soma de views (25/12 → 26/12) | Vídeos de ontem | Seguidores | Situação |
 |---|---|---|---|---|
-| Instagram (21) | 8.805 → 12.732 | 20 com 1.376 e 21 com 1.450; 17, 18 e 19 com 405, 157 e 132 | 39 → 50 | a que mais cresce |
+| Instagram (21) | 8.805 → 12.732 | 20 com 1.376 e 21 com 1.450; 17, 18 e 19 com 405, 157 e 132 | 39 → 50 (o dono seguiu 90 contas) | a que mais cresce em views; seguidores não medem o conteúdo |
 | YouTube (11) | 10.511 → 12.765 | 20 com 1.399 em 10 h; 18 com 766 em 17 h | 33 → 36 | mesmo patamar, começo mais rápido |
 | TikTok (12) | 781 → 1.604 | 20 com 243 em 10 h; 18 com 111 | 2 → 2 | dobrou; o 15 chegou a 494, recorde |
 | Facebook (21) | 3.581 → 4.530 | 20 com 375, recorde; 17 e 18 com 38 e 98 | 4 → 4 | parada, com 1 exceção |
@@ -41,6 +41,11 @@ A produção aplicou os experimentos como pedido e já usou a despedida curta no
 7 pontos: 1 aprovado com ajuste, 6 corrigidos, 0 reprovados. Principal correção: eu ia culpar a troca de cena no segundo 3 pelo pulo; ele mostrou que 5, 11, 16 e 18 não trocam e também vão mal. Também pediu vídeos de comparação no próximo teste. Um reparo ao revisor: o vídeo 15 tinha 270 views em 23 h, então bateu a meta no prazo.
 
 O que mais atrapalhou: 19, a imagem mostra um foguete e a pergunta é sobre grito; 20, a legenda cobre a ponta da colher; 21, a água parece vidro no primeiro quadro. Visto só até o segundo 7.
+
+### Correção do dono, depois do relato
+
+- Os seguidores do Instagram subiram porque ele seguiu 90 contas (conferido: 50 seguidores, 90 seguindo). Não creditar essa subida, nem a de 5 para 39, aos vídeos. No YouTube ele não fez nada para ganhar inscritos.
+- As views não vêm disso: de 22 a 26/12, 12.560 de 12.920 (97%) foram de quem não segue.
 
 ### Decisões
 

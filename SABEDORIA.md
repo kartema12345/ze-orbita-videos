@@ -17,6 +17,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - TikTok, prazo: o vídeo 13 ("tem uns dez segundos!" e cronômetro) é o que mais segura: 29% no segundo 10, contra 19% a 23% nos outros, e 15 s de média. É 1 vídeo: vira teste em 29/12. Em 26/12, o vídeo 20 (colher, chão rachando) segura mais no segundo 5 (42%) e igual no 10 (30%), sem cronômetro: o prazo não é o único caminho.
 
 - Instagram, tema (corrigido em 26/12): "em cada planeta" não é preciso nem basta. Passaram de mil sem ele os vídeos 12, 20 e 21; não passaram com ele o 4, 11, 14, 17 e 19. A lição de 25/12, de que nenhum outro tema passava de 805, caiu em um dia.
+- Instagram, seguidores: de 5 para 50 entre 24 e 26/12 porque o dono seguiu 90 contas (dito por ele em 26/12). Não usar como sinal de que os vídeos convertem. As views são à parte: 97% de quem não segue.
 - Instagram, horário: 6 dos 8 vídeos das 8:50 e 18:50 passaram de mil, 0 dos 8 das 11:50 e 14:50 e 1 dos 4 das 21:50. Só 1 dos 8 do meio do dia tinha boa abertura: horário e abertura estão misturados. Não mudar horário; o teste de 28 a 30/12 alterna os dois. (26/12/2026)
 - Instagram, começo: 6, 8 e 9 abrem calmos, sem estrago no quadro 0, e têm 36% a 50% de pulo. Os 9 melhores ficam no mesmo lugar e no mesmo problema até uns 5 s. Mas 5, 11, 16 e 18 também ficam e têm 38% a 42%: ajuda a evitar erro, não garante. (26/12/2026)
 - Descartado: imagem clara ou escura no começo não explica o pulo (correlação de -0,25, sem significado, em 21 vídeos). (26/12/2026)
