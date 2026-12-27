@@ -63,13 +63,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 12:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 16:17)
 
-- Sem trégua até 12 s: se um estrago for desfeito ("volta a fita"), outro começa até o segundo 9. No 28, de 6,5 a 12,3 s nada dá errado.
-- Movimento que se entende: rastro sempre atrás do objeto, e a chegada tem efeito (poeira, tremor). No 28, o rastro passa na frente da bola e ela entra no chão sem impacto.
-- O que "foi embora" some de vez: encolhe até o fim, sem voltar maior nem parar encostado em outra coisa (no 28, a chave parece presa na antena). A última imagem combina com a última fala.
-- Entre 5 e 7 s, piorar o estrago na MESMA cena; só depois cortar, com o objeto atingido inteiro no quadro. No vídeo de comparação do Instagram, o estrago fica no objeto, não no corpo do Zé.
-- A legenda da fala não cobre a boca de quem fala, e os pés não atravessam o chão nem o barco (vistos no 27, aos 27 e 32 s).
+- Nada atravessa o visor, o rosto ou o pescoço do Zé: nos trechos rápidos, ver um quadro a cada 0,15 s. No 29, o saco e os Plutões passam por dentro do capacete aos 7,15 e 7,6 s. Na corda, vale para corda e antena.
+- Ao abaixar ou cair, dobrar os joelhos: o corpo não desce para dentro do piso (no 29, as pernas somem no chão aos 9,5 s; no 27, os pés furam o barco).
+- Sem trégua até 12 s, também no curto: depois de um estrago acabar, outro tropeço começa antes dos 12 s, sem parar para explicar. Na corda, depois da antena quebrar. O 29 cumpriu; no curto 28, a maleta só escapa perto dos 16 s.
+- O que sumiu não volta sem explicação: usar outro objeto ou uma fala curta ("peguei o reserva!"). No 29, o saco engolido aos 8 s reaparece aos 49 s.
+- Entre 5 e 7 s, piorar o estrago na MESMA cena, com o objeto inteiro no quadro; rastro atrás e chegada com efeito (poeira, tremor). No vídeo de comparação do Instagram, o estrago fica no objeto, não no corpo do Zé.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -265,13 +265,21 @@ Próximas:
 
 ## Fila de ideias
 
-Feito em 27/12: Terra lisa (vídeo 27, 8:08) e bola de boliche (vídeo 28, 11:12, com curto no YouTube). Plutões no maior buraco negro (vídeo 29) saiu às 14:04, comparação 1 de 4 do Instagram. PRÓXIMO, 18:50: pular corda (normal e curto do YouTube, 3 de 4). Ajuste de 27/12: os curtos do YouTube têm tema marcado em "EXPERIMENTOS ATIVOS"; Saturno no lugar da Lua fica para as 21:50 (27 ou 29/12), fora dos curtos.
+Feito em 27/12: Terra lisa (vídeo 27, 8:08) e bola de boliche (vídeo 28, 11:12, com curto no YouTube). Plutões no maior buraco negro (vídeo 29) saiu às 14:04, comparação 1 de 4 do Instagram. PRÓXIMO, 18:50: pular corda (normal e curto do YouTube, 3 de 4). Ajuste de 27/12: os curtos do YouTube têm tema marcado em "EXPERIMENTOS ATIVOS"; Saturno no lugar da Lua, PRONTO, sai HOJE às 21:50, fora dos curtos e do YouTube.
 
 Ordem revista em 26/12/2026 pelo estudo: situação de casa com efeito no corpo primeiro, porque os 2 últimos assim (20 e 21) foram os mais fortes do dia. As 4 com CASA servem ao teste do Instagram de 28 a 30/12: guardar para as datas dele. A pipa saiu em 26/12 às 11:14; a primeira sem CASA (bola de boliche) saiu em 27/12 às 11:12, com curto no YouTube; por isso, em 26/12 às 14:50 saiu a caminhada até a Lua e, às 18:50, a Terra com o dobro do tamanho. Às 21:50 de 26/12 saiu o tobogã, na frente da Terra lisa, para não fazer dois vídeos de Terra diferente seguidos. Até lá, usar as outras sem CASA. Ideias sem fato conferido: conferir antes; se não houver fonte, pular.
 
 CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe dos canais grandes, em vez de aprender do zero): vídeo que passa muito da média ganha continuação em 1 a 3 dias, com um objeto ou astro novo, nunca o mesmo roteiro. Base: o canal E se cosmos (ver `SABEDORIA.md`). As 3 CONTINUAÇÕES saem de 27 a 30/12, às 11:50 ou 21:50, fora dos horários do teste do Instagram, no máximo 1 por dia. Se a do 11:50 servir ao curto do YouTube, vale o mesmo tema. Prática já provada por canais grandes entra direto como padrão; teste só para o que divide opiniões ou depende do nosso público.
 
-1. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? (anéis atravessando o céu; outro cenário, outra piada e fatos próprios; conferir)
+1. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? PRONTO (27/12 às 16:17), para 27/12 às 21:50, 61 a 75 s, fora do YouTube.
+   - Quadro 0: varanda à noite, Saturno com os anéis inteiros e abertos no céu; Zé numa rede que já rasga, presa num poste torto. 0 a 5 s: mesmo lugar, o rasgo cresce e o poste dobra. 5 a 9 s: ainda na varanda, o telhadinho cai ao lado dele. 9 a 12 s: a noite clareia e o galo canta. É exagero cômico: a Nina culpa o tremor, com "poderia"; Saturno não puxa a rede.
+   - Fatos com fonte aberta: Dione, lua de Saturno, gira a 377.400 km dele, quase a distância da nossa Lua, com volta de 2,7 dias (https://science.nasa.gov/?p=107944). Saturno é umas nove vezes mais largo que a Terra e os anéis são pedacinhos de gelo (https://slate.com/technology/2014/05/close-encounter-what-if-saturn-swung-by-earth.html).
+   - Conta nossa, a 384.400 km: o globo teria 18° no céu, umas 35 Luas lado a lado; os anéis, uns 39°, "mais de 70 Luas". Uma volta em 2,8 dias. A Terra não se despedaça: está umas 5 vezes além do limite. "Com Saturno cheio, pelo menos mil vezes mais luz que a Lua cheia": ele também teria fases, então nem toda noite seria clara. Maré umas 7.700 vezes maior: só uma frase, é assunto do 22.
+   - SEM FONTE ABERTA (páginas da NASA bloqueadas): densidade, borda dos anéis e inclinação. As contas dos anéis e do limite usam esses valores de memória: conferir se abrir; se não, falar só do globo e de "anéis atravessando o céu". Não citar essas páginas como lidas.
+   - Uma frase só, com condição: "se a Terra girasse inclinada em relação aos anéis", eles abririam e virariam um risco. Até 15 s, no máximo um número (35 Luas).
+   - Virada: "A vaga já tem dona: Dione gira quase nessa distância. Se os caminhos se cruzassem, passaria raspando e poderia até bater." Não usar "a Terra vira lua": é do 22.
+   - Pergunta (13 a 16 s): "Dormir com luz acesa ou no breu?" Zé: acesa. Nina: breu.
+   - Títulos: "E se Saturno ficasse no lugar da Lua?" (recomendado) / "Saturno no lugar da Lua: a noite ia acabar?" / "Os anéis de Saturno atravessando o seu céu" / "O lugar da Lua já tem dona em Saturno" / "Troquei a Lua por Saturno e não dormi mais"
 2. CONTINUAÇÃO do 21: E se você escovasse os dentes no espaço? PRONTO (27/12 às 12:17), para 28/12 às 11:50, normal e curto do YouTube (4 de 4). É cena de casa, mas fora das datas do teste do Instagram: não contar.
    - Quadro 0: Zé de ponta-cabeça, já escovando, com uma bola de espuma presa na escova e na mão; o cotovelo esmaga o tubo e a pasta sai em cobra, encostada no braço. Espuma nunca cobre nariz nem boca. 0 a 5 s: mesmo lugar, a cobra cresce e gruda no espelho. 5 a 9 s: procura a pia, não acha, cospe, e a espuma acerta o tablet da Nina (tamanho é exagero cômico).
    - Fatos: não há pia; o usual é cuspir numa toalha; a escova é comum e é reposta a cada 21 dias (https://nasa.gov/johnson/HWHAP/space-hygiene). Um dentista de astronautas diz que muitos engolem (https://www.rdhmag.com/career-profession/article/16405272/hygiene-in-orbit). Falar "uns cospem na toalha, outros engolem; em casa, cospe!", para criança não imitar.
@@ -280,9 +288,16 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Pergunta (11 a 15 s): "Escova antes ou depois do café?" Zé: depois. Nina: antes. Não repetir do 21: xampu, chuveiro, lágrima, capacete, xixi reciclado.
    - Títulos: "E se você escovasse os dentes no espaço?" (recomendado) / "Onde o astronauta cospe a pasta de dente?" / "No espaço não tem pia: e agora, cospe onde?" / "Cuspir no espaço empurra você para trás" / "Escovei os dentes no espaço e a espuma fugiu"
 3. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? (efeito diferente do vídeo 20, sem repetir os fatos dele; conferir)
-4. CASA: E se você abrisse um refrigerante no espaço? (ideia de 26/12; bolha que não sobe, espuma grudada na mão e na cara; sem marca; conferir)
+4. CASA: E se você abrisse um refrigerante no espaço? PRONTO (27/12 às 16:17), para 28/12 às 14:50, EXP Instagram casa 1 de 4.
+   - Quadro 0: copa clara e amarela da nave, na hora do lanche; Zé em pé, com a latinha sem marca aberta e a mão já presa numa bola marrom cheia de bolhas, como luva de boxe. Líquido escuro, não espuma branca. 0 a 5 s: mesmo lugar, ele sacode e a luva incha até o pulso. 5 a 9 s: puxa com a outra mão, prende as duas, e a bola engole o sanduíche. 9 a 12 s: bolinhas se espalham pela copa. Nada no rosto (é do 21). Tamanho é exagero.
+   - Não parecer o vídeo dos dentes, que sai 3 horas antes: outra cor, outra trilha, Zé em pé, nada no espelho nem no tablet, sem o foguetinho.
+   - Fatos: sem gravidade as bolhas não sobem e a bebida vira bolas (https://www.space.com/space-cola-wars-35-years.html). Em 1985, duas latas especiais foram ao espaço e a bebida "saiu morna e espumando"; as fontes divergem se as latas funcionaram bem (https://www.smithsonianmag.com/blogs/air-space-museum/2025/09/23/being-in-orbit-is-great-but-not-if-you-want-a-carbonated-beverage/). A espuma dura mais, porque o líquido não escorre (https://esa.int/ESA_Multimedia/Images/2020/06/Foam_of_coarse). Sem marca nem nome de astronauta.
+   - Conta nossa: numa lata de 355 ml, "se todo o gás saísse", daria umas três latinhas só de gás (6 g por litro é suposição). A bebida grudar na mão é conclusão nossa, pelo comportamento da água: avisar na descrição.
+   - Virada: é a gravidade que separa o gás do líquido na barriga; sem ela, o arroto pode vir molhado. Um astronauta ensinou a empurrar a parede e arrotar enquanto acelera (https://www.yahoo.com/news/burp-space-090000494.html). Zé erra a hora: só barulho e bolinhas, sem vômito.
+   - Pergunta (13 a 16 s): "Arroto: segura ou solta?" Zé: solta. Nina: segura.
+   - Títulos: "E se você abrisse um refrigerante no espaço?" (recomendado) / "Por que arrotar no espaço é tão difícil?" / "Abri um refrigerante no espaço e ele me prendeu" / "O refrigerante que foi ao espaço em 1985" / "No espaço, o gás do refrigerante não sobe"
 5. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
-6. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir)
+6. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir). Quadro 0: Zé acorda já flutuando, preso só pelo saco de dormir, que nunca cobre rosto nem pescoço. Palpite de 1 vídeo de fora
 7. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
 8. E se o sistema solar nunca tivesse existido?
 9. E se você pulasse corda em cada planeta? PRONTO (27/12 às 12:17), para 27/12 às 18:50, normal e curto do YouTube (3 de 4).
@@ -295,6 +310,7 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Títulos: "E se você pulasse corda em cada planeta?" (recomendado) / "Em qual planeta a corda quase não gira?" / "Um pulinho em Plutão dura mais de 3 segundos" / "O astronauta que tentou pular corda no espaço" / "Pulei corda na Lua e arranquei a antena"
 10. Qual planeta você apagaria? (ideia de 27/12: num vídeo do nicho sobre Saturno sumir, com 28 mil views, 22 vezes a mediana do canal, o público respondeu qual planeta apagaria. Fazer com o que de fato mudaria sem cada um; roteiro próprio; conferir)
 11. E se você tirasse a meia no espaço? (ideia de 27/12: um vídeo de meias fez 63 mil, 47 vezes a mediana de um canal pequeno. Fato lido: o calo da sola do pé cai e ela fica lisinha, https://www.space.com/36056-why-space-travel-can-be-absolutely-disgusting.html. Falta fonte para a pele flutuando ao tirar a meia; roteiro próprio)
+12. E se você tentasse se bronzear em cada planeta? (ideia de 27/12: o Sol visto de cada planeta teve de 1,8 a 130 mil views em 8 canais em espanhol; tema disputado, hipótese. Conferir o tamanho do Sol em cada um; o público pede Urano e Plutão. O Zé não ensina a ficar no Sol: a Nina manda usar protetor)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
