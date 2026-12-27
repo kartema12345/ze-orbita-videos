@@ -24,7 +24,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Descartado: imagem clara ou escura no começo não explica o pulo (correlação de -0,25, sem significado, em 21 vídeos). (26/12/2026)
 - Instagram, pulo lido cedo engana (27/12, 4 vídeos): nas primeiras 2 h e pouco, o 20 tinha 16,8% e foi a 23,5%; o 27, de 12,4% para 22,8%; o 28, de 17,2% para 20,4%; o 25 caiu de 30,9% para 27%. Decidir só com 24 h ou mais.
 - YouTube, 0 views no começo não é falha (27/12, 1 vídeo): o curto 28 tinha 0 com 43 min no ar, 416 com 1 h 37 e 1.292 com 4 h 30. Esperar ao menos 2 h antes de suspeitar.
-- Facebook, com 24 h (27/12): 23 e 24 não saltaram (212 e 207). O 26 saltou de 428 para 531 (17 h) e 709 (19 h). De 20 a 26, 4 saltaram; o 25 fecha 24 h às 18:17.
+- Facebook, com 24 h (27/12): de 20 a 26, 4 de 7 saltaram para perto de mil (20, 21, 22 e 26; o 26 foi de 428 a 531 com 17 h e 1.004 com 22 h) e 23, 24 e 25 pararam em 195 a 212. O tempo médio não separa os dois grupos. Causa desconhecida.
 - Facebook, leitura no Windsor (27/12): somar `blue_reels_play_count` e `fb_reels_replay_count` para comparar com leituras antigas; o primeiro sozinho agora vem sem replays e parece queda.
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
@@ -112,6 +112,10 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Astro mudado de tamanho, lugar ou número: na Teoria de Papel, 10 de 16 passaram de 5 vezes a mediana, contra 0 de 18. REPROVADO como fórmula pelo revisor: não se repete no rebote.infinito, 8 Shorts brasileiros da mesma ideia têm mediana perto de 1.350 e o nosso 25 fez 1.213 em 7 h. Continua como tema comum.
 - Datas do céu: no Dossiê Cósmico (mediana de 91 mil), 8 de 18 vídeos de calendário passaram de 5 vezes a mediana, contra 2 de 30. Ganham as listas de datas e a superlua; os só de eclipse ficaram perto da mediana. É 1 canal grande.
 - Duração: AstroLab1 (criado em 04/12, em espanhol) tem mediana perto de 37 a 40 mil com vídeos de 75 s; rebote.infinito, 908 com 31 s. Curto não é condição para crescer.
+
+## Ferramentas
+
+- COTAS (27/12, 19:21): o Zapier parou ao bater 250 chamadas no dia (limite do período de teste do plano Pro, somando a conta toda; volta às 21:00 de Brasília), e a leitura do YouTube pelo Windsor também esgotou a cota (volta às 5:00). Quem lê o YouTube deve pedir vários ids de uma vez (até 50 em `videos`) e evitar `search`, para sobrar para a produção.
 
 ## Falta descobrir
 

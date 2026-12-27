@@ -63,13 +63,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 16:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 19:17)
 
-- Nada atravessa o visor, o rosto ou o pescoço do Zé: nos trechos rápidos, ver um quadro a cada 0,15 s. No 29, o saco e os Plutões passam por dentro do capacete aos 7,15 e 7,6 s. Na corda, vale para corda e antena.
-- Ao abaixar ou cair, dobrar os joelhos: o corpo não desce para dentro do piso (no 29, as pernas somem no chão aos 9,5 s; no 27, os pés furam o barco).
-- Sem trégua até 12 s, também no curto: depois de um estrago acabar, outro tropeço começa antes dos 12 s, sem parar para explicar. Na corda, depois da antena quebrar. O 29 cumpriu; no curto 28, a maleta só escapa perto dos 16 s.
-- O que sumiu não volta sem explicação: usar outro objeto ou uma fala curta ("peguei o reserva!"). No 29, o saco engolido aos 8 s reaparece aos 49 s.
-- Entre 5 e 7 s, piorar o estrago na MESMA cena, com o objeto inteiro no quadro; rastro atrás e chegada com efeito (poeira, tremor). No vídeo de comparação do Instagram, o estrago fica no objeto, não no corpo do Zé.
+- Sem trégua até 12 s, também no curto: três tropeços espaçados, o último entre 10 e 12 s, e só depois a pergunta. No 30, o último tropeço novo acaba perto de 9,5 s; no curto, de 6,5 a 11 s o Zé só pula sorrindo. Em Saturno, seguir a sequência do item 1 da fila.
+- Nada atravessa o Zé: além de visor, rosto e pescoço, também tronco, braço e cinto. O que cai passa ao lado ou atrás dele. Conferir a queda a cada 0,04 s (no 30, a antena corta o corpo aos 8,25 s, e a corda some por 0,1 s logo depois).
+- Imagem livre: estrago e ação acima de 1.390 px de altura, porque a legenda ocupa de 1.390 a 1.590 (no 30, ela tapa os pés e a corda, de 29,2 a 31 s). A caixa e os números não cobrem o assunto (em Saturno, o planeta e os anéis).
+- O que sumiu não volta sem explicação: usar outro objeto ou uma fala curta ("peguei o reserva!").
+- Boca aberta do Zé: olhar de perto antes de publicar. No 30, aos 30,35 s, ela tem um buraco cor de pele.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -272,7 +272,7 @@ Ordem revista em 26/12/2026 pelo estudo: situação de casa com efeito no corpo 
 CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe dos canais grandes, em vez de aprender do zero): vídeo que passa muito da média ganha continuação em 1 a 3 dias, com um objeto ou astro novo, nunca o mesmo roteiro. Base: o canal E se cosmos (ver `SABEDORIA.md`). As 3 CONTINUAÇÕES saem de 27 a 30/12, às 11:50 ou 21:50, fora dos horários do teste do Instagram, no máximo 1 por dia. Se a do 11:50 servir ao curto do YouTube, vale o mesmo tema. Prática já provada por canais grandes entra direto como padrão; teste só para o que divide opiniões ou depende do nosso público.
 
 1. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? PRONTO (27/12 às 16:17), para 27/12 às 21:50, 61 a 75 s, fora do YouTube.
-   - Quadro 0: varanda à noite, Saturno com os anéis inteiros e abertos no céu; Zé numa rede que já rasga, presa num poste torto. 0 a 5 s: mesmo lugar, o rasgo cresce e o poste dobra. 5 a 9 s: ainda na varanda, o telhadinho cai ao lado dele. 9 a 12 s: a noite clareia e o galo canta. É exagero cômico: a Nina culpa o tremor, com "poderia"; Saturno não puxa a rede.
+   - Quadro 0: varanda à noite, Saturno com os anéis inteiros e abertos no céu; Zé numa rede que já rasga, presa num poste torto. 0 a 5 s: mesmo lugar, o rasgo cresce e o poste dobra. 6 a 8 s: ainda na varanda, o telhadinho cai ao lado dele. 10 a 12 s: a rede arrebenta e o Zé cai sentado, de joelhos dobrados, enquanto a noite clareia e o galo canta (revisto às 19:17). É exagero cômico: a Nina culpa o tremor, com "poderia"; Saturno não puxa a rede.
    - Fatos com fonte aberta: Dione, lua de Saturno, gira a 377.400 km dele, quase a distância da nossa Lua, com volta de 2,7 dias (https://science.nasa.gov/?p=107944). Saturno é umas nove vezes mais largo que a Terra e os anéis são pedacinhos de gelo (https://slate.com/technology/2014/05/close-encounter-what-if-saturn-swung-by-earth.html).
    - Conta nossa, a 384.400 km: o globo teria 18° no céu, umas 35 Luas lado a lado; os anéis, uns 39°, "mais de 70 Luas". Uma volta em 2,8 dias. A Terra não se despedaça: está umas 5 vezes além do limite. "Com Saturno cheio, pelo menos mil vezes mais luz que a Lua cheia": ele também teria fases, então nem toda noite seria clara. Maré umas 7.700 vezes maior: só uma frase, é assunto do 22.
    - SEM FONTE ABERTA (páginas da NASA bloqueadas): densidade, borda dos anéis e inclinação. As contas dos anéis e do limite usam esses valores de memória: conferir se abrir; se não, falar só do globo e de "anéis atravessando o céu". Não citar essas páginas como lidas.
@@ -287,7 +287,15 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Curto, só três fatos: não há pia; toalha ou engolir, com o "em casa, cospe!"; o foguetinho. Sem os 930 km e sem a conta das escovas. Pergunta só no fim.
    - Pergunta (11 a 15 s): "Escova antes ou depois do café?" Zé: depois. Nina: antes. Não repetir do 21: xampu, chuveiro, lágrima, capacete, xixi reciclado.
    - Títulos: "E se você escovasse os dentes no espaço?" (recomendado) / "Onde o astronauta cospe a pasta de dente?" / "No espaço não tem pia: e agora, cospe onde?" / "Cuspir no espaço empurra você para trás" / "Escovei os dentes no espaço e a espuma fugiu"
-3. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? (efeito diferente do vídeo 20, sem repetir os fatos dele; conferir)
+3. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? PRONTO (27/12 às 19:17), para 29/12 às 11:50, 61 a 75 s. Em 28/12 já sai a continuação dos dentes. Não contar no teste de prazo do TikTok.
+   - Não repetir do 20: Everest, humanidade no cubinho, "vaporiza um pedaço da Terra", marshmallow, ouro, chão furado. Efeito novo: a colher PUXA e o mar sobe até ela.
+   - Quadro 0: plataforma flutuante em mar aberto, de dia, com o deque pelo menos 2 m acima da água (nada de píer: é raso). Zé, de colete, segura uma vara comprida toda curvada, a uns 5 m da colher; ela brilha numa bolha azul, e a água já encosta na bolha. Peixes assustados na beira do morro, nunca grudados. 0 a 5 s: mesmo lugar, o morro cresce; aos 3 s, a bolha brilha dentro dele e o balde voa para lá. 5 a 9 s: tábuas da ponta se soltam e a cadeira vai junto. 9 a 12 s: a vara escapa, a colher cai, e a Nina a segura com o campo antes do fundo. Uma queda só. Balde e cadeira voltam molhados com ela. Zé não cai na água.
+   - Fatos: uma colher passa de 1 bilhão de toneladas; fora da estrela, ela se expande e explode; só pelo peso, não mudaria a órbita da Terra nem as marés (https://www.astronomy.com/science/what-would-happen-if-tablespoonful-neutron-star-was-brought-to-earth/). Um nêutron solto dura uns 15 minutos e vira próton, elétron e antineutrino (https://www.energy.gov/node/4557675).
+   - Conta nossa, com 1 bilhão de toneladas: a 1 m, puxão de 66,7 m/s², quase 7 vezes a gravidade da Terra; empata com ela a 2,6 m; a 5 m, um quarto do peso do Zé. A água sobe 1,3 m a 5 m da colher e 14 cm a 50 m. Queda: só "ia afundar quase em queda livre!", sem tempo.
+   - Faz de conta, avisar na descrição: o campo é inventado e o morro é conta nossa. Fala: "Meu campo segura a colher, mas não segura a gravidade dela!"
+   - Pergunta (13 a 16 s): "Na praia: entra no mar ou fica na areia?" Zé: mar. Nina: areia.
+   - Meio: "O mar do mundo todo subiu?" "Nada! É só uma colherinha!" Virada: "Fora da estrela, ela explodiria! E nêutron solto dura uns 15 minutos! Vira próton e elétron, as peças do hidrogênio!" Não dizer que a colher vira água.
+   - Títulos: "E se uma colher de estrela de nêutrons caísse no mar?" (recomendado) / "A colher que puxa o mar pra cima" / "Pesquei com uma colher de estrela" / "Essa colher faz um morro de água" / "O que o mar faz com uma colher de estrela?"
 4. CASA: E se você abrisse um refrigerante no espaço? PRONTO (27/12 às 16:17), para 28/12 às 14:50, EXP Instagram casa 1 de 4.
    - Quadro 0: copa clara e amarela da nave, na hora do lanche; Zé em pé, com a latinha sem marca aberta e a mão já presa numa bola marrom cheia de bolhas, como luva de boxe. Líquido escuro, não espuma branca. 0 a 5 s: mesmo lugar, ele sacode e a luva incha até o pulso. 5 a 9 s: puxa com a outra mão, prende as duas, e a bola engole o sanduíche. 9 a 12 s: bolinhas se espalham pela copa. Nada no rosto (é do 21). Tamanho é exagero.
    - Não parecer o vídeo dos dentes, que sai 3 horas antes: outra cor, outra trilha, Zé em pé, nada no espelho nem no tablet, sem o foguetinho.
@@ -296,14 +304,24 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Virada: é a gravidade que separa o gás do líquido na barriga; sem ela, o arroto pode vir molhado. Um astronauta ensinou a empurrar a parede e arrotar enquanto acelera (https://www.yahoo.com/news/burp-space-090000494.html). Zé erra a hora: só barulho e bolinhas, sem vômito.
    - Pergunta (13 a 16 s): "Arroto: segura ou solta?" Zé: solta. Nina: segura.
    - Títulos: "E se você abrisse um refrigerante no espaço?" (recomendado) / "Por que arrotar no espaço é tão difícil?" / "Abri um refrigerante no espaço e ele me prendeu" / "O refrigerante que foi ao espaço em 1985" / "No espaço, o gás do refrigerante não sobe"
-5. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
+5. CASA: E se você espirrasse dentro do capacete? (sinal misto em 27/12: 2.264 e 1.656 views em turco, 19,5 mil em inglês; ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
 6. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir). Quadro 0: Zé acorda já flutuando, preso só pelo saco de dormir, que nunca cobre rosto nem pescoço. Palpite de 1 vídeo de fora
 7. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
 8. E se o sistema solar nunca tivesse existido?
 9. (feito: pular corda, vídeo 30, em 27/12)
-10. Qual planeta você apagaria? (ideia de 27/12: num vídeo do nicho sobre Saturno sumir, com 28 mil views, 22 vezes a mediana do canal, o público respondeu qual planeta apagaria. Fazer com o que de fato mudaria sem cada um; roteiro próprio; conferir)
+10. Qual planeta você apagaria? PRONTO (27/12 às 19:17), para 28/12 às 8:50, comparação 2 de 4 do Instagram: abertura normal, fora de casa, estrago no objeto e não no corpo do Zé. (Ideia de um vídeo do nicho em que o público respondeu qual planeta apagaria.)
+   - Quadro 0: plataforma no espaço, com um modelo vivo do Sistema Solar numa mesa; Marte grande e vermelho, já com metade apagada em borda irregular e farelo saindo; Zé com uma borracha gigante, longe do rosto. Borracha, não botão (é do 8). 0 a 5 s: mesmo lugar, ele tenta consertar e apaga mais; aos 3 s sobra uma fatia. 5 a 9 s: a borracha escapa, quica na mesa e apaga Netuno inteiro; Plutão continua na órbita dele, sozinho, com cara de perdido. 9 a 12 s: ela rola e raspa a borda de Júpiter; a Nina corre com um lápis.
+   - Fatos: em simulações, sem Marte somem ciclos do clima da Terra de 100 mil e de 2,4 milhões de anos; o de 430 mil continua (https://www.space.com/astronomy/mars/how-mars-punches-above-its-weight-to-influence-earths-climate). Netuno dá 3 voltas enquanto Plutão dá 2, e nunca chegam perto (https://science.nasa.gov/solar-system/kuiper-belt/facts/). Com um Júpiter de 1% da massa, o impacto de asteroides na Terra seria 3,5 vezes menor que hoje; com 10% a 25%, quase dobraria (https://arxiv.org/abs/1202.1314): não dizer "quanto menor, melhor".
+   - Falas: "Nas simulações, sem Marte, um ritmo do clima da Terra que leva 100 mil anos sumiria!" (não mostrar a Terra mudando na hora nem dizer que acabam as eras do gelo). "Netuno dá três voltas enquanto Plutão dá duas! Por isso nunca chegam perto!" Primeiro número só depois dos 15 s.
+   - Virada: "Então Júpiter é o nosso escudo!" "Mais ou menos! Com um Júpiter bem levinho, cairiam até menos asteroides! Mas poderiam vir mais cometas de longe!"
+   - Pergunta (13 a 16 s): "Que dia você apagava: segunda ou domingo à noite?" Zé: segunda. Nina: domingo à noite. Só ela na fala final e na primeira linha da legenda.
+   - Fim: a Nina redesenha os planetas (explica a volta deles), o Zé desenha Marte torto e responde ao título: "Eu não apagava nenhum! Mexeu num, mexe na vizinhança!"
+   - Títulos: "Qual planeta você apagaria?" (recomendado) / "Júpiter protege mesmo a Terra?" / "Sem Netuno, o que acontece com Plutão?"
 11. E se você tirasse a meia no espaço? (ideia de 27/12: um vídeo de meias fez 63 mil, 47 vezes a mediana de um canal pequeno. Fato lido: o calo da sola do pé cai e ela fica lisinha, https://www.space.com/36056-why-space-travel-can-be-absolutely-disgusting.html. Falta fonte para a pele flutuando ao tirar a meia; roteiro próprio)
 12. E se você tentasse se bronzear em cada planeta? (ideia de 27/12: o Sol visto de cada planeta teve de 1,8 a 130 mil views em 8 canais em espanhol; tema disputado, hipótese. Conferir o tamanho do Sol em cada um; o público pede Urano e Plutão. O Zé não ensina a ficar no Sol: a Nina manda usar protetor)
+13. E se você esquecesse um pão de queijo no espaço? (ideia de 27/12, hipótese: dois vídeos alemães com maçã deixada no espaço fizeram 169 mil e 25,7 mil, com cerca de 96 s; mel, em italiano, 2,8 mil. Não usar maçã nem o roteiro deles. Nenhum fato conferido)
+
+AINDA SEM TEMA PRONTO: 28/12 às 18:50 e às 21:50 (nada de continuação: a do dia é a dos dentes) e 29/12 às 8:50 (CASA, 2 de 4). Primeira tarefa da pesquisa de 28/12 às 9:17 e às 12:17.
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 

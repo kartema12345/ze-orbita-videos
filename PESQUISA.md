@@ -2,6 +2,44 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 27/12/2026, 19:17 (4 pesquisadores e 1 supervisor)
+
+14 itens: 5 aprovados, 9 corrigidos, 0 reprovados. Busca no YouTube: francês, alemão, turco, italiano e indonésio, interrompida pela cota do Zapier.
+
+### Aprovados
+
+- Visto, vídeo 30: a antena atravessa tronco, cinto e braço do Zé (8,25 s; no curto, 4,65 s), e a corda some por cerca de 0,1 s logo depois. Lugar provável no código, lido por um agente: `gerador/v30/cenas.js`, linhas 76 a 82.
+- Refrigerante: manter o arroto só na virada, como já está. Vídeos de arroto no espaço: 7.370 (3,9 vezes a média do canal, https://youtu.be/sU4XF2wXCvc ), 2.435 (0,8 vez) e 37.692 (4% da média de um canal enorme).
+- Saturno: "cada planeta no lugar da Lua", em francês, fez 59.912, 3,1 vezes a mediana dos 13 vídeos vistos do canal (https://youtu.be/Ipaj6I6tlLU ). É de vários planetas; não muda a produção.
+- Pedaço de estrela de nêutrons na Terra: 1.750 views, 3,7 vezes a média do canal (https://youtu.be/p50Atsn7xUM ). Sinal fraco.
+- Hipótese, segunda leva no Facebook: dois estudos em preprint descrevem mostrar o vídeo novo a pessoas parecidas com quem reagiu (https://arxiv.org/pdf/2508.07241 ) e tratar como novo o Reel visto por menos de 10 mil pessoas (https://arxiv.org/pdf/2412.04484 ). Nenhum cita corte em 200 ou mil. Ligação fraca com o Zé.
+
+### Corrigidos
+
+- Vídeo 30, trégua: no curto, de 6,5 a 11 s o Zé só pula sorrindo; no normal, o último tropeço novo acaba perto de 9,5 s. Efeito na retenção: desconhecido. Nova sequência para Saturno na fila.
+- Vídeo 30, 29,2 a 31 s: a legenda tapa os pés e a corda. Com duas linhas, ela ocupa de 1.390 a 1.590 px. Extra do supervisor: buraco cor de pele na boca do Zé aos 30,35 s.
+- "Qual planeta você apagaria?": pronto, para 28/12 às 8:50. Mudou: Netuno some inteiro, Plutão não sai da órbita, efeito de Marte não é na hora, cometas com "poderiam", dois títulos cortados.
+- Colher de estrela de nêutrons no mar: pronto, para 29/12 às 11:50, porque só cabe uma continuação por dia. Mudou: mar aberto no lugar do píer, queda até 12 s, sem os 47 s, campo com uma função só.
+- Dentes: manter em 28/12 às 11:50, com "não tem pia" na primeira fala. Um canal turco de 23 inscritos fez 5.077 em 7 dias, o dobro da mediana dos 5 vídeos vistos (https://youtu.be/_vZoUJwLcIk ). É 1 vídeo.
+- Comida esquecida no espaço: virou ideia 13 da fila, como hipótese. https://youtu.be/sp6JmmxsjgA , https://youtu.be/HRsvglgeWJw
+- Espirro: sinal misto (2.264 e 1.656 em turco; 19,5 mil em inglês). Sem prioridade.
+- Facebook: dos vídeos 20 a 26, 4 de 7 saltaram (20, 21, 22 e 26). O tempo médio não separa. Curtidas de 3 a 9 contra 0, mas mais views já trazem mais curtidas, e o vídeo 3 teve 5 e parou em 223. Causa desconhecida.
+- Instagram: os 4 vídeos de hoje têm poucas curtidas (19, 0, 1 e 1). Não dá para saber se é a conta, os vídeos ou contagem atrasada. Reler com 24 h e não mudar nada por isso.
+
+### Leituras novas, 27/12, 19:21 a 19:40 (o Windsor não disse a idade da cópia)
+
+- Instagram: 20 com 1.390; 21 com 1.474; 22 com 1.340; 23 com 1.289; 24 com 267; 25 com 1.311; 26 com 274 (22 h); 27 com 1.547 (11 h); 28 com 181 e 24,2% de pulo (8 h); 29 com 189 e 29,2% (5 h); 30 com 146 e 38,2% (cerca de 1 h: cedo para julgar). Com pouco mais de 1 h, o 28 tinha 148 e o 27, 1.225. Envios: 0. 56 seguidores, seguindo 91.
+- Facebook: 20 com 996; 21 com 1.077; 22 com 977; 23 com 212; 24 com 207; 25 com 195 (fechou 24 h sem saltar); 26 com 1.004 (22 h); 27 com 216; 28 com 213; 29 com 211; 30 com 219. 7 seguidores.
+- TikTok: 20 com 338; 23 com 381; 25 com 170; 28 com 119 (8 h); 30 com 24 (1 h). 2 seguidores.
+- YouTube: não lido. Pessoas novas comentando nos vídeos 23 a 30: nenhuma no Instagram, Facebook e TikTok; a lista do Instagram tinha 23 h de atraso, mas bate com o contador.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas; planeta apagado e colher no mar prontos; Saturno ajustado; ideia 13; aviso dos horários ainda sem tema. `SABEDORIA.md`: Facebook e cotas das ferramentas.
+
+Quem trabalhou pior, segundo o supervisor: o agente 2, pelo roteiro da colher (píer raso com queda de 47 s e colher que só caía no meio); os fatos e as contas dele são bons. O agente 1 entregou a pesquisa mais fraca, em boa parte por causa da cota.
+Não conferido: YouTube (views nossas, medianas de canal e comentários), originalidade dos dois temas novos, som, movimento contínuo e retenção, aviso de punição (o Windsor não mostra).
+
 ## 27/12/2026, 16:17 (4 pesquisadores e 1 supervisor)
 
 14 achados: 6 aprovados, 7 corrigidos, 1 reprovado. Busca no YouTube: espanhol.
