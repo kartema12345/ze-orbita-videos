@@ -248,14 +248,19 @@ Próximas:
 
 Ordem revista em 26/12/2026 pelo estudo: situação de casa com efeito no corpo primeiro, porque os 2 últimos assim (20 e 21) foram os mais fortes do dia. As 4 com CASA servem ao teste do Instagram de 28 a 30/12: guardar para as datas dele. A pipa saiu em 26/12 às 11:14; a primeira sem CASA (bola de boliche) está guardada para o curto do YouTube de 27/12 às 11:50; por isso, em 26/12 às 14:50 saiu a caminhada até a Lua e, às 18:50, a Terra com o dobro do tamanho. Às 21:50 de 26/12 saiu o tobogã, na frente da Terra lisa, para não fazer dois vídeos de Terra diferente seguidos. Até lá, usar as outras sem CASA. Ideias sem fato conferido: conferir antes; se não houver fonte, pular.
 
+CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe dos canais grandes, em vez de aprender do zero): vídeo que passa muito da média ganha continuação em 1 a 3 dias, com um objeto ou astro novo, nunca o mesmo roteiro. Base: o canal E se cosmos (ver `SABEDORIA.md`). As 3 CONTINUAÇÕES saem de 27 a 30/12, às 11:50 ou 21:50, fora dos horários do teste do Instagram, no máximo 1 por dia. Se a do 11:50 servir ao curto do YouTube, vale o mesmo tema. Prática já provada por canais grandes entra direto como padrão; teste só para o que divide opiniões ou depende do nosso público.
+
 1. E se você largasse uma bola de boliche do espaço? (ideia de 25/12: vídeos de objeto pesado solto do espaço têm de 10 a 12 milhões de views e mais de 5 mil comentários cada; a nossa versão é objeto comum: em órbita ela não cai, e na volta esquenta; conferir)
-2. CASA: E se você abrisse um refrigerante no espaço? (ideia de 26/12; bolha que não sobe, espuma grudada na mão e na cara; sem marca; conferir)
-3. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
-4. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir)
-5. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
-6. E se a Terra fosse lisa como uma bola de bilhar? (ideia de 25/12: 6,3 milhões de views em vídeo indiano; o mar cobriria tudo e com que profundidade; conferir)
-7. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
-8. E se o sistema solar nunca tivesse existido?
+2. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? (anéis atravessando o céu; outro cenário, outra piada e fatos próprios; conferir)
+3. CONTINUAÇÃO do 21: E se você escovasse os dentes no espaço? (espuma que não cai, para onde vai a água; conferir)
+4. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? (efeito diferente do vídeo 20, sem repetir os fatos dele; conferir)
+5. CASA: E se você abrisse um refrigerante no espaço? (ideia de 26/12; bolha que não sobe, espuma grudada na mão e na cara; sem marca; conferir)
+6. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
+7. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir)
+8. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
+9. E se a Terra fosse lisa como uma bola de bilhar? (ideia de 25/12: 6,3 milhões de views em vídeo indiano; o mar cobriria tudo e com que profundidade; conferir)
+10. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
+11. E se o sistema solar nunca tivesse existido?
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
