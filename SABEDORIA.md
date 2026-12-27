@@ -22,6 +22,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, horário: 6 dos 8 vídeos das 8:50 e 18:50 passaram de mil, 0 dos 8 das 11:50 e 14:50 e 1 dos 4 das 21:50. Só 1 dos 8 do meio do dia tinha boa abertura: horário e abertura estão misturados. Não mudar horário; o teste de 28 a 30/12 alterna os dois. (26/12/2026) Em 27/12, com 26 vídeos: às 14:50, 0 de 5 acima de mil, inclusive os 2 com boa abertura (4, com 513, e 24, com 25% de pulo e 222 views em 11 h). Nos outros horários, 10 dos 11 com até 29% de pulo passaram de mil, sem contar o 26, novo demais. Reforça a suspeita sobre as 14:50. O das 8:50 não está provado: os 5 vídeos dele tinham boa abertura.
 - Instagram, começo: 6, 8 e 9 abrem calmos, sem estrago no quadro 0, e têm 36% a 50% de pulo. Os 9 melhores ficam no mesmo lugar e no mesmo problema até uns 5 s. Mas 5, 11, 16 e 18 também ficam e têm 38% a 42%: ajuda a evitar erro, não garante. (26/12/2026)
 - Descartado: imagem clara ou escura no começo não explica o pulo (correlação de -0,25, sem significado, em 21 vídeos). (26/12/2026)
+- Instagram, pulo lido cedo engana (27/12, 4 vídeos): nas primeiras 2 h e pouco, o 20 tinha 16,8% e foi a 23,5%; o 27, de 12,4% para 22,8%; o 28, de 17,2% para 20,4%; o 25 caiu de 30,9% para 27%. Decidir só com 24 h ou mais.
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
 - YouTube, começo contra vídeos de duração parecida (27/12, 2 vídeos, 13 e 15): no índice do próprio YouTube, em que 0,5 é o típico, ficamos em 0,34 a 0,40 entre os segundos 2 e 9 e subimos para 0,55 a 0,69 da metade até uns três quartos. Indício: o que nos segura é o começo, não o meio nem o fim.
@@ -50,6 +51,10 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - YouTube, catástrofe também estoura quando é curta: Crônicas do Infinito (7.750 inscritos), 20 a 30 s, 88 a 430 mil.
 - Final com placar para enviar a alguém ("quanto você duraria em cada planeta"): ideia sem prova.
 
+- YouTube, corpo no espaço (27/12, em inglês, canais de 3 a 165 inscritos): meias com 63 mil, chorar com 75 mil, espirro no traje com 19,5 mil e refrigerante com 8,6 mil, de 7 a 68 vezes a mediana do canal. Contra: em 50 vídeos de chorar no espaço, a mediana é de 1.247 e só 6 passaram de 20 mil (amostra lida por um agente, sem conferência). O tema ajuda a tentar, não garante.
+- Comentários, resposta em número (27/12, 1 canal): "idade da avó em cada planeta" teve 256 comentários, 3,8 por mil views, contra 1,7 na versão do pai. Vários dizem que a avó morreu: usar algo leve, não a avó. https://youtu.be/LPBoFIRkA98
+- Comentários, pedir a resposta: em 24,4 milhões de posts do Instagram, os que têm pergunta têm 36,7% mais comentários e os que pedem comentário, 202,8% mais. É associação e não separa Reels nem contas pequenas. https://metricool.com/press-release-instagram-study-2026/
+
 ## Regras das redes
 
 - YouTube, monetização: série é aceita se cada vídeo tiver história ou foco próprio. Vídeos trocáveis, feitos por molde, não monetizam. IA é aceita com visão criativa. https://support.google.com/youtube/answer/1311392
@@ -77,7 +82,9 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
 6. Todas: pergunta de escolha entre 10 e 20 s, repetida no final (pedido do dono, em uso desde 26/12). Hipótese: quase ninguém comenta porque a pergunta só vinha no fim, depois de a maioria sair.
 7. YouTube: duelo "X contra Y" com placar próprio, incluindo um sem buraco negro (hipótese de 1 canal, ver `PESQUISA.md` de 27/12).
-8. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
+8. Instagram, só depois dos 10 vídeos da pergunta: "Comenta aí: X ou Y?" na legenda, com a mesma escolha do vídeo.
+9. Todas, também depois dos 10: pergunta que se responde com um número leve da vida da pessoa ("quantas vezes você apertou soneca hoje?").
+10. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
 
 ## Regras novas lidas em 25/12/2026
 

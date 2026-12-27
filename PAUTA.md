@@ -63,11 +63,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 9:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 12:17)
 
-- O estrago toca o objeto de verdade: ferro encosta, água tem ponta fina e respingo. No 27, o ferro achatava as montanhas sem encostar.
+- Sem trégua até 12 s: se um estrago for desfeito ("volta a fita"), outro começa até o segundo 9. No 28, de 6,5 a 12,3 s nada dá errado.
+- Movimento que se entende: rastro sempre atrás do objeto, e a chegada tem efeito (poeira, tremor). No 28, o rastro passa na frente da bola e ela entra no chão sem impacto.
+- O que "foi embora" some de vez: encolhe até o fim, sem voltar maior nem parar encostado em outra coisa (no 28, a chave parece presa na antena). A última imagem combina com a última fala.
 - Entre 5 e 7 s, piorar o estrago na MESMA cena; só depois cortar, com o objeto atingido inteiro no quadro. No vídeo de comparação do Instagram, o estrago fica no objeto, não no corpo do Zé.
-- A última imagem combina com a última fala (no 27, "já era lisa?!" aparece com montanhas enormes).
+- A legenda da fala não cobre a boca de quem fala, e os pés não atravessam o chão nem o barco (vistos no 27, aos 27 e 32 s).
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -270,21 +272,35 @@ Ordem revista em 26/12/2026 pelo estudo: situação de casa com efeito no corpo 
 CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe dos canais grandes, em vez de aprender do zero): vídeo que passa muito da média ganha continuação em 1 a 3 dias, com um objeto ou astro novo, nunca o mesmo roteiro. Base: o canal E se cosmos (ver `SABEDORIA.md`). As 3 CONTINUAÇÕES saem de 27 a 30/12, às 11:50 ou 21:50, fora dos horários do teste do Instagram, no máximo 1 por dia. Se a do 11:50 servir ao curto do YouTube, vale o mesmo tema. Prática já provada por canais grandes entra direto como padrão; teste só para o que divide opiniões ou depende do nosso público.
 
 1. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? (anéis atravessando o céu; outro cenário, outra piada e fatos próprios; conferir)
-2. CONTINUAÇÃO do 21: E se você escovasse os dentes no espaço? (espuma que não cai, para onde vai a água; conferir)
+2. CONTINUAÇÃO do 21: E se você escovasse os dentes no espaço? PRONTO (27/12 às 12:17), para 28/12 às 11:50, normal e curto do YouTube (4 de 4). É cena de casa, mas fora das datas do teste do Instagram: não contar.
+   - Quadro 0: Zé de ponta-cabeça, já escovando, com uma bola de espuma presa na escova e na mão; o cotovelo esmaga o tubo e a pasta sai em cobra, encostada no braço. Espuma nunca cobre nariz nem boca. 0 a 5 s: mesmo lugar, a cobra cresce e gruda no espelho. 5 a 9 s: procura a pia, não acha, cospe, e a espuma acerta o tablet da Nina (tamanho é exagero cômico).
+   - Fatos: não há pia; o usual é cuspir numa toalha; a escova é comum e é reposta a cada 21 dias (https://nasa.gov/johnson/HWHAP/space-hygiene). Um dentista de astronautas diz que muitos engolem (https://www.rdhmag.com/career-profession/article/16405272/hygiene-in-orbit). Falar "uns cospem na toalha, outros engolem; em casa, cospe!", para criança não imitar.
+   - Conta nossa: 2 minutos escovando são uns 930 km de viagem, a 28 mil km/h; em 180 dias, 8 ou 9 escovas. Virada: cuspir empurra você para trás, como um foguetinho: uns 15 cm em 10 minutos (10 g a 2 m/s, 80 kg, sem contar o ar). Dizer "em teoria, bem devagarinho": a ventilação da Estação deve atrapalhar mais que isso.
+   - Curto, só três fatos: não há pia; toalha ou engolir, com o "em casa, cospe!"; o foguetinho. Sem os 930 km e sem a conta das escovas. Pergunta só no fim.
+   - Pergunta (11 a 15 s): "Escova antes ou depois do café?" Zé: depois. Nina: antes. Não repetir do 21: xampu, chuveiro, lágrima, capacete, xixi reciclado.
+   - Títulos: "E se você escovasse os dentes no espaço?" (recomendado) / "Onde o astronauta cospe a pasta de dente?" / "No espaço não tem pia: e agora, cospe onde?" / "Cuspir no espaço empurra você para trás" / "Escovei os dentes no espaço e a espuma fugiu"
 3. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? (efeito diferente do vídeo 20, sem repetir os fatos dele; conferir)
 4. CASA: E se você abrisse um refrigerante no espaço? (ideia de 26/12; bolha que não sobe, espuma grudada na mão e na cara; sem marca; conferir)
 5. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
 6. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir)
 7. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
 8. Quantos Plutões cabem no maior buraco negro? PRONTO (27/12 às 9:17), sugerido para 27/12 às 14:50, comparação 1 de 4 do Instagram: não é casa. Pedido em comentário de canal do nicho. Atenção: o vídeo 16, também de buraco negro, teve 42% de pulo.
-   - Quadro 0: buraco negro enorme com anel laranja; Zé agarrado ao corrimão da nave, com o saco rasgado e os Plutões (bolas bege com mancha em forma de coração) voando para o buraco. 0 a 5 s: mesmo lugar, o saco rasga de vez; o Zé fica inteiro. 5 a 9 s: o corrimão entorta, um Plutão em tamanho real passa raspando e some inteiro; Nina liga o contador. Até 15 s, um número só: 36 bilhões de sóis.
+   - Quadro 0: buraco negro enorme com anel laranja; Zé agarrado ao corrimão da nave, com o saco rasgado e os Plutões (bolas bege com mancha em forma de coração) voando para o buraco. 0 a 5 s: mesmo lugar, o saco rasga de vez; o Zé fica inteiro. 5 a 9 s: o corrimão entorta, um Plutão em tamanho real passa raspando e some inteiro; Nina liga o contador. 9 a 12 s: os últimos Plutões escapam, sem pausa calma. Até 15 s, um número só: 36 bilhões de sóis; o contador da Nina gira sem número legível. Rastro atrás dos Plutões; cada um encolhe e some inteiro na borda. Na última fala, o último Plutão está na mão do Zé (revisto às 12:17).
    - Fatos: Plutão tem 1.188 km de raio (https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html). O buraco da Ferradura Cósmica tem uns 36 bilhões de sóis: dizer "talvez o maior já medido" (https://ras.ac.uk/news-and-press/research-highlights/most-massive-black-hole-ever-discovered-detected). O rival TON 618 pode ter de 40 a 66 bilhões, conforme a medida (o 40 foi lido só na Wikipédia).
    - Conta nossa: raio de 106 bilhões de km; cabem uns 700 sextilhões de Plutões, sem contar os vãos (entre 25 e 35 s), e uns 90 milhões lado a lado. É volume de esfera comum: por dentro o espaço é deformado. Virada: nunca encheria; 700 sextilhões de Plutões pesariam umas 130 mil vezes mais que o buraco, e ele cresceria a cada um. Neste tamanho, Plutão entraria INTEIRO: não esticar nem despedaçar.
    - Pergunta (11 a 15 s): "Sobrou um! Último brigadeiro: divide ou come escondido?" Zé: escondido. Nina: divide.
    - Títulos: "Quantos Plutões cabem no maior buraco negro?" (recomendado) / "Tentei encher o maior buraco negro com Plutões" / "Por que você nunca encheria um buraco negro com Plutões" / "700 sextilhões de Plutões e o buraco negro continua com fome" / "O buraco negro que engoliria Plutão inteiro"
 9. E se o sistema solar nunca tivesse existido?
-10. E se você pulasse corda em cada planeta? (ideia de 27/12, para o curto e o normal de 27/12 às 18:50; altura e tempo do pulo pela gravidade, corda em Vênus, sem chão em Júpiter; conferir)
+10. E se você pulasse corda em cada planeta? PRONTO (27/12 às 12:17), para 27/12 às 18:50, normal e curto do YouTube (3 de 4).
+   - Quadro 0: na Lua, Zé de traje no alto do pulo, com a corda presa nas botas e na antena da nave, que já entorta. Corda nunca no pescoço. 0 a 5 s: mesmo lugar; ele cai em cerca de 1 s (não fazer queda lenta de 5 s: seria cair 20 m), tenta se soltar e a antena dobra mais. 5 a 9 s: a nave tomba e só então a antena quebra (exagero cômico). Único número no começo: "seis vezes". A Lua é "aquecimento", porque não é planeta.
+   - Fatos: gravidade em m/s²: Terra 9,8; Lua 1,6; Mercúrio e Marte 3,7; Vênus 8,9; Júpiter 23,1 (medida no alto das nuvens, onde não há chão); Plutão 0,6 (https://nssdc.gsfc.nasa.gov/planetary/factsheet/). Ar de Vênus no chão: cerca de 65 kg/m³ (https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html). Em 2002, um comandante da Estação testou a corda: desistiu de pular, levantou as pernas e a girou várias vezes em volta do corpo, até bater na parede (https://www.nasa.gov/pdf/151730main_International.Toys.In.Space.pdf). Não dizer o nome dele.
+   - Conta nossa, para um pulinho de 5 cm na Terra, sem traje nem ar: Terra 0,2 s no ar; Marte e Mercúrio 13 cm e 0,5 s; Lua 31 cm e 1,2 s; Plutão 82 cm e 3,3 s (6 voltas de corda). Vênus: na mesma velocidade, o ar segura a corda umas 54 vezes mais. Não derreter a corda: já usado em 15, 23 e 26.
+   - Virada: sem chão não dá para pular, mas a corda ainda gira em volta do corpo. Júpiter sem chão já saiu em 15 e 26: só uma frase.
+   - Curto: Lua (aquecimento), Marte, Vênus, Júpiter em uma frase e a Estação. Plutão, "planeta-anão", só no normal. Pergunta só no fim.
+   - Pergunta (11 a 15 s): "Você pula ou só bate a corda?" Zé: pula. Nina: bate.
+   - Títulos: "E se você pulasse corda em cada planeta?" (recomendado) / "Em qual planeta a corda quase não gira?" / "Um pulinho em Plutão dura mais de 3 segundos" / "O astronauta que tentou pular corda no espaço" / "Pulei corda na Lua e arranquei a antena"
 11. Qual planeta você apagaria? (ideia de 27/12: num vídeo do nicho sobre Saturno sumir, com 28 mil views, 22 vezes a mediana do canal, o público respondeu qual planeta apagaria. Fazer com o que de fato mudaria sem cada um; roteiro próprio; conferir)
+12. E se você tirasse a meia no espaço? (ideia de 27/12: um vídeo de meias fez 63 mil, 47 vezes a mediana de um canal pequeno. Fato lido: o calo da sola do pé cai e ela fica lisinha, https://www.space.com/36056-why-space-travel-can-be-absolutely-disgusting.html. Falta fonte para a pele flutuando ao tirar a meia; roteiro próprio)
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
 
