@@ -61,6 +61,14 @@ O que mais atrapalhou: 19, a imagem mostra um foguete e a pergunta é sobre grit
 
 Buscas e leituras de fora: 32 de 100 (pesquisador 25, revisor 6, coordenação 1). Duas páginas oficiais não abriram. Links em `SABEDORIA.md`.
 
+### Complemento de 26/12, 23:11, a pedido do dono: Facebook saiu dos 200
+
+- Medido (reproduções totais): 20 com 993, 21 com 1.061 e 22 com 933. Antes, o máximo era 268. Depois: 23 com 212 (12 h), 24 com 206 (9 h), 25 com 130 (5 h) e 26 com 69 (2 h).
+- Medido: a subida vem em degrau e tarde (`blue_reels_play_count`). O 22 tinha 194 em 6 h e 892 em 15 h; o 21, 217 em 7 h 30, 590 em 17 h e 1.009 em 26 h; o 20, 357 em 10 h, 712 em 20 h e 946 em 29 h. O 19 parou em 206 com 33 h. Não julgar Facebook antes de 24 h.
+- Não explicam: legenda (a mesma dos que pararam), tempo assistido (4,2 a 6,2 s; o 2 teve 10 s e parou em 232), compartilhamento (0) e ir bem no Instagram (2, 7, 10 e 15 passaram de mil lá e pararam aqui).
+- Hipótese A: a Página passou a receber uma segunda leva desde 25/12 à noite. Hipótese B: ajuda ter lugar conhecido (cozinha, banho, praia), sem "em cada planeta". Os 3 são assim, mas 3 vídeos não separam as duas.
+- Conferir quando 23 a 26 tiverem 24 h: se 23 e 26 (planetas) também saltarem, ganha a A; se só 24 e 25 saltarem, ganha a B; se nenhum saltar, nenhuma das duas está provada.
+
 ## 25/12/2026 (4:45, 2 pesquisadores e 1 revisor)
 
 Foco: segurar até o fim e fazer rever.
