@@ -59,7 +59,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - TikTok bloqueia leitura automática das páginas de vídeo e de busca (18 de 18 em 25/12). Não insistir: pedir ao dono o vídeo salvo ou a gravação de tela.
 - TikTok: seguidores e sucessos anteriores não são fatores diretos; terminar um vídeo longo é sinal forte (18/06/2020). https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you
 - TikTok, pagamento: 10 mil seguidores, 100 mil views em 30 dias e vídeos de 1 min ou mais (fonte secundária, 26/11/2026; a página oficial não abriu). https://blog.cielo.com.br/vender/como-monetizar-o-tiktok/
-- Etiqueta de IA no Instagram não reduz a distribuição, segundo a Meta (02/12/2026, pela imprensa). Nas outras redes, não confirmado.
+- Etiqueta de IA no Instagram não reduz a distribuição, segundo a Meta (02/12/2026, pela imprensa). TikTok (se o vídeo cumprir as regras) e YouTube dizem o mesmo da etiqueta sozinha. Um mestrado com 12.315 vídeos achou efeito limitado; dois experimentos acharam menos engajamento, sem medir alcance. Manter. Links em `PESQUISA.md`, 27/12.
 
 ## Testado e não funcionou
 
@@ -76,7 +76,8 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 4. YouTube, após 31/12, na duração vencedora: 4 de objeto comum em lugar extremo contra 4 de catástrofe (como está na PAUTA). Astro mudado perdeu prioridade em 27/12: ver "Lido em 27/12".
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
 6. Todas: pergunta de escolha entre 10 e 20 s, repetida no final (pedido do dono, em uso desde 26/12). Hipótese: quase ninguém comenta porque a pergunta só vinha no fim, depois de a maioria sair.
-7. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
+7. YouTube: duelo "X contra Y" com placar próprio, incluindo um sem buraco negro (hipótese de 1 canal, ver `PESQUISA.md` de 27/12).
+8. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
 
 ## Regras novas lidas em 25/12/2026
 
@@ -107,4 +108,3 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Facebook: o que têm em comum capa, primeira linha e duração dos Reels de ciência que passam da média (não pesquisado em 26/12).
 
 - Datas da falha de Shorts com 0 views e se ela atingiu os vídeos 4 e 5: https://support.google.com/youtube/thread/482113939 (o texto não abriu).
-- Se a etiqueta de IA muda o alcance no YouTube e no TikTok.

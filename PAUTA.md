@@ -63,6 +63,12 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 27/12 às 9:17)
+
+- O estrago toca o objeto de verdade: ferro encosta, água tem ponta fina e respingo. No 27, o ferro achatava as montanhas sem encostar.
+- Entre 5 e 7 s, piorar o estrago na MESMA cena; só depois cortar, com o objeto atingido inteiro no quadro. No vídeo de comparação do Instagram, o estrago fica no objeto, não no corpo do Zé.
+- A última imagem combina com a última fala (no 27, "já era lisa?!" aparece com montanhas enormes).
+
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
 Autorizado pelo dono em 22/12/2026. Motivo: no YouTube, os vídeos 4 e 5 ficaram perto de 0 views; no TikTok, os 6 vídeos ficaram em 0. Nenhum aviso de restrição nas duas contas. Suspeitas: volume alto em conta nova ou forma de envio (Metricool e Zapier).
@@ -263,7 +269,14 @@ Ordem revista em 26/12/2026 pelo estudo: situação de casa com efeito no corpo 
 
 CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe dos canais grandes, em vez de aprender do zero): vídeo que passa muito da média ganha continuação em 1 a 3 dias, com um objeto ou astro novo, nunca o mesmo roteiro. Base: o canal E se cosmos (ver `SABEDORIA.md`). As 3 CONTINUAÇÕES saem de 27 a 30/12, às 11:50 ou 21:50, fora dos horários do teste do Instagram, no máximo 1 por dia. Se a do 11:50 servir ao curto do YouTube, vale o mesmo tema. Prática já provada por canais grandes entra direto como padrão; teste só para o que divide opiniões ou depende do nosso público.
 
-1. E se você largasse uma bola de boliche do espaço? (ideia de 25/12: vídeos de objeto pesado solto do espaço têm de 10 a 12 milhões de views e mais de 5 mil comentários cada; a nossa versão é objeto comum: em órbita ela não cai, e na volta esquenta; conferir)
+1. E se você largasse uma bola de boliche do espaço? PRONTO (27/12 às 9:17), para as 11:50 de 27/12, normal e curto. Já existe um parecido no nicho (https://youtu.be/gK2CxbiY8fg, 40 s, 1.880 views, começa com "ela não cai" e termina em bola de fogo): roteiro bem diferente.
+   - Quadro 0: bola em brasa com os três furos virados para a câmera, rastro de fogo; Zé ao lado, de traje, luva soltando fumaça, Terra curva ao fundo. 0 a 5 s: mesma queda; até o segundo 3 a casca racha. 5 a 9 s: "Volta a fita!", Zé larga a bola na estação, ela não cai e a maleta de ferramentas dele escapa. Até 15 s, um número só: 28 mil km/h.
+   - Fatos: em órbita baixa tudo anda a 7 a 8 km/s (https://www.nasa.gov/odpo/faqs/); conta nossa a 400 km: 27.600 km/h, uma volta a cada 92 min, gravidade ainda em 89% da do chão. Ela sai flutuando do lado e se afasta aos poucos (não dizer "fica junto"). Uma bolsa de ferramentas de uns 14 kg, perdida por uma astronauta em 2008, deu voltas por mais de oito meses e queimou (https://www.space.com/7088-tool-bag-lost-space-meets-fiery.html); não citar o nome dela. A bola levaria "meses, talvez anos" (conta nossa). Na volta, "provavelmente" racharia ou queimaria: hipótese.
+   - Só no normal, separado da brasa: se estivesse PARADA a 400 km, chegaria ao chão em uns 8 min, com pico perto de 9.000 km/h, e bateria a uns 200 km/h, porque o ar freia (conta nossa).
+   - Curto (25 a 30 s): brasa; "Volta a fita!"; larga e não cai, 28 mil km/h; a bolsa deu voltas por mais de oito meses; a bola levaria meses, talvez anos; o ar esquenta tudo e volta a brasa; pergunta no fim.
+   - Pergunta (12 a 16 s), quando a maleta some: "Pior perder: o celular ou a chave de casa?" Zé: chave. Nina: celular.
+   - Títulos: "E se você largasse uma bola de boliche do espaço?" (recomendado, também no curto) / "Larguei uma bola de boliche do espaço e ela não caiu" / "A bola de boliche que levaria meses para cair" / "Uma astronauta perdeu as ferramentas no espaço. E a bola?"
+   - Segurança: não mostrar objeto largado de prédio, ponte ou janela.
 2. CONTINUAÇÃO do 22: E se Saturno ficasse no lugar da Lua? (anéis atravessando o céu; outro cenário, outra piada e fatos próprios; conferir)
 3. CONTINUAÇÃO do 21: E se você escovasse os dentes no espaço? (espuma que não cai, para onde vai a água; conferir)
 4. CONTINUAÇÃO do 20: E se uma colher de estrela de nêutrons caísse no mar? (efeito diferente do vídeo 20, sem repetir os fatos dele; conferir)
@@ -271,7 +284,12 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
 6. CASA: E se você espirrasse dentro do capacete? (ideia de 26/12; o visor suja e não dá para limpar; o que o astronauta faz; conferir)
 7. CASA: E se você fosse dormir no espaço? (ideia de 26/12; Zé preso na parede, braços flutuando, ar parado em volta do rosto; conferir)
 8. CASA: E se a gravidade sumisse na hora do café? (ideia de 26/12; café e pão grudando no Zé, na cozinha dele; conferir)
-9. Quantos Plutões cabem no maior buraco negro? (pedido em comentário de canal do nicho; conferir o tamanho e qual é o maior)
+9. Quantos Plutões cabem no maior buraco negro? PRONTO (27/12 às 9:17), sugerido para 27/12 às 14:50, comparação 1 de 4 do Instagram: não é casa. Pedido em comentário de canal do nicho. Atenção: o vídeo 16, também de buraco negro, teve 42% de pulo.
+   - Quadro 0: buraco negro enorme com anel laranja; Zé agarrado ao corrimão da nave, com o saco rasgado e os Plutões (bolas bege com mancha em forma de coração) voando para o buraco. 0 a 5 s: mesmo lugar, o saco rasga de vez; o Zé fica inteiro. 5 a 9 s: o corrimão entorta, um Plutão em tamanho real passa raspando e some inteiro; Nina liga o contador. Até 15 s, um número só: 36 bilhões de sóis.
+   - Fatos: Plutão tem 1.188 km de raio (https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html). O buraco da Ferradura Cósmica tem uns 36 bilhões de sóis: dizer "talvez o maior já medido" (https://ras.ac.uk/news-and-press/research-highlights/most-massive-black-hole-ever-discovered-detected). O rival TON 618 pode ter de 40 a 66 bilhões, conforme a medida (o 40 foi lido só na Wikipédia).
+   - Conta nossa: raio de 106 bilhões de km; cabem uns 700 sextilhões de Plutões, sem contar os vãos (entre 25 e 35 s), e uns 90 milhões lado a lado. É volume de esfera comum: por dentro o espaço é deformado. Virada: nunca encheria; 700 sextilhões de Plutões pesariam umas 130 mil vezes mais que o buraco, e ele cresceria a cada um. Neste tamanho, Plutão entraria INTEIRO: não esticar nem despedaçar.
+   - Pergunta (11 a 15 s): "Sobrou um! Último brigadeiro: divide ou come escondido?" Zé: escondido. Nina: divide.
+   - Títulos: "Quantos Plutões cabem no maior buraco negro?" (recomendado) / "Tentei encher o maior buraco negro com Plutões" / "Por que você nunca encheria um buraco negro com Plutões" / "700 sextilhões de Plutões e o buraco negro continua com fome" / "O buraco negro que engoliria Plutão inteiro"
 10. E se o sistema solar nunca tivesse existido?
 11. E se você pulasse corda em cada planeta? (ideia de 27/12, para o curto e o normal de 27/12 às 18:50; altura e tempo do pulo pela gravidade, corda em Vênus, sem chão em Júpiter; conferir)
 12. Qual planeta você apagaria? (ideia de 27/12: num vídeo do nicho sobre Saturno sumir, com 28 mil views, 22 vezes a mediana do canal, o público respondeu qual planeta apagaria. Fazer com o que de fato mudaria sem cada um; roteiro próprio; conferir)
