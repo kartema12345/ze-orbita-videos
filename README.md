@@ -86,3 +86,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 `gerador/v29/` gera o vídeo 29, "Quantos Plutões cabem no maior buraco negro?" (64 s). Mesmos comandos, trocando `v1` por `v29`; antes, `v29/build.py` monta o `main.js` a partir de `v29/cenas.js`, da base do `v21` e de peças do `v11`, `v16` e `v24`. `v29/capa.py` gera a capa, `v29/chk.py` confere as cenas e `bash v29/junta.sh a b '' saida.mp4` junta as partes com o som.
 
 `gerador/v30/` gera o vídeo 30, "E se você pulasse corda em cada planeta?" (64 s), e a versão curta do YouTube (25 s). Mesmos comandos, trocando `v1` por `v30`; antes, `v30/build.py` monta o `main.js` a partir de `v30/cenas.js`, da base e da sala do `v21` e de peças do `v24` e do `v15`. Versão curta: `voz.py c`, `som.py c` e `CV=c` antes de `render.py` e `chk.py`. `v30/capa.py` gera a capa e `v30/junta.sh` junta as partes com o som.
+
+
+`gerador/v31/` gera o vídeo 31, "E se Saturno ficasse no lugar da Lua?" (64 s). Mesmos comandos, trocando `v1` por `v31`; antes, `v31/build.py` monta o `main.js` a partir de `v31/cenas.js`, da base do `v21` e de peças do `v24`. `v31/capa.py` gera a capa, `v31/chk.py` confere as cenas e `bash v31/junta.sh saida.mp4` junta as partes com o som (neste vídeo, também troca três trechos refeitos: ver o topo do arquivo).
