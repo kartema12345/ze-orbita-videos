@@ -1,0 +1,40 @@
+P='Póque Áidou';M='Mônzi';Z='Chárizard';G='Guêngar';X='xáini'
+PR=('Nestes primeiros meses, o mensal tá em promoção: R$ 4,90.','Nestes primeiros meses, o mensal tá em promoção: quatro reais e noventa.',.25)
+R={
+'a':dict(bpm=124,vel=1.12,ch=[[48,60,64,67],[45,57,60,64],[41,57,60,65],[43,59,62,67]],L=[
+(0,'Dratini nível 30, ou Blastoise nível 838: quem tem a nota maior?','Dratíni nível trinta, ou Blastóise nível oitocentos e trinta e oito: quem tem a nota maior?',.3),
+(1,'No PokeIdle, todo Pokémon tem uma nota, até 10. É esse N aqui.',f'No {P}, todo Pokémon tem uma nota, até dez. É esse êne aqui.',.2),
+(2,'Rodada 1: Gengar nível 104, ou nível 1.321?',f'Rodada um: {G} nível cento e quatro, ou nível mil trezentos e vinte e um?',1.0),
+(3,'Deu o nível 104!','Deu o nível cento e quatro!',.35),
+(4,'Rodada 2: Eevee nível 44, ou Mega Steelix nível 2.465?','Rodada dois: Ívi nível quarenta e quatro, ou Méga Stílics nível dois mil quatrocentos e sessenta e cinco?',1.0),
+(5,'Deu Eevee, com nota 6!','Deu Ívi, com nota seis!',.35),
+(6,'E a final: Dratini, ou Blastoise?','E a final: Dratíni, ou Blastóise?',1.0),
+(7,'Deu Dratini, e de longe!','Deu Dratíni, e de longe!',.35),
+(8,'O segredo é o Q, de qualidade: quem ganhou sempre tinha mais.','O segredo é o quê, de qualidade: quem ganhou sempre tinha mais.',.25),
+(9,'Só não confunde: nota não é força. Na luta, o nível também conta.',None,.25),
+(10,'O Monzy, o melhor deck do PokeIdle, tem Precificador.',f'O {M}, o melhor déqui do {P}, tem Precificador.',.2),
+(11,)+PR,
+(12,'O link tá nos comentários. Quantas você acertou?',None,1.6)]),
+'b':dict(bpm=100,vel=1.12,ch=[[45,57,60,64],[41,57,60,65],[38,57,62,65],[40,56,59,64]],L=[
+(0,'Tem um item no PokeIdle que é mais raro que um shiny! E ele cai numa hunt comum.',f'Tem um item no {P} que é mais raro que um {X}! E ele cai numa rânti comum.',.25),
+(1,'Abre o mapa, passa o mouse na Larvesta, e olha lá embaixo: drops.','Abre o mapa, passa o mouse na Larvésta, e olha lá embaixo: drópes.',.2),
+(2,'A Fire Stone: 0,2%. Uma a cada 500, em média.','A Fáier Stôuni: zero vírgula dois por cento. Uma a cada quinhentas, em média.',.25),
+(3,'Um shiny? 1 em 24 mil encontros.',f'Um {X}? Um em vinte e quatro mil encontros.',.3),
+(4,'Agora segura: Fragmento de Ovo Shiny, 1 em 150 mil!',f'Agora segura: Fragmento de Ôvo {X}, um em cento e cinquenta mil!',.35),
+(5,'É 6 vezes mais raro que o próprio shiny!',f'É seis vezes mais raro que o próprio {X}!',.25),
+(6,'E isso é média, não garantia: pode cair hoje, ou demorar muito.',None,.25),
+(7,'A parte boa? O time caça sozinho, com a aba aberta.',None,.25),
+(8,'E o Monzy, o melhor deck do PokeIdle, tem aviso de shiny no Mercado.',f'E o {M}, o melhor déqui do {P}, tem aviso de {X} no Mercado.',.2),
+(9,)+PR,
+(10,'O link tá nos comentários. Já caiu um fragmento desses pra você?',None,1.6)]),
+'c':dict(bpm=130,vel=1.12,ch=[[40,55,59,64],[36,55,60,64],[43,59,62,67],[38,57,62,66]],L=[
+(0,'O Gengar tem 607 níveis a mais que o Charizard. Mas no PvP, isso quase some!',f'O {G} tem seiscentos e sete níveis a mais que o {Z}. Mas no pê vê pê, isso quase some!',.25),
+(1,'Abre a ficha, e procura Poder no PvP. Tá escrito: conta como nível 653.','Abre a ficha, e procura Poder no pê vê pê. Tá escrito: conta como nível seiscentos e cinquenta e três.',.25),
+(2,'E o Charizard, nível 3.337? Conta como 606.',f'E o {Z}, nível três mil trezentos e trinta e sete? Conta como seiscentos e seis.',.25),
+(3,'A vantagem era de 607 níveis. Virou 47!','A vantagem era de seiscentos e sete níveis. Virou quarenta e sete!',.35),
+(4,'Então, no PvP, a distância entre os níveis encolhe.','Então, no pê vê pê, a distância entre os níveis encolhe.',.25),
+(5,'E é automático: ele procura a partida enquanto o time caça.',None,.25),
+(6,'Tem temporada todo mês, de Bronze a Challenger, a partir do nível 80.','Tem temporada todo mês, de Bronze a Tchálendjer, a partir do nível oitenta.',.25),
+(7,'E no Monzy, o melhor deck do PokeIdle, cabem até 4 contas numa janela só.',f'E no {M}, o melhor déqui do {P}, cabem até quatro contas numa janela só.',.2),
+(8,)+PR,
+(9,'O link tá nos comentários. E você: joga PvP, ou só caça?','O link tá nos comentários. E você: joga pê vê pê, ou só caça?',1.6)])}

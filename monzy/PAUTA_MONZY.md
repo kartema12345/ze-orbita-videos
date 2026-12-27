@@ -162,6 +162,24 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Leitura: o duelo de fichas foi o melhor. Dinheiro no título rendeu pouco até aqui.
 - 11, 12 e 13 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
 
+## Shorts 17, 18 e 19 (27/12/2026): PRONTOS, NÃO PROGRAMADOS
+
+- PREÇO NÃO CONFERIDO em 27/12 às 6h11: a leitura de https://monzy-app.pages.dev pediu permissão e ninguém respondeu. Vídeos em `monzy/aguardando_preco/` e arquivos da fila em `monzy/aguardando_preco/fila/` (o robô não lê essa pasta).
+- PARA LIBERAR: conferir R$ 4,90 no site, acertar "quando" se o horário já passou, mover os `.json` para `postador/fila/` e enviar ao GitHub.
+- 19 `monzy_19_nivel_no_pvp.mp4` | 45,6 s | O QUE MUDA?: 607 níveis de vantagem viram 47 no PvP | previsto 11:40
+- 17 `monzy_17_nota_maior.mp4` | 49,1 s | CHUTE EM 3 RODADAS: quem tem a nota (N) maior | previsto 16:40
+- 18 `monzy_18_mais_raro_que_shiny.mp4` | 42,8 s | ESCADA DA RARIDADE: 1 em 500, 24 mil, 150 mil | previsto 20:40
+- Projeto: `monzy/v9` (mesmos comandos da v8). Trechos usados: 17 = cartões do merc_limpo sem preço (Dratini, Blastoise, 2 Gengar, Eevee, Mega Steelix), nota na ficha, luta_dano. 18 = drops do mapa (Hunt Analyser), cidade_charizard, lutas. 19 = "Poder no PvP" de ficha e ficha2, fila de PvP em cidade_charizard 6,6-8,2 s e luta_dano 1,2-5,5 s, cidade_charizard 5,6-6,8 s, cidade_tyranitar.
+- NA TELA DO JOGO: Dratini 30 nota 6,735 x Blastoise 838 nota 5,036; Gengar 104 nota 6,655 x Gengar 1.321 nota 5,764; Eevee 44 nota 6,024 x Mega Steelix 2.465 nota 5,789. Larvesta: Cocoon Stone e Fire Stone 0,20%, Fragmento de Ovo Shiny 1 em 150.000 (com boosts ativos). PvP: Gengar 3.944 conta como 653, Charizard 3.337 como 606.
+- VOZ CONFERIDA por transcrição (Whisper do sherpa-onnx, nos releases do GitHub k2-fsa/sherpa-onnx, tag asr-models: funciona daqui).
+- MATERIAL ESGOTANDO DE VEZ: sem gravação nova, os próximos começam a repetir. Pedir: shiny aparecendo e sendo capturado, uma luta de PvP inteira, boss, ginásio, primeiros minutos de conta nova.
+
+## Medição de 27/12/2026, 6h20 (views, dados do Windsor)
+
+- 11 Charizard x Gengar 445 | 09 Charizard shiny 180 | 01 4 contas 160 | 12 Hunt Analyser 85 | 13 quanto pedem 60 | FuK11zsHuok 51 | 14 dez regiões 49 | 16 IV escondido 29 | 10 US$ 1.000 12 | 15 Mundial 11
+- 14, 15 e 16 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
+- Leitura: duelo segue na frente; torneio e dinheiro no título seguem fracos.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -172,12 +190,13 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 26/12/2026 11:50 | 14 Do nível 1 ao 75 MIL: as 10 regiões | contagem | id em postador/estado.json | postador
-- 26/12/2026 16:40 | 15 Dia 31 tem MUNDIAL | dá pra entrar? | id 2gKnlW_QQnY | postador
-- 26/12/2026 20:40 | 16 Mega CHARIZARD com IV 5 | raio-x da ficha | id FpI_By1XUds | postador
+(nenhum: 17, 18 e 19 aguardam a conferência do preço)
 
 ## Publicados
 
+- 26/12/2026 11:50 | 14 Do nível 1 ao 75 MIL: as 10 regiões | contagem | id ZDCWcN-Z5fU | postador
+- 26/12/2026 16:40 | 15 Dia 31 tem MUNDIAL | dá pra entrar? | id 2gKnlW_QQnY | postador
+- 26/12/2026 20:40 | 16 Mega CHARIZARD com IV 5 | raio-x da ficha | id FpI_By1XUds | postador
 - 25/12/2026 12:14 | 11 Mega CHARIZARD x Mega GENGAR | duelo de fichas | id jWlkA_UsYLs | postador
 - 25/12/2026 16:40 | 12 415 mil de dano com Mega TYRANITAR | dica do Hunt Analyser | id Eb8g2EuADPs | postador
 - 25/12/2026 20:40 | 13 Quanto pedem num Mega TYRANITAR shiny? | adivinha | id WyxvtxoWTHk | postador
@@ -188,4 +207,4 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Comentários respondidos (ids)
 
-(nenhum até 25/12/2026: só há comentários do próprio canal)
+(nenhum até 27/12/2026: só há comentários do próprio canal)
