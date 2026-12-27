@@ -162,10 +162,10 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Leitura: o duelo de fichas foi o melhor. Dinheiro no título rendeu pouco até aqui.
 - 11, 12 e 13 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
 
-## Shorts 17, 18 e 19 (27/12/2026): PRONTOS, NÃO PROGRAMADOS
+## Shorts 17, 18 e 19 (27/12/2026)
 
-- PREÇO NÃO CONFERIDO em 27/12 às 6h11: a leitura de https://monzy-app.pages.dev pediu permissão e ninguém respondeu. Vídeos em `monzy/aguardando_preco/` e arquivos da fila em `monzy/aguardando_preco/fila/` (o robô não lê essa pasta).
-- PARA LIBERAR: conferir R$ 4,90 no site, acertar "quando" se o horário já passou, mover os `.json` para `postador/fila/` e enviar ao GitHub.
+- PREÇO: em 27/12 às 6h11 o site não abriu (permissão sem resposta). O dono confirmou às 11h13, na conversa, que o mensal segue R$ 4,90, e mandou programar.
+- A fila aponta para `monzy/aguardando_preco/`: não mover nem apagar os vídeos antes de publicar.
 - 19 `monzy_19_nivel_no_pvp.mp4` | 45,6 s | O QUE MUDA?: 607 níveis de vantagem viram 47 no PvP | previsto 11:40
 - 17 `monzy_17_nota_maior.mp4` | 49,1 s | CHUTE EM 3 RODADAS: quem tem a nota (N) maior | previsto 16:40
 - 18 `monzy_18_mais_raro_que_shiny.mp4` | 42,8 s | ESCADA DA RARIDADE: 1 em 500, 24 mil, 150 mil | previsto 20:40
@@ -190,7 +190,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-(nenhum: 17, 18 e 19 aguardam a conferência do preço)
+- 27/12/2026 11:40 | 19 GENGAR nível 3.944 vira 653 no PvP | o que muda? | id em postador/estado.json | postador
+- 27/12/2026 16:40 | 17 DRATINI nível 30 ou BLASTOISE nível 838 | chute em 3 rodadas | id em postador/estado.json | postador
+- 27/12/2026 20:40 | 18 6x mais raro que SHINY | escada da raridade | id em postador/estado.json | postador
 
 ## Publicados
 
