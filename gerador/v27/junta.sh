@@ -1,0 +1,4 @@
+# junta as partes com o som e recomprime (rodar dentro de gerador/). bash v27/junta.sh a b '' saida.mp4
+# neste video, c.mp4 (quadros 1343-1459) e d.mp4 (1515-1648) trocam trechos de b.mp4 (que comeca no quadro 881)
+ffmpeg -y -v error -i v27/mix$3.wav -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=44100,alimiter=limit=0.58:level=0" -c:a aac -b:a 192k v27/a$3.m4a
+ffmpeg -y -v error -i v27/$1.mp4 -i v27/$2.mp4 -i v27/c.mp4 -i v27/d.mp4 -i v27/a$3.m4a -filter_complex "[1:v]split=3[x][y][z];[x]trim=end_frame=462,setpts=PTS-STARTPTS[b1];[y]trim=start_frame=578:end_frame=634,setpts=PTS-STARTPTS[b2];[z]trim=start_frame=767,setpts=PTS-STARTPTS[b3];[0:v]setpts=PTS-STARTPTS[a0];[2:v]setpts=PTS-STARTPTS[c0];[3:v]setpts=PTS-STARTPTS[d0];[a0][b1][c0][b2][d0][b3]concat=n=6:v=1,fps=24[v]" -map "[v]" -map 4:a -c:v libx264 -preset medium -b:v 4500k -maxrate 7000k -bufsize 12000k -pix_fmt yuv420p -c:a copy -movflags +faststart ../videos/$4
