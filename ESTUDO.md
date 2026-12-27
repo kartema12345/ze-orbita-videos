@@ -2,6 +2,61 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 27/12/2026 (4:45, 1 pesquisador e 1 revisor)
+
+Foco: título e capa, com pesquisa no YouTube. `PESQUISA.md` ainda não existe: a pesquisa ao longo do dia começa hoje às 9:17.
+
+| Rede | Soma de views (26/12 → 27/12) | Vídeos de ontem | Seguidores | Situação |
+|---|---|---|---|---|
+| Instagram (26) | 12.732 → 17.763 | 22 com 1.335, 23 com 1.279, 25 com 1.304; 24 com 222; 26 com 208 (4 h 30) | 50 → 55; seguindo 90 → 91 | a que mais cresce em views |
+| YouTube (13) | 12.765 → 15.768 | 23 (curto) com 1.441 em 14 h; 25 com 1.213 em 7 h | 36 → 43 | mesmo patamar; o 20 é o recorde, com 1.552 |
+| Facebook (26) | 4.530 → 7.775 | 22 com 952; 23 a 26 entre 194 e 217 | 4 → 4 | 3 vídeos saltaram (20, 21 e 22); os 4 seguintes ainda não |
+| TikTok (14) | 1.604 → 1.983 | 23 com 120 em 14 h 30; 25 com 136 em 7 h 30 | 2 → 2 | a mais fraca; cresce devagar |
+
+YouTube lido na hora; as outras pelo Windsor, que não informou a idade da cópia. Compartilhamentos: 2 no YouTube (dado até 24/12) e 0 nas outras três. No Instagram, 97% das views de 22 a 26/12 são de quem não segue (16.953 de 17.450).
+
+### Experimentos
+
+| Rede | Feitos | Resultado até agora | Decisão |
+|---|---|---|---|
+| Instagram, abertura com objeto | 4 de 4 | falhou (1 de 4) | fecha em 28/12 |
+| YouTube, título | 4 de 4 | 1.335, 1.253, 919 e 1.552; meta de 2.500 longe | 28/12 |
+| YouTube, curto | 1 de 4 | 1.441 em 14 h, igual aos normais | 31/12 |
+| TikTok, legenda | 4 de 4 | meta batida em 3 de 4, sem valor de prova | 28/12 |
+| Facebook, legenda | 4 de 4 | 181 a 218, sem compartilhamento | 28/12 |
+| Pergunta que faz comentar (ajuste do dono) | 4 de 10 | nenhuma pessoa nova comentou; só o 23 tem mais de 12 h | com 10 vídeos |
+
+Aplicação conferida: curto no horário certo e só no YouTube, pergunta de escolha nos 4 vídeos, despedida curta. Em 25 e 26 a pergunta entrou aos 9 s, um pouco antes da faixa de 10 a 20 s.
+
+### O que aprendi
+
+1. Medido: capa quase não é vista no feed de Shorts, e não achei prova de que o título mude as views ali. O teste de título foi mal escolhido por mim: três vídeos anteriores já usavam a mesma forma.
+2. Indício (2 vídeos): contra vídeos de duração parecida, nosso começo é mais fraco que o típico, e da metade em diante é melhor. O esforço certo é o começo.
+3. Indício (26 vídeos): no Instagram, às 14:50, nenhum dos 5 passou de mil, nem os 2 com boa abertura. O 24 teve 25% de pulo e 222 views. O teste de 28 a 31/12 já alterna os horários e vai mostrar.
+4. ERRO MEU na meta do TikTok: a partida do teste de prazo estava velha. Dois vídeos já passam de 40% no segundo 5 sem prazo.
+5. Curto não é garantia: há canal novo com mediana de 37 a 40 mil com vídeos de 75 s, e outro com 908 em 31 s.
+
+### Revisor
+
+8 itens: 3 aprovados (capa, curto e esperar 24 h no Facebook), 5 corrigidos, 0 reprovados. Principal correção: "mudar um astro" não é fórmula, embora funcione em um canal. Eu ia pôr Saturno no curto de 28/12; ele mostrou que isso misturaria tema com duração.
+
+O que mais atrapalhou: 24, quatro números seguidos entre 4 e 15 s; 25, a Terra só aparece perto dos 19 s; 26, a primeira descida só vem perto dos 25 s.
+
+### Decisões
+
+- Título: não testar mais depois de 28/12. Capa simples no YouTube; o tempo vai para o primeiro quadro.
+- Regra nova: cumprir o verbo da pergunta até uns 10 s, assunto à vista cedo e no máximo 2 números nos primeiros 15 s. É ajuste, não teste.
+- TikTok, teste de prazo: além de 40% em 3 de 4, a mediana tem de superar a dos vídeos sem prazo.
+- Temas dos 3 curtos que faltam marcados; Saturno sai às 21:50, fora do teste.
+- Fila: pular corda e "Qual planeta você apagaria?". Data nova: "O que vai acontecer no céu em 2027?", em 01/01, com datas ainda por conferir.
+
+### Próximos passos
+
+- 28/12: fechar os quatro testes; ler 23 a 26 do Facebook com 24 h; ler `PESQUISA.md`.
+- Foco de 28/12: TikTok, a rede mais fraca.
+
+Buscas e leituras de fora: 23 de 100 (pesquisador 16, revisor 5, coordenação 2), mais as consultas à API do YouTube. Links em `SABEDORIA.md`.
+
 ## 26/12/2026 (4:45, 1 pesquisador e 1 revisor)
 
 Rede do dia: Facebook, a pior. O foco em título e capa, previsto para hoje, não foi feito: fica para 27/12.

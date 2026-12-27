@@ -4,11 +4,11 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Comprovado no Zé
 
-(nada ainda: os vídeos têm no máximo 5 dias)
+(nada ainda: os vídeos têm no máximo 6 dias)
 
 ## Indícios no Zé (faltam testes)
 
-- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 21 vídeos, correlação de postos de -0,88 entre pulo e views e de 0,84 entre tempo médio e views. Com até 29% de pulo, 7 de 9 passaram de mil; acima disso, 0 de 12. O corte de 29% foi escolhido depois dos dados e os 5 mais novos têm menos de 24 h: associação, não causa. (26/12/2026)
+- Instagram, abertura: quem menos perde gente no começo tem mais views. Em 21 vídeos, correlação de postos de -0,88 entre pulo e views e de 0,84 entre tempo médio e views. Com até 29% de pulo, 7 de 9 passaram de mil; acima disso, 0 de 12. O corte de 29% foi escolhido depois dos dados e os 5 mais novos têm menos de 24 h: associação, não causa. (26/12/2026) Em 27/12, com 26 vídeos: 10 de 14 com até 29% passaram de mil, 0 de 12 acima; correlação de -0,76. O 24 é o primeiro com pulo bom (25%) e poucas views (222): abertura boa não basta.
 - Instagram, abertura: os 4 vídeos que abrem com objeto ou corpo em apuros à vista (capacete, ovo, avião, guarda-chuva) têm 22% a 28% de pulo. Os que abrem com algo que sumiu, freou ou não anoitece têm 36% a 50%. O vídeo 12 (dois sóis) tem 28%. Padrão visto depois dos dados: por isso virou teste. No teste, só 1 de 3 repetiu (33%, 22% e 41%): objeto em apuros sozinho não garante a abertura.
 - "Nina!" no começo não parece ser o problema: está em três dos quatro melhores (4, 7 e 10) e falta no vídeo 1, que tem 37% de pulo.
 - TikTok, abertura (4 vídeos, 775 views, 25/12/2026): 15% a 23% saem no primeiro segundo, 42% a 57% até o 3 e 63% a 72% até o 5. Nos 4, a imagem quase não muda por 4 a 6 s. A bola (15) perdeu 29% de quem restava entre o segundo 3 e o 4, na explicação da temperatura sobre a mesma imagem.
@@ -19,11 +19,14 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, tema (corrigido em 26/12): "em cada planeta" não é preciso nem basta. Passaram de mil sem ele os vídeos 12, 20 e 21; não passaram com ele o 4, 11, 14, 17 e 19. A lição de 25/12, de que nenhum outro tema passava de 805, caiu em um dia.
 - Facebook, duas levas (26/12/2026): 3 vídeos seguidos (20, 21 e 22) foram de cerca de 200 para 930 a 1.060, com o salto entre 6 e 26 h depois de publicar. Os 19 anteriores pararam em até 268. Causa não provada.
 - Instagram, seguidores: de 5 para 50 entre 24 e 26/12 porque o dono seguiu 90 contas (dito por ele em 26/12). Não usar como sinal de que os vídeos convertem. As views são à parte: 97% de quem não segue.
-- Instagram, horário: 6 dos 8 vídeos das 8:50 e 18:50 passaram de mil, 0 dos 8 das 11:50 e 14:50 e 1 dos 4 das 21:50. Só 1 dos 8 do meio do dia tinha boa abertura: horário e abertura estão misturados. Não mudar horário; o teste de 28 a 30/12 alterna os dois. (26/12/2026)
+- Instagram, horário: 6 dos 8 vídeos das 8:50 e 18:50 passaram de mil, 0 dos 8 das 11:50 e 14:50 e 1 dos 4 das 21:50. Só 1 dos 8 do meio do dia tinha boa abertura: horário e abertura estão misturados. Não mudar horário; o teste de 28 a 30/12 alterna os dois. (26/12/2026) Em 27/12, com 26 vídeos: às 14:50, 0 de 5 acima de mil, inclusive os 2 com boa abertura (4, com 513, e 24, com 25% de pulo e 222 views em 11 h). Nos outros horários, 10 dos 11 com até 29% de pulo passaram de mil, sem contar o 26, novo demais. Reforça a suspeita sobre as 14:50. O das 8:50 não está provado: os 5 vídeos dele tinham boa abertura.
 - Instagram, começo: 6, 8 e 9 abrem calmos, sem estrago no quadro 0, e têm 36% a 50% de pulo. Os 9 melhores ficam no mesmo lugar e no mesmo problema até uns 5 s. Mas 5, 11, 16 e 18 também ficam e têm 38% a 42%: ajuda a evitar erro, não garante. (26/12/2026)
 - Descartado: imagem clara ou escura no começo não explica o pulo (correlação de -0,25, sem significado, em 21 vídeos). (26/12/2026)
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
+- YouTube, começo contra vídeos de duração parecida (27/12, 2 vídeos, 13 e 15): no índice do próprio YouTube, em que 0,5 é o típico, ficamos em 0,34 a 0,40 entre os segundos 2 e 9 e subimos para 0,55 a 0,69 da metade até uns três quartos. Indício: o que nos segura é o começo, não o meio nem o fim.
+- YouTube, duração (27/12): o curto de 26 s (23) fez 1.310 em 6 h 30 e 1.441 em 14 h; os normais 20 e 25, 1.399 em 10 h e 1.213 em 7 h. Mesmo ritmo, 1 vídeo só.
+- TikTok, segundo 5 (27/12): 8 vídeos entre 25% e 44%, mediana de 35%; os melhores são o 20 e o 23, sem prazo na tela.
 - YouTube, origem: 97% das views (6.550 de 6.770) vêm do feed de Shorts e 2% da busca. (26/12/2026)
 - YouTube, final: nos 3 vídeos a audiência desaba nos últimos 5 a 7 s, com a despedida (43% para 16%, 31% para 9%, 33% para 7%). Cortar a despedida renderia pouco: 1 a 2 pontos se o público ficasse até o novo fim. E o vídeo que mais trouxe inscritos (9) tem convite falado: não há prova de que ele atrapalhe.
 
@@ -63,12 +66,14 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, abrir com objeto comum já dando errado na mão (24 a 25/12, 4 vídeos): 31%, 22%, 42% e 40% de pulo; meta de 28% em 3 de 4. Falhou: 1 de 4. Só pôr objeto em apuros não basta.
 - TikTok, legenda para busca com #aprendanotiktok (24 a 25/12, 4 vídeos): 3 de 4 bateram a meta, mas o teste foi mal montado, porque a hashtag já existia em todas as legendas. Sem conclusão. Lição para os próximos: conferir a partida antes de começar.
 
+- YouTube, título "E se você" + ação (24 a 25/12, 4 vídeos): 1.335, 1.253, 919 e 1.552, contra a meta de 1 acima de 2.500. A caminho de falhar, com decisão em 28/12. Mal montado: três vídeos anteriores já usavam o formato. Não testar título de novo no feed.
+
 ## Fila de testes
 
 1. YouTube: 4 vídeos de 25 a 35 s (autorizado; de 26 a 28/12, decisão em 31/12).
 2. Instagram: abertura caseira com efeito no corpo, 4 vídeos e 4 de comparação, de 27 a 31/12 (decisão em 02/01). O teste de ação do corpo em cada planeta ficou para depois.
 3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
-4. YouTube: astro mudado à vista no primeiro quadro contra objeto comum em lugar extremo, após 31/12.
+4. YouTube, após 31/12, na duração vencedora: 4 de objeto comum em lugar extremo contra 4 de catástrofe (como está na PAUTA). Astro mudado perdeu prioridade em 27/12: ver "Lido em 27/12".
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
 6. Todas: pergunta de escolha entre 10 e 20 s, repetida no final (pedido do dono, em uso desde 26/12). Hipótese: quase ninguém comenta porque a pergunta só vinha no fim, depois de a maioria sair.
 7. Só em vídeo de até 30 s: final que emenda no começo (perdeu prioridade em 25/12).
@@ -88,7 +93,16 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Facebook: nenhum caso confiável, com números, de Página pequena que saiu dos 200; nenhuma orientação oficial recente para Página nova. Não repetir a busca antes de 10 dias.
 - YouTube: tempo médio e percentual assistido usam só views engajadas (oficial). https://support.google.com/youtube/answer/9314415?hl=en
 
+## Lido em 27/12/2026 (título e capa, YouTube; 10 canais, cerca de 400 Shorts)
+
+- Capa: a maioria das capas de Shorts nunca é vista (Todd Sherman, do YouTube, 2023, pela imprensa). Vale só para o YouTube. https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/
+- Título: AstroLab1 e rebote.infinito têm 8 temas com títulos quase iguais, e o primeiro fez de 19 a 207 vezes mais views. Duração (75 s contra 34 s) e visual também mudam: título igual não garante views. "E se você" tem mediana maior em 2 canais e menor em 3. Nenhum teste controlado de título no feed foi achado.
+- Astro mudado de tamanho, lugar ou número: na Teoria de Papel, 10 de 16 passaram de 5 vezes a mediana, contra 0 de 18. REPROVADO como fórmula pelo revisor: não se repete no rebote.infinito, 8 Shorts brasileiros da mesma ideia têm mediana perto de 1.350 e o nosso 25 fez 1.213 em 7 h. Continua como tema comum.
+- Datas do céu: no Dossiê Cósmico (mediana de 91 mil), 8 de 18 vídeos de calendário passaram de 5 vezes a mediana, contra 2 de 30. Ganham as listas de datas e a superlua; os só de eclipse ficaram perto da mediana. É 1 canal grande.
+- Duração: AstroLab1 (criado em 04/12, em espanhol) tem mediana perto de 37 a 40 mil com vídeos de 75 s; rebote.infinito, 908 com 31 s. Curto não é condição para crescer.
+
 ## Falta descobrir
+
 
 - Facebook: o que têm em comum capa, primeira linha e duração dos Reels de ciência que passam da média (não pesquisado em 26/12).
 
