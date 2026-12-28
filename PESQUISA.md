@@ -2,6 +2,46 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 28/12/2026, 12:17 (4 pesquisadores e 1 supervisor)
+
+11 itens: 2 aprovados, 7 corrigidos, 2 reprovados. Busca no YouTube: inglês (31 das 250 chamadas do Zapier).
+
+### Aprovados
+
+- Nave furada, para 29/12 às 18:50: 2.947.823 views, 70 vezes a mediana de 29 vídeos do canal (https://youtu.be/BD1OX3cnqg0 ), e 91.406 num canal de 156 inscritos (https://youtu.be/LJWd6OGrAdM ). Contra: 12 outros com até 1.807. Fala nova na fila: o espaço não suga. Dedo no furo: a Astronomy diz que um astronauta usou o polegar e um cosmonauta negou; não mostrar.
+- Medido, Instagram: 18 vídeos até 513 views e 13 a partir de 979, nenhum no meio, fora o 32 e o 33. O 32 fez 822 em 4 h, com 21,9% de pulo: provisório.
+
+### Corrigidos
+
+- Café sem gravidade: pronto na fila, para 29/12 às 8:50. Mudou: 10 s valem da mão ao teto, e não da mesa; Zé sobe desde o início; café na caneca fica; pão não é engolido.
+- Dormir no espaço: pronto na fila, para 29/12 às 14:50. Mudou: clarões aos 30 a 35 s, com a janela já escura; pijama azul.
+- Títulos estranhos dos dois: só para capa e legenda, porque não vão ao YouTube nesses horários. A caixa mantém a pergunta. Palpite.
+- Terra do tamanho da Lua: adiada, sugestão de 30/12 às 21:50. Mudou: todos ficam leves, com cerca de 1/4 da gravidade, e não pesados.
+- Visto, vídeo 33: a pia imaginada cobre o tronco do Zé de 7,5 a 8,8 s, com a torneira na boca (`gerador/v33/cenas.js`, linha 84); a cobra para de crescer aos 2,75 s e some aos 9,2 s; o tablet sujo só aparece de 10,5 a 12,6 s, de 16,6 a 20 s e no fim (Publicados diz que ele continua até o fim). A pasta no espelho continua. Efeito na retenção: hipótese. O resto das regras foi cumprido: pergunta aos 13,3 s, despedida em 3,3 s.
+- Refrigerante: "luva ao lado do corpo" não dá com as duas mãos presas. Fica no peito, abaixo do queixo.
+- Pulo da Meta é em até 2 s; o do Windsor, em até 3 s (ver `SABEDORIA.md`).
+
+### Reprovados
+
+- Talheres que grudam em 29/12 às 21:50: seria a segunda colher do dia e coisa flutuando, vetada nesse horário. Virou ideia 17, de 31/12 em diante.
+- Dormir com título sobre acordar: o roteiro não trata disso.
+
+### Leituras novas, 28/12, 12:21 a 12:25 (Windsor, idade da cópia não informada)
+
+- Instagram: 20 com 1.390; 21 com 1.477; 22 com 1.340; 23 com 1.289; 24 com 268; 25 com 1.311; 26 com 274; 27 com 1.552; 28 com 195 e 25,0% de pulo (25 h); 29 com 242 e 28,3% (22 h); 30 com 222 e 35,7% (18 h); 31 com 1.232 e 30,0% (15 h); 32 com 822 e 21,9% (4 h); 33 com 156 e 23,6% (57 min). Envios: 0. 73 seguidores, seguindo 112.
+- Facebook: 20 com 997; 21 com 1.079; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.012; 27 com 219 (28 h) e 28 com 215 (25 h), sem salto; sem 24 h ainda: 29 com 215, 30 com 222, 31 com 211, 32 com 206 e 33 com 47. De 20 a 28, saltaram 4 de 9. 7 seguidores.
+- TikTok: 15 com 494; 18 com 133; 20 com 339; 23 com 393; 25 com 182; 28 com 198 (25 h); 30 com 84 (18 h); 33 com 5 (56 min). Segundos 5 e 10: 28 com 40 e 29%; 30 com 20 e 9%. 2 seguidores.
+- YouTube: números próprios não lidos nesta execução.
+- Pessoas novas comentando desde as 9:17: nenhuma. O contador 3 do vídeo 30 inclui a resposta do canal.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (4 linhas), café e dormir prontos, nave furada com sinal e fala, ideias 17 e 18, vaga de 29/12 às 21:50. `SABEDORIA.md`: degraus e pulo no Instagram, temas em inglês.
+
+Quem trabalhou pior, segundo o supervisor: o agente 2 (distância até o teto, clarões no lugar errado e peso invertido na Terra pequena); as fontes dele são boas. Depois, o agente 1, pelos talheres contra a regra do horário.
+Não conferido: as contraprovas do agente 1 (12 e 49 vídeos), Facebook do 32 e do 33, páginas da espuma do expresso e da ESA, texto original das páginas (lidas por resumo automático), subida real do café (só conta nossa), som, movimento contínuo e retenção, aviso de punição (o Windsor não mostra).
+
 ## 28/12/2026, 9:17 (4 pesquisadores e 1 supervisor)
 
 15 itens: 7 aprovados, 7 corrigidos, 1 reprovado. Busca no YouTube: português (32 das 250 chamadas do Zapier).

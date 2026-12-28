@@ -31,6 +31,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Facebook, hipóteses de 26/12 (28/12): nenhuma das duas ficou provada. Com 24 h, saltou o 26 (planetas) e pararam 23 (planetas), 24 e 25. São 4 saltos em 31 vídeos.
 - Instagram, meio do dia (28/12, 31 vídeos): às 11:50 também rende pouco: 1 de 6 acima de mil, mediana de 199. Com até 30% de pulo, passaram de mil 1 de 5 vídeos das 11:50 e 14:50, contra 11 de 13 dos outros horários. Suspeita: o corte veio depois dos dados, e tema e horário estão misturados. Não mudar antes de 02/01; na decisão, olhar também as 11:50.
 - Instagram, astro mudado (28/12): o 31 parou em 1.214 com 12 h, já com 1.204 em 7 h 30.
+- Instagram, degraus (28/12, 31 vídeos com mais de 12 h): 18 têm até 513 views e 13 têm 979 ou mais, nenhum no meio. A subida pode demorar: o 10 foi de 344 (13 h) a 1.206 (20 h) e o 17, de 242 (12 h) a 970 (26 h). Pulo: ler com 24 h. Views: não chamar de parado antes de 30 h e fechar com 48 h. O prazo vem de 2 casos.
 - YouTube, começo do 20 (28/12, 1 vídeo): o mais visto (1.601) tem índice de 0,65 a 0,53 nos primeiros segundos e 72% assistido. REPROVADO como regra: o 18 começou melhor que 13 e 15 e teve menos views (951).
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
@@ -69,6 +70,8 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 - YouTube, monetização: série é aceita se cada vídeo tiver história ou foco próprio. Vídeos trocáveis, feitos por molde, não monetizam. IA é aceita com visão criativa. https://support.google.com/youtube/answer/1311392
 - Instagram: até 5 hashtags, e elas não aumentam o alcance, segundo Mosseri (18/12/2025, pela imprensa). Vídeos de até 3 min podem ir a quem não segue. https://creators.instagram.com/faq
+- Instagram, degraus (oficial, 26/02/2025): entre quem não segue, o Reel vai a um público pequeno, e os melhores vão a grupos cada vez maiores. Não cita 200 views nem prazo. https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through
+- Instagram, pulo (oficial, 11/11/2025, por resumo automático): a Meta usa como sinal o pulo em até 2 s, sem dizer o peso. O pulo que lemos no Windsor é em até 3 s: são medidas diferentes. https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/
 - TikTok, tamanho das coisas: em 2 milhões de vídeos de 2025, contas de 1 a 5 mil seguidores tiveram média de 350 views (Socialinsider, lido em fonte secundária). Outra base, da Metricool, dá números bem maiores: as duas não batem. https://brasilgeo.ai/leadlovers2026/redes-sociais/tiktok/
 - TikTok, origem das views: 73% do "Para você" e 4% da busca, em 2,3 milhões de posts (Metricool 2026, pela imprensa). A legenda para busca tem teto baixo. https://laboratoriodeperiodismo.org/tiktok-concentra-el-valor-para-los-medios-en-el-video-breve-el-algoritmo-y-los-primeros-diez-dias-de-vida-de-cada-publicacion/
 - TikTok bloqueia leitura automática das páginas de vídeo e de busca (18 de 18 em 25/12). Não insistir: pedir ao dono o vídeo salvo ou a gravação de tela.
@@ -135,6 +138,12 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - YouTube, duas Luas (em português, 14 a 27/12): 67 mil num canal de 351 inscritos, 22 vezes a mediana, e 46 mil em outro, 1,9 vez. Contra: mediana de 1.240 em 39 vídeos (amostra de um agente, sem conferência). Tema disputado. https://youtu.be/H5lF1b3hViI
 - REPROVADO: contar como fato que a Terra já teve duas Luas. É hipótese de 2011, sem prova.
 - Medir o estouro contra a mediana da mesma fase do canal: um vídeo de 218 mil dá 44 vezes a mediana geral, mas umas 10 vezes a dos vídeos feitos depois de um sucesso de 3,4 milhões.
+
+## Lido em 28/12/2026 (YouTube em inglês, 12:17)
+
+- Nave furada: 2 estouros (70 e umas 32 vezes a mediana do canal) contra 12 vídeos com até 1.807 (estes, sem conferência). O tema interessa, mas não garante. O público corrige quem diz que o espaço "suga": é o ar de dentro que empurra.
+- Dormir no espaço: 125,6 mil (5 vezes a mediana, https://youtu.be/-XiJBAxDW0U ), 62 mil, 19,6 mil e 1.302. Sinal misto. Tirar a meia: 30 mil, só 1,1 vez a mediana (sem conferência), abaixo do que se viu em 27/12.
+- Talheres que grudam: um estouro isolado de 7 milhões, com muitos comentários de piada sobre um desenho japonês. Não tratar como padrão.
 
 ## Ferramentas
 
