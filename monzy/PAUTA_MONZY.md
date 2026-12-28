@@ -180,6 +180,25 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 14, 15 e 16 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
 - Leitura: duelo segue na frente; torneio e dinheiro no título seguem fracos.
 
+## Shorts 20, 21 e 22 (28/12/2026): PRONTOS, ESPERANDO O PREÇO
+
+- PREÇO NÃO CONFERIDO: em 28/12 às 6h15 o site do Monzy e o do jogo não abriram (permissão sem resposta). NÃO foram programados. O dono foi avisado.
+- PARA PROGRAMAR, depois que o dono confirmar os R$ 4,90 ou o site abrir: `git mv monzy/aguardando_preco/fila_pronta/*.json postador/fila/`, acertar o campo `quando` se o horário já passou (2 horas entre eles, no máximo 3 em 23h30) e enviar ao GitHub. Não mover os vídeos.
+- 20 `monzy_20_quem_e_esse_pokemon.mp4` | 41,8 s | QUEM É ESSE?: shiny em blocos, 4 rodadas | previsto 11:40
+- 21 `monzy_21_dois_venusaur.mp4` | 50,0 s | MESMO POKÉMON, 2 PREÇOS: o de nível 5.422 pede mais que o de 10.037 | previsto 16:40
+- 22 `monzy_22_quantas_larvestas.mp4` | 44,7 s | CONTA NA TELA: 36 Larvestas, uns 12 minutos por nível | previsto 20:40
+- Projeto: `monzy/v10` (mesmos comandos da v9). Trechos usados: 20 = desenhos do merc_limpo (Mega Blastoise, Tangrowth, Whiscash, Skorupi, Gastly, Swampert), voo, hit. 21 = os dois Mega Venusaur do merc_limpo, linha a linha. 22 = painel EM CAMPO do monzy.mp4 (barra de XP), registro em luta_dano, XP por hora do mapa, faixa do evento.
+- NA TELA DO JOGO: Mega Venusaur 5.422, P4, IV 128, Q 1,499, N 7,844, 125 mil; outro (nome cortado, "Mega Venusaur (A...") 10.037, P1, IV 124, Q 1,702, N 7,408, 91,9 mil. Charizard 3.318: 549.958.700 XP para passar.
+- Voz conferida por transcrição. O corte do começo das falas foi afrouxado na v10 (voz.py): usar essa versão.
+- Não usar os 2 primeiros segundos de cidade_charizard com zoom no Centro Pokémon: aparecem nicks de jogadores.
+- MATERIAL: para 29/12 não sobra ideia boa sem gravação nova. Pedir: shiny aparecendo e sendo capturado, PvP inteiro, boss, ginásio, primeiros minutos de conta nova.
+
+## Medição de 28/12/2026, 6h20 (views, dados do Windsor)
+
+- 11 Charizard x Gengar 449 | 09 Charizard shiny 181 | 01 4 contas 162 | 17 Dratini ou Blastoise 147 | 12 Hunt Analyser 93 | 14 dez regiões 83 | 13 quanto pedem 71 | 19 PvP 59 | FuK11zsHuok 57 | 16 IV 56 | 15 Mundial 22 | 18 raridade 20 (saiu às 20:40) | 10 US$ 1.000 12
+- Leitura: duelo e adivinhação com dois Pokémon no título rendem mais (11 e 17). O 17 fez 147 em cerca de 14 horas.
+- 17, 18 e 19 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -190,12 +209,13 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 27/12/2026 11:40 | 19 GENGAR nível 3.944 vira 653 no PvP | o que muda? | id em postador/estado.json | postador
-- 27/12/2026 16:40 | 17 DRATINI nível 30 ou BLASTOISE nível 838 | chute em 3 rodadas | id em postador/estado.json | postador
-- 27/12/2026 20:40 | 18 6x mais raro que SHINY | escada da raridade | id em postador/estado.json | postador
+(nenhum: 20, 21 e 22 estão prontos, mas FORA da fila, esperando o preço)
 
 ## Publicados
 
+- 27/12/2026 11:40 | 19 GENGAR nível 3.944 vira 653 no PvP | o que muda? | id SD-cxkOcbbg | postador | comentário publicado
+- 27/12/2026 16:40 | 17 DRATINI nível 30 ou BLASTOISE nível 838 | chute em 3 rodadas | id Rbq0bFlW1o8 | postador | comentário publicado
+- 27/12/2026 20:40 | 18 6x mais raro que SHINY | escada da raridade | id PZX2bblrcTk | postador | comentário publicado
 - 26/12/2026 11:50 | 14 Do nível 1 ao 75 MIL: as 10 regiões | contagem | id ZDCWcN-Z5fU | postador
 - 26/12/2026 16:40 | 15 Dia 31 tem MUNDIAL | dá pra entrar? | id 2gKnlW_QQnY | postador
 - 26/12/2026 20:40 | 16 Mega CHARIZARD com IV 5 | raio-x da ficha | id FpI_By1XUds | postador
@@ -209,4 +229,4 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Comentários respondidos (ids)
 
-(nenhum até 27/12/2026: só há comentários do próprio canal)
+(nenhum até 28/12/2026: só há comentários do próprio canal)

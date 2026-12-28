@@ -1,0 +1,41 @@
+P='Póque Áidou';M='Mônzi';Z='Chárizard';VN='Venussáur'
+PR=('Nestes primeiros meses, o mensal tá em promoção: R$ 4,90.','Nestes primeiros meses, o mensal tá em promoção: quatro reais e noventa.',.25)
+R={
+'a':dict(bpm=118,vel=1.12,ch=[[48,60,64,67],[43,59,62,67],[45,57,60,64],[41,57,60,65]],L=[
+(0,'Esse roxo é um inicial de Kanto! Quem é esse Pokémon?','Esse roxo é um inicial de Kanto! Quem é esse Pokémon?',1.1),
+(1,'Mega Blastoise! No PokeIdle, o shiny muda de cor.',f'Méga Blastóise! No {P}, o xáini muda de cor.',.25),
+(2,'Rodada 2: todo verde, e coberto de cipó.','Rodada dois: todo verde, e coberto de cipó.',1.1),
+(3,'Tangrowth!','Tangrôu!',.4),
+(4,'Rodada 3: tem bigode laranja, e mora na água.','Rodada três: tem bigode laranja, e mora na água.',1.1),
+(5,'Whiscash!','Uíscash!',.4),
+(6,'Agora a difícil: duas garras, e veneno no rabo.',None,1.2),
+(7,'Skorupi! Essa era difícil mesmo.','Scorúpi! Essa era difícil mesmo.',.25),
+(8,'São 796 formas shiny. Mas é raro: 1 em cada 24 mil encontros.','São setecentas e noventa e seis formas xáini. Mas é raro: um em cada vinte e quatro mil encontros.',.25),
+(9,'E o Monzy, o melhor deck do PokeIdle, tem aviso de shiny no Mercado.',f'E o {M}, o melhor déqui do {P}, tem aviso de xáini no Mercado.',.2),
+(10,)+PR,
+(11,'O link tá nos comentários. Qual deles te enganou?',None,1.6)]),
+'b':dict(bpm=106,vel=1.12,ch=[[45,57,60,64],[43,59,62,67],[38,57,62,65],[40,56,59,64]],L=[
+(0,'Esse Venusaur tem quase metade do nível do outro. E pedem 33 mil Gemas a mais por ele!',f'Esse {VN} tem quase metade do nível do outro. E pedem trinta e três mil gemas a mais por ele!',.25),
+(1,'Dois Megas shiny, no Mercado do PokeIdle: um passou do nível 5 mil, o outro, do 10 mil.',f'Dois mégas xáini, no Mercado do {P}: um passou do nível cinco mil, o outro, do dez mil.',.2),
+(2,'Preço pedido: 125 mil, contra quase 92 mil.','Preço pedido: cento e vinte e cinco mil, contra quase noventa e dois mil.',.25),
+(3,'Será a qualidade? Não! Aí o mais barato ganha.',None,.25),
+(4,'O IV? Quase igual: 128 contra 124.','O í vê? Quase igual: cento e vinte e oito, contra cento e vinte e quatro.',.25),
+(5,'Agora olha a potência: P4, contra P1!','Agora olha a potência: pê quatro, contra pê um!',.35),
+(6,'E a nota do jogo também é maior: 7,8 contra 7,4.','E a nota do jogo também é maior: sete vírgula oito, contra sete vírgula quatro.',.25),
+(7,'Então não olha só o nível: confere a potência e a nota.',None,.25),
+(8,'E calma: é preço pedido, não é renda garantida. Só pra maiores de 18.','E calma: é preço pedido, não é renda garantida. Só pra maiores de dezoito.',.25),
+(9,'O Monzy, o melhor deck do PokeIdle, tem Precificador.',f'O {M}, o melhor déqui do {P}, tem Precificador.',.2),
+(10,)+PR,
+(11,'O link tá nos comentários. Qual dos dois você levava?',None,1.6)]),
+'c':dict(bpm=126,vel=1.12,ch=[[40,55,59,64],[43,59,62,67],[45,57,60,64],[38,57,62,66]],L=[
+(0,'Quantas Larvestas precisa pra esse Charizard subir 1 nível? Chuta!',f'Quantas Larvéstas precisa pra esse {Z} subir um nível? Chuta!',1.1),
+(1,'Ele tá no nível 3.318. E pra passar, pede quase 550 milhões de XP!','Ele tá no nível três mil trezentos e dezoito. E pra passar, pede quase quinhentos e cinquenta milhões de xis pê!',.25),
+(2,'Só que cada Larvesta deu 15 milhões e 600 mil.','Só que cada Larvésta deu quinze milhões e seiscentos mil.',.25),
+(3,'Faz a conta: 36 Larvestas!','Faz a conta: trinta e seis Larvéstas!',.4),
+(4,'E quanto tempo dá? O mapa estima 2,7 bilhões de XP por hora.','E quanto tempo dá? O mapa estima dois vírgula sete bilhões de xis pê por hora.',.25),
+(5,'Isso dá uns 12 minutos por nível!','Isso dá uns doze minutos por nível!',.35),
+(6,'Mas calma: é com evento de XP e boosts ligados. Sem isso, demora mais.','Mas calma: é com evento de xis pê, e bústs ligados. Sem isso, demora mais.',.25),
+(7,'E o time luta sozinho, com a aba aberta.',None,.25),
+(8,'No Monzy, o melhor deck do PokeIdle, cabem até 4 contas numa janela só.',f'No {M}, o melhor déqui do {P}, cabem até quatro contas numa janela só.',.2),
+(9,)+PR,
+(10,'O link tá nos comentários. Em que nível tá o seu Pokémon?',None,1.6)])}
