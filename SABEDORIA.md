@@ -32,6 +32,8 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, meio do dia (28/12, 31 vídeos): às 11:50 também rende pouco: 1 de 6 acima de mil, mediana de 199. Com até 30% de pulo, passaram de mil 1 de 5 vídeos das 11:50 e 14:50, contra 11 de 13 dos outros horários. Suspeita: o corte veio depois dos dados, e tema e horário estão misturados. Não mudar antes de 02/01; na decisão, olhar também as 11:50.
 - Instagram, astro mudado (28/12): o 31 parou em 1.214 com 12 h, já com 1.204 em 7 h 30.
 - Instagram, degraus (28/12, 31 vídeos com mais de 12 h): 18 têm até 513 views e 13 têm 979 ou mais, nenhum no meio. A subida pode demorar: o 10 foi de 344 (13 h) a 1.206 (20 h) e o 17, de 242 (12 h) a 970 (26 h). Pulo: ler com 24 h. Views: não chamar de parado antes de 30 h e fechar com 48 h. O prazo vem de 2 casos.
+- Instagram, primeira CASA do teste (28/12, 1 vídeo): o 34 fez 1.364 views em cerca de 2 h 30, com 14,8% de pulo, o primeiro de 7 das 14:50 a passar de mil. Enfraquece a suspeita de que o horário, sozinho, segura as views. O pulo cedo engana: julgar com 24 h.
+- Instagram, pulo (28/12, 34 vídeos): até 30,1%, 15 de 21 passaram de 950 views; acima, 0 de 13. Mesmo corte escolhido depois dos dados.
 - YouTube, começo do 20 (28/12, 1 vídeo): o mais visto (1.601) tem índice de 0,65 a 0,53 nos primeiros segundos e 72% assistido. REPROVADO como regra: o 18 começou melhor que 13 e 15 e teve menos views (951).
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
@@ -144,6 +146,15 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Nave furada: 2 estouros (70 e umas 32 vezes a mediana do canal) contra 12 vídeos com até 1.807 (estes, sem conferência). O tema interessa, mas não garante. O público corrige quem diz que o espaço "suga": é o ar de dentro que empurra.
 - Dormir no espaço: 125,6 mil (5 vezes a mediana, https://youtu.be/-XiJBAxDW0U ), 62 mil, 19,6 mil e 1.302. Sinal misto. Tirar a meia: 30 mil, só 1,1 vez a mediana (sem conferência), abaixo do que se viu em 27/12.
 - Talheres que grudam: um estouro isolado de 7 milhões, com muitos comentários de piada sobre um desenho japonês. Não tratar como padrão.
+
+## Lido em 28/12/2026 (YouTube em espanhol e envios, 16:17)
+
+- Fundo do mar: 25.179 e 20.591, mas mediana de 2.234 em 19 vídeos. Terra de outro tamanho: 40.381, 25.503 e 20.904, contra 5 da Terra do tamanho da Lua com até 1.485. Sinais mistos.
+- Fracos em espanhol: metais que grudam, até 2.144; Ano-Novo na estação, até 4.504 em 5 vídeos (sem conferência). Fogos em cada planeta: 22.681, perto da mediana daquele canal.
+- "Máximo" lido em uma busca só engana: o agente deu 4.270 para o fundo do mar e havia um de 25 mil. Buscar com outras palavras antes de tirar um tema.
+- Planeta leve demais perde o ar só se estiver quente: Titã tem 2% da massa da Terra e mais ar que nós. Dizer "perto do Sol".
+- Envios: em anúncios do YouTube, emoção positiva aumenta o compartilhamento e informação reduz, exceto em compra de risco. São anúncios, não Reels: palpite para o Zé. https://www.ama.org/research-insights/research-insight-what-drives-sharing-of-digital-content/
+- Cortes por vídeo não separam os nossos: 11 a 21 nos que passaram de mil e 10 a 20 nos outros (contagem automática, aproximada).
 
 ## Ferramentas
 

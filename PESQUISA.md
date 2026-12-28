@@ -2,6 +2,50 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 28/12/2026, 16:17 (4 pesquisadores e 1 supervisor)
+
+17 itens: 9 aprovados, 6 corrigidos, 2 reprovados. Busca no YouTube: espanhol (38 das 250 chamadas do Zapier).
+
+### Aprovados
+
+- Visto, vídeo 34: de 15,7 a 18,1 s, Zé, bola e lata somem enquanto a Nina responde (`gerador/v34/cenas.js`, linhas 64, 85 e 107); de 57,75 a 58,54 s, a espuma do arroto cobre a bochecha (linha 123); aos 5,50 s, jato e bolinhas somem, e aos 7,21 s a lata troca de lado (linhas 98, 100 e 101). O 34 tem pulo baixo mesmo assim: efeito desconhecido.
+- 34, melhorias de 12:17: sem trégua, sim; nada na frente do Zé, não (o sanduíche também cruza o braço de 7,83 a 7,96 s); imagem livre, em parte (legenda sobre a base da bola); estrago continua, não. Quadro 0, pergunta aos 12,8 s e despedida de 3,2 s cumpridos.
+- Medido, Instagram: até 30,1% de pulo, 15 de 21 vídeos acima de 950 views; acima disso, 0 de 13. Associação, com corte escolhido depois.
+- Leituras das redes (abaixo).
+- Objeto comum ligando a Terra ao espaço: virou ideia 19, hipótese de 1 canal.
+- Fogos em cada planeta, metais que grudam e "o Sol nunca existiu": sinal fraco em espanhol (https://youtu.be/xxlQQBg7MZ4 , https://youtu.be/F-sK48sCjRo , https://youtu.be/IBUHhxQ1xyg ).
+- Ritmo de cortes: nada a mudar. Estudo com 10 mil vídeos de ciência do TikTok liga estímulo moderado a mais engajamento, por correlação (https://arxiv.org/html/2604.19995).
+
+### Corrigidos
+
+- Nave furada: pronta na fila, para 29/12 às 18:50. Mudou: Zé sem capacete, "uns setenta segundos", ar de uns 2.000 m no fim, um título falso cortado.
+- Terra do tamanho da Lua: pronta na fila, para 30/12 às 21:50. Mudou: "perto do Sol" na virada, porque Titã desmente a regra geral; praça no lugar do quintal do 25.
+- Terra de outro tamanho, em espanhol: sinal misto; faltavam 40.381 (https://youtu.be/Gv2IZyCgyWs ) e 25.503 (https://youtu.be/FmcqfY8l_Aw ).
+- Ano-Novo na estação: o gancho é a virada oficial às 21 h de Brasília, já na pauta; as 16 voltas entram só como apoio.
+- Vídeo 34 no Instagram: 1.364 em cerca de 2 h 30, com 14,8% de pulo, 1º de 7 das 14:50 acima de mil. O 27 foi mais rápido (1.225 em 1 h 14).
+- Emoção e envios: só palpite (ver `SABEDORIA.md`).
+
+### Reprovados
+
+- Fundo do mar com "máximo de 4.270, tirar a prioridade": há vídeos de 25.179 e 20.591. Continua como hipótese.
+- Terra do tamanho da Lua em 29/12: seria a segunda continuação do dia.
+
+### Leituras novas, 28/12, 16:24 a 16:45 (Windsor, idade da cópia não informada)
+
+- Instagram: 26 com 274; 27 com 1.553 e 23,1% de pulo (29 h); 28 com 196 e 24,9% (26 h); 29 com 247 e 28,2% (26 h); 30 com 242 e 35,1% (22 h); 31 com 1.237 e 30,1% (19 h); 32 com 1.153 e 21,7% (8 h); 33 com 197 e 27,1% (5 h); 34 com 1.364 e 14,8% (2 h 30). Envios: 0. 77 seguidores, seguindo 114.
+- Facebook: 20 com 997; 21 com 1.079; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.014; 27 com 219; 28 com 215; 29 com 215 (fechou 24 h sem saltar); sem 24 h ainda: 30 com 222, 31 com 211, 32 com 206, 33 com 203 e 34 com 23. De 20 a 29, saltaram 4 de 10.
+- TikTok: 15 com 494; 18 com 133; 20 com 339; 23 com 394; 25 com 182; 28 com 198; 30 com 85; 33 com 63 (5 h). Segundos 5 e 10: 28 com 40 e 29%; 30 com 20 e 9%; 33 com 50 e 33% (só 63 views).
+- YouTube: números próprios não lidos nesta execução.
+- Pessoas novas comentando nos vídeos 23 a 34: 1 no total (vídeo 30), já contada.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas), nave furada e Terra do tamanho da Lua prontas, ideia 19. Falta roteiro para 29/12 às 21:50 (item 8) e 30/12 às 8:50 (item 11). `SABEDORIA.md`: primeira CASA, temas em espanhol, envios.
+
+Quem trabalhou pior, segundo o supervisor: o agente 1, que deu como máximo do fundo do mar um vídeo de 4.270 e omitiu o de 40 mil da Terra maior. Depois, o agente 2, que repetiu o cenário do 25 e generalizou a perda de ar; as contas são boas.
+Não conferido: medianas dos canais de mar, contraprovas de Ano-Novo e de meia, views do TikTok pelo supervisor, comentários do Facebook (lista vazia), contagem de cortes, som, movimento contínuo e retenção, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
 ## 28/12/2026, 12:17 (4 pesquisadores e 1 supervisor)
 
 11 itens: 2 aprovados, 7 corrigidos, 2 reprovados. Busca no YouTube: inglês (31 das 250 chamadas do Zapier).
