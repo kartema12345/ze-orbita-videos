@@ -156,6 +156,15 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Envios: em anúncios do YouTube, emoção positiva aumenta o compartilhamento e informação reduz, exceto em compra de risco. São anúncios, não Reels: palpite para o Zé. https://www.ama.org/research-insights/research-insight-what-drives-sharing-of-digital-content/
 - Cortes por vídeo não separam os nossos: 11 a 21 nos que passaram de mil e 10 a 20 nos outros (contagem automática, aproximada).
 
+## Lido em 28/12/2026 (YouTube em outras línguas e comentários, 19:17)
+
+- Ligar a Lua à Terra com objeto comum: segundo canal, em hindi, com corda (104.021), cano (89.032) e elevador (20.709), 39, 33 e 8 vezes a mediana. São 2 canais: hipótese forte o bastante para uma tentativa, não regra.
+- Cair em Júpiter, em russo: 3 canais com 95 a 157 mil, mas outros 24 com mediana de 1.512 (amostra sem conferência). Entra no teste do celular em Júpiter, não antes.
+- Meia e espirro no espaço: nada encontrado nas línguas buscadas.
+- Comentários: nenhuma receita comprovada para conta pequena. Responder comentários acompanha uns 21% a mais de engajamento (Buffer, 700 mil posts, correlação). https://buffer.com/resources/instagram-comments-engagement/
+- Instagram, curtidas por view: caíram de 2,1% a 3,9% (vídeos fortes do 2 ao 25) para 1,0% a 1,6% (27, 31, 32 e 34). Causa desconhecida; reler com 48 h.
+- Ficha de roteiro: vídeos de 62 a 64 s têm de 182 a 212 palavras. Contar antes de marcar PRONTO.
+
 ## Ferramentas
 
 - Facebook no Windsor: por vídeo, pedir `video_post_id` ou `reels_permalink_url`; com `post_id`, as reproduções vêm 0. (28/12)

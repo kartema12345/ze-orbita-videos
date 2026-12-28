@@ -2,6 +2,50 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 28/12/2026, 19:17 (4 pesquisadores e 1 supervisor)
+
+21 itens: 7 aprovados, 13 corrigidos, 1 reprovado. Busca no YouTube: russo, hindi, japonês, coreano, turco, indonésio e francês (45 das 250 chamadas do Zapier).
+
+### Aprovados
+
+- Visto, vídeo 35: aos 4,46 s os braços caem e voltam em 0,16 s, com a mesma pose nas duas cenas; aos 57,83 s o frasco fica fora da mão (`gerador/v35/cenas.js`, linha 110).
+- Visto, vídeo 35: de 12,7 a 14,8 s a mão do Zé fica dentro da grade do ventilador, que sai cortado pela borda (linhas 2, 41 e 88). No resto, bom: estrago no quadro 0, pergunta aos 10,7 s, despedida de 3,4 s, cadeira até Plutão e mancha até o fim.
+- Comentários e envios: nenhuma receita comprovada para conta pequena. A Meta usa o histórico da pessoa para prever comentário (https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/). No Buffer, 700 mil posts, responder comentários acompanha uns 21% a mais de engajamento, por correlação (https://buffer.com/resources/instagram-comments-engagement/).
+- Fatos das fichas do sistema solar e da meia: 4,6 bilhões de anos, elementos dos ossos, alergia (frase do autor).
+- Leituras das redes (abaixo).
+
+### Corrigidos
+
+- Sistema solar que nunca existiu: pronto na fila, para 29/12 às 21:50. Mudou: 2 a 3% é a massa, não o número de nuvens; a conta da Barnard 68 estava 8 vezes acima, porque 12.500 UA é o raio; faltava quase metade das falas.
+- Meia no espaço: pronta na fila, para 30/12 às 8:50. Mudou: "primeiros meses", não semanas; mesmo pé na virada; quarto verde-água; flocos pairam e não pousam; falas completadas.
+- Ligar a Lua à Terra: 39, 33 e 8 vezes a mediana num canal hindi (item 19 da fila). O carro caindo da Lua foi tirado, porque não liga nada.
+- Soltar objeto no mar: 4,9 vezes a mediana, num canal grande, com contraprova (item 16).
+- Cair em Júpiter, em russo: 157.305 (https://youtu.be/mn98hfb-g28 ) e 120.526 (https://youtu.be/XVe-sGRkWxk ), 20 e 21 vezes a mediana, e 95.614 num terceiro canal, uns 5,7 vezes. Contra: outros 24 com mediana de 1.512 (amostra de um agente, sem conferência). Serve ao teste já previsto do celular em Júpiter.
+- Duas Luas em russo: 11 vídeos, mediana de 1.542; chorar no espaço em japonês: 10, mediana de 1.224 (amostras de um agente, sem conferência).
+- Vídeo 35, objetos que voltam: o guarda-sol murcho reaparece novo aos 54,3 s e o protetor muda de tamanho (56,3 e 57,8 s). Extra do supervisor: raios UV aparecem debaixo do guarda-sol, contra a fala.
+- Curtidas no Instagram: de 2,1% a 3,9% das views nos 11 vídeos fortes do 2 ao 25; 27, 31, 32 e 34 têm 1,2, 1,5, 1,0 e 1,6%. O 28 e o 33 também são baixos (0 e 0,5%). Causa desconhecida; reler com 48 h.
+- Vídeo 34: "parou de crescer" não vale antes de 30 h. Subiu pouco entre 2 h 30 e 5 h 15.
+
+### Reprovado
+
+- Perguntar "para onde caímos agora?" no lugar da pergunta de escolha: nada prova que ela gerou os 366 comentários do outro canal.
+
+### Leituras novas, 28/12, 19:21 a 19:24 (Windsor, idade da cópia não informada)
+
+- Instagram: 20 com 1.390; 21 com 1.478; 22 com 1.340; 23 com 1.289; 24 com 268; 25 com 1.312; 26 com 274; 27 com 1.553 (35 h); 28 com 196 e 24,9% de pulo (32 h); 29 com 247 e 28,2% (29 h); 30 com 253 e 35,6% (25 h); 31 com 1.239 e 30,1% (22 h); 32 com 1.178 e 22,4% (11 h); 33 com 212 e 26,8% (8 h); 34 com 1.416 e 15,9% (5 h 15); 35 com 38 e 32,3% (1 h 15). Envios: 0. 77 seguidores, seguindo 114.
+- Facebook: 20 com 997; 21 com 1.080; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.016; 27 com 219; 28 com 215; 29 com 215; 30 com 222 (fechou 24 h sem saltar); sem 24 h ainda: 31 com 211, 32 com 206, 33 com 293 (o supervisor leu 204, em cópia mais velha), 34 com 134 e 35 com 86. De 20 a 30, saltaram 4 de 11. 7 seguidores.
+- TikTok: 20 com 339; 23 com 394; 25 com 182; 28 com 199; 30 com 86; 33 com 82 (8 h); 35 com 20 (1 h 15). Segundos 5 e 10: 33 com 47 e 33%; 35 com 26 e 7% (só 82 e 20 views). 2 seguidores.
+- YouTube: números próprios não lidos nesta execução.
+- Pessoas novas comentando: nenhuma vista (a lista do Instagram tinha 2 h 57 de atraso).
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas), sistema solar e meia prontos, provas novas nas ideias 16 e 19. `SABEDORIA.md`: temas em outras línguas, comentários, curtidas e tamanho de roteiro.
+
+Quem trabalhou pior, segundo o supervisor: o agente 2 (percentual trocado, conta 8 vezes errada, cena impossível no pé e roteiros com metade das falas); as fontes dele são boas.
+Não conferido: amostras em russo, japonês e indonésio, inscritos dos canais, som, retenção e movimento contínuo do 35, segundos 5 e 10 do TikTok, seguidores, lista de comentários, duração real das falas novas, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
 ## 28/12/2026, 16:17 (4 pesquisadores e 1 supervisor)
 
 17 itens: 9 aprovados, 6 corrigidos, 2 reprovados. Busca no YouTube: espanhol (38 das 250 chamadas do Zapier).
