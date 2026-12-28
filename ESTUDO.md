@@ -2,6 +2,60 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 28/12/2026 (4:45, 1 pesquisador e 1 revisor)
+
+Foco: TikTok, a rede mais fraca. Dia de fechar quatro testes.
+
+| Rede | Soma de views (27/12 → 28/12) | Vídeos de ontem | Seguidores | Situação |
+|---|---|---|---|---|
+| Instagram (31) | 17.763 → 21.260 | 27 com 1.548; 31 com 1.204 em 7 h 30; 28, 29 e 30 com 190, 220 e 191 | 55 → 63; seguindo 91 → 100 | cresce, mas 3 dos 5 de ontem pararam |
+| YouTube (15) | 15.768 → 18.424 | 28 (curto) com 1.347 em 17 h; 30 (curto) com 1.178 em 10 h | 43 → 51 | mesmo patamar; recorde do 20, com 1.601 |
+| Facebook (31) | 7.775 → 9.696 | 27 a 31 entre 211 e 221; o 26 saltou para 1.009 | 4 → 7 | 4 saltos em 31 vídeos |
+| TikTok (16) | 1.983 → 2.571 | 28 com 188 em 17 h; 30 com 80 em 10 h | 2 em 27/12; hoje a leitura veio 0, provável falha | a mais fraca |
+
+YouTube lido na hora; as outras pelo Windsor. Compartilhamentos: 2 no YouTube e 0 no Instagram, no Facebook e no TikTok. Aplicação conferida em Publicados: curtos, comparação do Instagram e pergunta de escolha saíram como pedido.
+
+### Experimentos
+
+| Rede | Resultado | Decisão |
+|---|---|---|
+| Instagram, abertura com objeto | pulo de 31%, 22%, 42% e 40% (meta: 28% em 3 de 4) | falhou, fechado |
+| YouTube, título | 1.336, 1.262, 951 e 1.601 (meta: 1 acima de 2.500) | falhou, fechado |
+| TikTok, legenda | meta batida, mas busca com 0% e teste mal montado por mim | sem conclusão, fechado |
+| Facebook, legenda | 218, 181, 209 e 201, sem envio (meta: 2 acima de 300) | falhou, desfeito |
+| YouTube, curto | 3 de 4: 1.463, 1.347 e 1.178 (meta: 2 acima de 2.500 em 48 h) | 31/12; hoje nada indica vantagem |
+| Instagram, abertura caseira | comparação 1 de 4 | 02/01; começa hoje às 14:50 |
+| Pergunta que faz comentar | 1 pessoa nova em 9 vídeos | 30/12 |
+
+### O que aprendi
+
+1. Suspeita forte (6 vídeos por horário): às 14:50, nenhum passou de mil no Instagram, nem os 3 com até 30% de pulo. Não prova; o teste em curso alterna os horários.
+2. Indício (3 vídeos): astro mudado à vista no quadro 0 passou de 1.200 no Instagram nas 3 vezes.
+3. Medido: o começo do 30 foi o pior do TikTok (19% no segundo 5) e dos piores no Instagram (38% de pulo). Corda, antena e nave se confundem na imagem.
+4. De fora: no TikTok, 20 a 35 s não mostra vantagem. Mantida a duração.
+5. Facebook: nenhuma das duas hipóteses do salto ficou provada.
+6. ERRO MEU: eu ia dizer que o começo decide as views no YouTube, por causa do 20. O revisor mostrou que o 18 começou melhor que 13 e 15 e teve menos views.
+
+### Revisor
+
+8 itens: 2 aprovados (duração no TikTok; fechar os quatro testes, com ajuste na legenda do TikTok), 3 corrigidos, 3 reprovados (começo do YouTube como regra; abertura de mistério como regra; tema dos 5 s sem oxigênio).
+
+O que mais atrapalhou: 29, de 3 a 6 s quase a mesma imagem; 30, estrago difícil de entender e o primeiro pulo em Marte só perto dos 16 s; 31, explicação longa dos 16 aos 40 s.
+
+### Decisões
+
+- Facebook passa a abrir a legenda com a pergunta de escolha. TikTok mantém a legenda até acabar o teste de prazo.
+- Prazo do TikTok começa em 29/12 às 18:50, com "E se a sua nave furasse?".
+- Temas sugeridos para todas as vagas até 30/12 às 8:50, menos 29/12 às 21:50; fatos por conferir.
+- Medições de 26 e 27/12 e textos dos testes fechados passaram para `METRICAS.md`.
+
+### Próximos passos
+
+- 29/12: resultado do teste de entrega e aviso ao dono; foco em YouTube (tema e formato de série).
+- 30/12: decidir a pergunta. 31/12: decidir o curto.
+
+Buscas e leituras de fora: 40 de 100 (pesquisador 25, revisor 15), mais as consultas à API do YouTube. Links em `SABEDORIA.md`.
+
 ## 27/12/2026 (4:45, 1 pesquisador e 1 revisor)
 
 Foco: título e capa, com pesquisa no YouTube. `PESQUISA.md` ainda não existe: a pesquisa ao longo do dia começa hoje às 9:17.

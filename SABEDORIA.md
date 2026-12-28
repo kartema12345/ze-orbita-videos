@@ -4,7 +4,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Comprovado no Zé
 
-(nada ainda: os vídeos têm no máximo 6 dias)
+(nada ainda: os vídeos têm no máximo 7 dias)
 
 ## Indícios no Zé (faltam testes)
 
@@ -26,6 +26,10 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - YouTube, 0 views no começo não é falha (27/12, 1 vídeo): o curto 28 tinha 0 com 43 min no ar, 416 com 1 h 37 e 1.292 com 4 h 30. Esperar ao menos 2 h antes de suspeitar.
 - Facebook, com 24 h (27/12): de 20 a 26, 4 de 7 saltaram para perto de mil (20, 21, 22 e 26; o 26 foi de 428 a 531 com 17 h e 1.004 com 22 h) e 23, 24 e 25 pararam em 195 a 212. O tempo médio não separa os dois grupos. Causa desconhecida.
 - Facebook, leitura no Windsor (27/12): somar `blue_reels_play_count` e `fb_reels_replay_count` para comparar com leituras antigas; o primeiro sozinho agora vem sem replays e parece queda.
+- Instagram, horário (28/12, 31 vídeos): às 14:50, 0 de 6 passaram de mil, 3 deles com até 30% de pulo; às 8:50, 5 de 6 passaram e o outro fez 979; às 18:50, 4 de 6. Suspeita forte sobre as 14:50; o corte e os horários foram escolhidos depois dos dados. Com até 30% de pulo, 13 de 18 passaram de 950; acima, 0 de 13. O teste até 02/01 responde.
+- Instagram, astro mudado à vista (28/12, 3 vídeos): 22, 25 e 31 fizeram 1.340, 1.311 e 1.204 (este em 7 h 30). Palpite: a imagem do quadro 0 cumpre a pergunta. O 30, de corda, antena e nave confundidas, teve 38% de pulo e 19% no segundo 5 do TikTok, o pior dos 10.
+- Facebook, hipóteses de 26/12 (28/12): nenhuma das duas ficou provada. Com 24 h, saltou o 26 (planetas) e pararam 23 (planetas), 24 e 25. São 4 saltos em 31 vídeos.
+- YouTube, começo do 20 (28/12, 1 vídeo): o mais visto (1.601) tem índice de 0,65 a 0,53 nos primeiros segundos e 72% assistido. REPROVADO como regra: o 18 começou melhor que 13 e 15 e teve menos views (951).
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
 - YouTube, começo contra vídeos de duração parecida (27/12, 2 vídeos, 13 e 15): no índice do próprio YouTube, em que 0,5 é o típico, ficamos em 0,34 a 0,40 entre os segundos 2 e 9 e subimos para 0,55 a 0,69 da metade até uns três quartos. Indício: o que nos segura é o começo, não o meio nem o fim.
@@ -75,11 +79,12 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, abrir com objeto comum já dando errado na mão (24 a 25/12, 4 vídeos): 31%, 22%, 42% e 40% de pulo; meta de 28% em 3 de 4. Falhou: 1 de 4. Só pôr objeto em apuros não basta.
 - TikTok, legenda para busca com #aprendanotiktok (24 a 25/12, 4 vídeos): 3 de 4 bateram a meta, mas o teste foi mal montado, porque a hashtag já existia em todas as legendas. Sem conclusão. Lição para os próximos: conferir a partida antes de começar.
 
-- YouTube, título "E se você" + ação (24 a 25/12, 4 vídeos): 1.335, 1.253, 919 e 1.552, contra a meta de 1 acima de 2.500. A caminho de falhar, com decisão em 28/12. Mal montado: três vídeos anteriores já usavam o formato. Não testar título de novo no feed.
+- Facebook, primeira linha com o fato espantoso (24/12, 4 vídeos): 218, 181, 209 e 201, sem compartilhamento; meta de 2 acima de 300. Falhou e foi desfeito em 28/12.
+- YouTube, título "E se você" + ação (24 a 25/12, 4 vídeos): 1.336, 1.262, 951 e 1.601, contra a meta de 1 acima de 2.500. Falhou, fechado em 28/12. Mal montado: três vídeos anteriores já usavam o formato. Não testar título de novo no feed.
 
 ## Fila de testes
 
-1. YouTube: 4 vídeos de 25 a 35 s (autorizado; de 26 a 28/12, decisão em 31/12).
+1. YouTube: 4 vídeos de 25 a 35 s (em andamento, 3 de 4; decisão em 31/12). TikTok: prazo à vista, a partir de 29/12 às 18:50.
 2. Instagram: abertura caseira com efeito no corpo, 4 vídeos e 4 de comparação, de 27 a 31/12 (decisão em 02/01). O teste de ação do corpo em cada planeta ficou para depois.
 3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
 4. YouTube, após 31/12, na duração vencedora: 4 de objeto comum em lugar extremo contra 4 de catástrofe (como está na PAUTA). Astro mudado perdeu prioridade em 27/12: ver "Lido em 27/12".
@@ -113,7 +118,18 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Datas do céu: no Dossiê Cósmico (mediana de 91 mil), 8 de 18 vídeos de calendário passaram de 5 vezes a mediana, contra 2 de 30. Ganham as listas de datas e a superlua; os só de eclipse ficaram perto da mediana. É 1 canal grande.
 - Duração: AstroLab1 (criado em 04/12, em espanhol) tem mediana perto de 37 a 40 mil com vídeos de 75 s; rebote.infinito, 908 com 31 s. Curto não é condição para crescer.
 
+## Lido em 28/12/2026 (TikTok)
+
+- Duração: em contas com menos de mil seguidores (Virlo, 38.872 vídeos; amostra favorece vídeo já visto), índice de 1,31 até 15 s, 0,95 de 15 a 30 s, 0,84 de 30 a 60 s e 0,92 de 1 a 3 min. No Buffer (1,1 milhão), acima de 60 s tem alcance mediano 70% maior que 10 a 30 s. Associação, sem controle conhecido por tamanho de conta. Encurtar para 20 a 35 s não tem apoio. https://virlo.ai/data/how-long-should-a-tiktok-be , https://buffer.com/resources/longer-tiktoks-get-more-views-data/
+- Tamanho das coisas: em 11,4 milhões de posts, mediana de 459 a 506 views em qualquer frequência; os 10% melhores começam em 3.722 a 14.401. Não separa por tamanho de conta. A nossa mediana, em 10 vídeos, é 226. https://buffer.com/resources/how-often-should-you-post-on-tiktok/
+- REPROVADO como regra: "abrir com mistério e explicar só depois dos 5 s". A página (https://virlo.ai/data/viral-hooks ) não define mistério e mede views, não retenção.
+- REPROVADO: "5 segundos sem oxigênio" como prazo. Os 5 s são inventados, e criança pode imitar prendendo a respiração.
+- Prazo na tela: nenhuma prova direta, a favor ou contra. O teste segue porque a dúvida é real.
+- Envios: um mestrado (5.645 vídeos de grandes criadores, só o resumo lido) liga surpresa e medo a mais envios, com efeito baixo. Palpite para o Zé. https://knowledge.uchicago.edu/records/rs03s-c0f50
+
 ## Ferramentas
+
+- Facebook no Windsor: por vídeo, pedir `video_post_id` ou `reels_permalink_url`; com `post_id`, as reproduções vêm 0. (28/12)
 
 - COTAS (27/12, 19:21): o Zapier parou ao bater 250 chamadas no dia (limite do período de teste do plano Pro, somando a conta toda; volta às 21:00 de Brasília), e a leitura do YouTube pelo Windsor também esgotou a cota (volta às 5:00). Quem lê o YouTube deve pedir vários ids de uma vez (até 50 em `videos`) e evitar `search`, para sobrar para a produção.
 
