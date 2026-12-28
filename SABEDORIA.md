@@ -29,6 +29,8 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, horário (28/12, 31 vídeos): às 14:50, 0 de 6 passaram de mil, 3 deles com até 30% de pulo; às 8:50, 5 de 6 passaram e o outro fez 979; às 18:50, 4 de 6. Suspeita forte sobre as 14:50; o corte e os horários foram escolhidos depois dos dados. Com até 30% de pulo, 13 de 18 passaram de 950; acima, 0 de 13. O teste até 02/01 responde.
 - Instagram, astro mudado à vista (28/12, 3 vídeos): 22, 25 e 31 fizeram 1.340, 1.311 e 1.204 (este em 7 h 30). Palpite: a imagem do quadro 0 cumpre a pergunta. O 30, de corda, antena e nave confundidas, teve 38% de pulo e 19% no segundo 5 do TikTok, o pior dos 10.
 - Facebook, hipóteses de 26/12 (28/12): nenhuma das duas ficou provada. Com 24 h, saltou o 26 (planetas) e pararam 23 (planetas), 24 e 25. São 4 saltos em 31 vídeos.
+- Instagram, meio do dia (28/12, 31 vídeos): às 11:50 também rende pouco: 1 de 6 acima de mil, mediana de 199. Com até 30% de pulo, passaram de mil 1 de 5 vídeos das 11:50 e 14:50, contra 11 de 13 dos outros horários. Suspeita: o corte veio depois dos dados, e tema e horário estão misturados. Não mudar antes de 02/01; na decisão, olhar também as 11:50.
+- Instagram, astro mudado (28/12): o 31 parou em 1.214 com 12 h, já com 1.204 em 7 h 30.
 - YouTube, começo do 20 (28/12, 1 vídeo): o mais visto (1.601) tem índice de 0,65 a 0,53 nos primeiros segundos e 72% assistido. REPROVADO como regra: o 18 começou melhor que 13 e 15 e teve menos views (951).
 - YouTube, meio do começo (corrigido em 26/12): em 5 vídeos, a curva fica plana até 4,4 a 5 s e depois cai rápido, sempre no mesmo segundo. Pelos nossos dados, a curva usa só as views engajadas: o trecho plano pode ser efeito da medição e NÃO prova boa abertura. A queda depois dele vale entre quem ficou. O tempo mínimo não está escrito na ajuda do YouTube.
 - YouTube, abertura: views engajadas divididas por views dão 43% a 60% em 7 vídeos (1: 57%, 2: 60%, 3: 53%, 4: 52%, 5: 43%, 6: 49%, 10: 52%). Medida auxiliar: replay também baixa essa conta. (26/12/2026)
@@ -126,6 +128,13 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - REPROVADO: "5 segundos sem oxigênio" como prazo. Os 5 s são inventados, e criança pode imitar prendendo a respiração.
 - Prazo na tela: nenhuma prova direta, a favor ou contra. O teste segue porque a dúvida é real.
 - Envios: um mestrado (5.645 vídeos de grandes criadores, só o resumo lido) liga surpresa e medo a mais envios, com efeito baixo. Palpite para o Zé. https://knowledge.uchicago.edu/records/rs03s-c0f50
+
+## Lido em 28/12/2026 (horário e temas, 9:17)
+
+- Horário no Instagram: Buffer (9,6 milhões de posts, 23/09/2026) e Metricool (24,4 milhões, 01/07/2026) apontam o começo da noite para engajamento, sem separar Brasil nem conta pequena. A maior média de views por Reel da Metricool é à meia-noite (25.159, contra 15.928 às 18h). Nada provam sobre as 14:50. Não repetir a busca. https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram , https://metricool.com/pt/melhor-horario-para-postar-instagram/
+- YouTube, duas Luas (em português, 14 a 27/12): 67 mil num canal de 351 inscritos, 22 vezes a mediana, e 46 mil em outro, 1,9 vez. Contra: mediana de 1.240 em 39 vídeos (amostra de um agente, sem conferência). Tema disputado. https://youtu.be/H5lF1b3hViI
+- REPROVADO: contar como fato que a Terra já teve duas Luas. É hipótese de 2011, sem prova.
+- Medir o estouro contra a mediana da mesma fase do canal: um vídeo de 218 mil dá 44 vezes a mediana geral, mas umas 10 vezes a dos vídeos feitos depois de um sucesso de 3,4 milhões.
 
 ## Ferramentas
 

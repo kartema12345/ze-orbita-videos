@@ -2,6 +2,50 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 28/12/2026, 9:17 (4 pesquisadores e 1 supervisor)
+
+15 itens: 7 aprovados, 7 corrigidos, 1 reprovado. Busca no YouTube: português (32 das 250 chamadas do Zapier).
+
+### Aprovados
+
+- Visto, vídeo 32: de 1,8 a 5,2 s a imagem para. Marte não apaga mais e o Zé fica na mesma pose; o código confirma. Efeito na retenção: hipótese.
+- Visto, coisas na frente: no 31, riscos de vento cruzam rosto e tronco (57 a 59,5 s); no 32, a ponta do lápis passa sobre o capacete (10,3 a 10,5 s) e as opções da pergunta cobrem Netuno e Júpiter (14,5 s).
+- Melhorias de 27/12: sem trégua, sim nos dois (no 32, com a pausa acima); nada atravessa o Zé, não nos dois; imagem livre, em parte no 31 e não no 32; o que sumiu não volta, em parte no 31 e não no 32; boca, sim nos dois (16 quadros). A da boca saiu da lista.
+- Medido, Instagram: o 31 parou (1.204 em 7 h 30, 1.214 em 12 h). O 32 tinha 198 com 1 h 08 e, na leitura do supervisor, 243, com 11,7% de pulo: provisório, julgar com 24 h.
+- Leituras das redes (abaixo).
+- Sol em cada planeta: sinal misto, 131.008 em espanhol (https://youtu.be/s9hEuhTozks ) e 3 vídeos em português de 1.327 a 2.634 (estes, não conferidos).
+- Duas Luas: não usar marés de "milhares de pés" nem de "um quilômetro"; a nossa conta não sustenta.
+
+### Corrigidos
+
+- Vídeo 32: de 43 a 49 s aparece um Júpiter inteiro, e aos 50 s ele volta raspado. Quem foi estragado aparece estragado em todas as cenas, até alguém consertar.
+- Bronzear em cada planeta: pronto na fila, para hoje às 18:50. Mudou: a cadeira gruda no Zé, em vez de derreter embaixo dele, como o tobogã do 26; "7 vezes" vale só para UVB e UVC.
+- Duas Luas: pronto na fila, para hoje às 21:50. Mudou: uma Lua se perde em cerca de 1 de 3 simulações, e não na metade; remo no lugar do balde; ninguém anda na lama.
+- Fundo do mar: ideia 16 da fila, só de 30/12 em diante. Hipótese.
+- Dormir e café: manter, com título mais estranho. Palpite. Um vídeo de café em Marte fez 25.137, igual à mediana do canal (https://youtu.be/bSiGz-qPJ0c ).
+- Meio do dia no Instagram: a suspeita inclui as 11:50 (ver `SABEDORIA.md`).
+- Estudos de horário: não provam nada sobre as 14:50 (ver `SABEDORIA.md`).
+
+### Reprovado
+
+- "A Terra já teve duas Luas?" como fato: é hipótese de 2011, e o título repete dois vídeos já publicados por outros.
+
+### Leituras novas, 28/12, 9:22 (Windsor, idade da cópia não informada)
+
+- Instagram: 20 com 1.390; 21 com 1.476; 22 com 1.340; 23 com 1.289; 24 com 268; 25 com 1.311; 26 com 274; 27 com 1.549 (25 h); 28 com 195 e 25,0% de pulo (22 h); 29 com 232 e 28,4% (16 h); 30 com 198 e 37,4% (15 h); 31 com 1.214 e 29,8% (12 h); 32 com 198 e 14,4% (1 h). Envios: 0. 68 seguidores, seguindo 107.
+- Facebook: 20 com 997; 21 com 1.079; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.012; 27 com 218 (fechou 24 h sem saltar); 28 com 213; 29 com 214; 30 com 222; 31 com 211; 32 com 67 (1 h). De 20 a 27, saltaram 4 de 8.
+- TikTok: 20 com 339; 23 com 393; 25 com 182; 28 com 191 (22 h); 30 com 81 (15 h). Segundo 5: 44, 41, 36, 40 e 21% (não conferido pelo supervisor). 2 seguidores: o 0 das 4:50 era falha de leitura.
+- YouTube: números próprios não lidos nesta execução.
+- Pessoas novas comentando nos vídeos 23 a 32: 1, no Instagram (vídeo 30), já contada às 4:50. O contador do 30 marca 3 e a lista mostra 2.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (4 linhas), bronzear e duas Luas prontos, ideia 16. `SABEDORIA.md`: meio do dia, horário, duas Luas.
+
+Quem trabalhou pior, segundo o supervisor: o agente 1, que chamou de fato real uma hipótese e não avisou que o vídeo concorrente usa a mesma suposição da nossa ficha. O agente 2 errou menos: generalizou 6 simulações e repetiu a cena do tobogã.
+Não conferido: medianas dos temas do agente 1 (39, 22 e 12 vídeos), estudos sobre quantas luas a Terra aguenta (bloqueados), texto original das páginas (lidas por resumo automático), segundos 5 e 10 do TikTok, som, movimento contínuo e retenção, aviso de punição (o Windsor não mostra).
+
 ## 27/12/2026, 19:17 (4 pesquisadores e 1 supervisor)
 
 14 itens: 5 aprovados, 9 corrigidos, 0 reprovados. Busca no YouTube: francês, alemão, turco, italiano e indonésio, interrompida pela cota do Zapier.
