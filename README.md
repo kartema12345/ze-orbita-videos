@@ -96,3 +96,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v34/` gera o vídeo 34, "E se você abrisse um refrigerante no espaço?" (64 s). Mesmos comandos, trocando `v1` por `v34`; antes, `v34/build.py` monta o `main.js` a partir de `v34/cenas.js`, da base do `v33` e do sanduíche do `v29`. `v34/capa.py` gera a capa, `v34/chk.py` confere as cenas e `v34/junta.sh` junta as partes com o som (neste vídeo, também troca as cenas "sanduba" e "truque", refeitas: uso no topo do arquivo).
+
+
+`gerador/v35/` gera o vídeo 35, "E se você tentasse se bronzear em cada planeta?" (62 s). Mesmos comandos, trocando `v1` por `v35`; antes, `v35/build.py` monta o `main.js` a partir de `v35/cenas.js` e da base do `v34`. `v35/capa.py` gera a capa, `v35/chk.py` confere as cenas e `bash v35/junta.sh a b '' saida.mp4` junta as partes com o som.
