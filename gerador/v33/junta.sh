@@ -1,0 +1,4 @@
+# junta as partes com o som e recomprime (rodar dentro de gerador/); troca a cena "foguete", refeita em d.mp4 (cd.mp4 no curto).
+# bash v33/junta.sh a b '' d F0 F1 saida.mp4 | bash v33/junta.sh ca cb c cd F0 F1 saida_curto.mp4   (F0 e F1: quadros do trecho refeito)
+ffmpeg -y -v error -i v33/mix$3.wav -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=44100,alimiter=limit=0.58:level=0" -c:a aac -b:a 192k v33/a$3.m4a
+ffmpeg -y -v error -i v33/$1.mp4 -i v33/$2.mp4 -i v33/$4.mp4 -i v33/a$3.m4a -filter_complex "[0:v][1:v]concat=n=2:v=1,fps=24,split[p][q];[p]trim=end_frame=$5,setpts=PTS-STARTPTS[x];[q]trim=start_frame=$6,setpts=PTS-STARTPTS[z];[2:v]fps=24,setpts=PTS-STARTPTS[y];[x][y][z]concat=n=3:v=1,fps=24[v]" -map "[v]" -map 3:a -c:v libx264 -preset medium -b:v 4500k -maxrate 7000k -bufsize 12000k -pix_fmt yuv420p -c:a copy -movflags +faststart ../videos/$7
