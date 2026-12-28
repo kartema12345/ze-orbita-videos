@@ -1,0 +1,4 @@
+# junta as partes com o som e recomprime (rodar dentro de gerador/); troca duas cenas refeitas: "sanduba" (e.mp4) e "truque" (d.mp4).
+# bash v34/junta.sh E0 E1 D0 D1 saida.mp4   (quadros de comeco e fim de cada trecho refeito)
+ffmpeg -y -v error -i v34/mix.wav -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=44100,alimiter=limit=0.58:level=0" -c:a aac -b:a 192k v34/a.m4a
+ffmpeg -y -v error -i v34/a.mp4 -i v34/b.mp4 -i v34/e.mp4 -i v34/d.mp4 -i v34/a.m4a -filter_complex "[0:v][1:v]concat=n=2:v=1,fps=24,split=3[p][q][r];[p]trim=end_frame=$1,setpts=PTS-STARTPTS[x];[q]trim=start_frame=$2:end_frame=$3,setpts=PTS-STARTPTS[y];[r]trim=start_frame=$4,setpts=PTS-STARTPTS[z];[2:v]fps=24,setpts=PTS-STARTPTS[e];[3:v]fps=24,setpts=PTS-STARTPTS[d];[x][e][y][d][z]concat=n=5:v=1,fps=24[v]" -map "[v]" -map 4:a -c:v libx264 -preset medium -b:v 4500k -maxrate 7000k -bufsize 12000k -pix_fmt yuv420p -c:a copy -movflags +faststart ../videos/$5
