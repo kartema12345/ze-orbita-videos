@@ -2,6 +2,57 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 29/12/2026, 16:17 (4 pesquisadores e 1 supervisor)
+
+22 itens: 12 aprovados, 8 corrigidos, 2 reprovados. Busca no YouTube: espanhol (34 chamadas ao Zapier, somando os agentes e o supervisor).
+
+### Aprovados
+
+- Terra perto do Sol, sinal misto: 38.881, 23 vezes a mediana (https://youtu.be/sf8lV0dgo34 ), contra 1.660 no mesmo canal e tema. Manter "MUITO mais perto" em 02/01.
+- Nave furada: manter o roteiro. Um vídeo em espanhol fez 38.163 (https://youtu.be/7LVZ_N9kjKM ; mediana do canal sem conferência), mas é o mistério do furo de broca.
+- Três Terras no céu: 119.694 (https://youtu.be/oAfFPbDI3dA ; mediana sem conferência). Só ideia, 1 canal.
+- Eclipse de 06/02 não aparece em todo o Brasil: pela conta de dois agentes, Tabatinga, Benjamin Constant e São Gabriel da Cachoeira ficam fora (https://absoluteeclipse.eu/pt/pages/solar-eclipses-in/brazil e https://time.now/tabatinga/eclipses/). `PAUTA.md` corrigida.
+- Terra com anéis: ideia para 31/12 às 18:50 (item 25), sem fatos conferidos.
+- Visto, vídeo 39: a legenda cobre o pé, objeto da pergunta, em boa parte de 34,6 a 42 s e de 58,3 s ao fim.
+- Visto, vídeo 39, regras: estrago no quadro 0, segundo estrago aos 6,0 s, pergunta aos 14,5 s, despedida de 4,1 s. Braços no corte, mão com objeto e nada atravessando o Zé deram certo.
+- Leituras das redes e alertas (abaixo).
+- Medido, teste da casa: 34 com 16,1% de pulo (26 h), 37 com 24,6% (8 h) e 39 com 25,9% (2 h). Abaixo da meta de 28%, mas só o 34 tem 24 h.
+- Facebook, rotina sem gravidade (hipótese): 21, 33 e 34 acima de 300, contra 3 dos outros 12 com 24 h. O 37 e o 39 testam amanhã.
+- Falha de Shorts com 0 views: reconhecida em 21/12, sem data de conserto (pela imprensa). Efeito em nós: palpite.
+- Etiqueta de IA no Instagram: manter.
+
+### Corrigidos
+
+- Céu de 2027: ficha pronta (item 24). Sinal de 264.213 (https://youtu.be/vqyPoMFRvtk ). Mudou: horas saem da fala, porque variam com a região; número só depois dos 9 s; "quase todo" o Brasil; anel de 2028 só em Manaus.
+- Ano-Novo duas vezes: ficha pronta (item 23). Mudou: pergunta mais curta, pilha de camisas no lugar do varal, Samoa e Kiribati na legenda, contraprova do voo.
+- Ângulo do Ano-Novo: o forte em espanhol é "onde já é 2027" (1.359.003 e 122.443, mesmo canal), e não o voo (11 vídeos, até 4.708). Entra na fala e na legenda, não na abertura.
+- Marte no lugar da Lua: só reserva.
+- Vídeo 39, cabeça e olhos: pulam em 1 quadro aos 1,3, 3,9, 15,4 e 36,1 s, porque `lk` troca seco (`gerador/v39/cenas.js`, linhas 121 a 131 e 143). Também nos cortes.
+- Vídeo 39, presilhas: entram sem aviso, de 35,5 a 36,2 s. A soltura, aos 58,8 s, está clara.
+- YouTube, 38: 253 e depois 248 views nas duas leituras com umas 4 h 30 no ar: parado por enquanto. Comparar com normais, não com o 28, que é curto.
+
+### Reprovados
+
+- "Qual data cai perto do seu aniversário?": seria uma segunda pergunta no mesmo vídeo.
+- Lavar roupa no espaço: seria a quarta cena de roupa em três dias.
+
+### Leituras novas, 29/12, 16:21 a 16:23 (Windsor, idade da cópia não informada; YouTube na hora)
+
+- Instagram: 20 com 1.395; 21 com 1.478; 22 com 1.340; 23 com 1.289; 24 com 269; 25 com 1.312; 26 com 274; 27 com 1.554; 28 com 200; 29 com 247; 30 com 256; 31 com 1.239; 32 com 1.197 e 22,6% de pulo (32 h); 33 com 691 e 21,8% (29 h); 34 com 1.430 e 16,1% (26 h); 35 com 163 e 32,3% (22 h); 36 com 129 e 38,1% (19 h); 37 com 984 e 24,6% (8 h); 38 com 442 e 27,4% (5 h 15); 39 com 230 e 25,9% (2 h 07, cedo). Envios: 0. 82 seguidores, seguindo 116.
+- Facebook: 20 com 997; 21 com 1.081; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.020; 27 com 219; 28 com 215; 29 com 216; 30 com 222; 31 com 211; 32 com 206; 33 com 599; 34 com 448 (26 h); sem 24 h ainda: 35 com 214, 36 com 205, 37 com 216, 38 com 133 e 39 com 50. 8 seguidores.
+- TikTok: 20 com 339; 23 com 394; 25 com 182; 28 com 203; 30 com 92; 33 com 136 (29 h); 35 com 71 (22 h); 38 com 48 (5 h 15). Segundos 5 e 10: 33 com 45 e 32%; 35 com 26 e 14%; 38 com 24 e 10%. 2 seguidores.
+- YouTube: 20 com 1.628; 23 com 1.467; 25 com 1.236; 28 com 1.428; 30 com 1.244; 33 com 1.222; 35 com 957; 38 com 253. A meta do 38 é 300 em 6 h: reler às 17:50 e não reenviar.
+- Pessoas novas comentando nos vídeos 30 a 39: nenhuma além da já contada (textos com 2 h 56 de atraso).
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média (máximo de 2,8, no Facebook).
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas); itens 23 e 24 prontos; duas falas trocadas no sistema solar (hoje, 21:50); eclipse corrigido; item 25 criado. Falta roteiro: Terra com anéis (31/12 às 18:50), tema de 02/01 e prazos 2 a 4 do TikTok. `SABEDORIA.md`: céu com data, Ano-Novo, falha de Shorts.
+
+Quem trabalhou pior, segundo o supervisor: o agente 2 (horas faladas contra a própria tabela, pergunta longa, varal repetido), sem falha grave. O agente 1 omitiu um vídeo de 122 mil. Melhor: o agente 3.
+Não conferido: redes na fonte pelo supervisor (só as contas), amostras do agente 1 fora de três canais, segunda fonte dos voos, Tabatinga em mapa da NASA, som do 39, duração real das falas novas, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
+
 ## 29/12/2026, 12:17 (4 pesquisadores e 1 supervisor)
 
 15 itens: 9 aprovados, 5 corrigidos, 1 reprovado. Busca no YouTube: inglês (37 chamadas ao Zapier, somando supervisor e coordenador).

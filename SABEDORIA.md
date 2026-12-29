@@ -200,6 +200,15 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, curtidas: alcançar mais gente que não segue não explica sozinho a queda (2,92% do 1 ao 26 e 1,35% do 27 ao 36; views de não seguidores já eram uns 96%). Causa desconhecida; os vídeos passam de mil mesmo assim: não mudar nada por isso.
 - Conta própria contra a fonte: a frase "apaga todos os cartões da metade do caminho até a Lua" está num museu, mas a nossa conta dá 14 militeslas contra perto de 400. Quando a conta e a fonte brigam, mudar a fala para o que as duas aguentam.
 
+## Lido em 29/12/2026 (16:17: YouTube em espanhol e falha de Shorts)
+
+- Céu com data, segundo sinal: "5 fechas de 2027" fez 264.213 num canal de 887 inscritos (cerca de 100 vezes a mediana; no canal, céu com data tem mediana de 15.850 em 10, contra 1.908 em 14). Contra: 26 vídeos do tema, mediana de 2.590 (amostra de um agente), e a superlua de 22/01, 1.350 em outro canal. https://youtu.be/vqyPoMFRvtk
+- Ano-Novo: "onde já é 2027" fez 1.359.003 e 122.443, no mesmo canal de 5.220 inscritos; o voo que volta de ano, em espanhol, até 4.708 em 11 vídeos. Contra: outros 30 de Ano-Novo, mediana de 1.438 (amostra de um agente). https://youtu.be/UABXheCVNA0
+- Terra perto do Sol: 38.881 (23 vezes a mediana) e 1.660, no mesmo canal; 20 vídeos do tema, mediana de 2.519 (amostra de um agente). Sinal misto. https://youtu.be/sf8lV0dgo34
+- Hora de céu muda com a região do Brasil: falar "ao escurecer" ou "no fim da madrugada" e deixar as horas por cidade na legenda. O eclipse de 06/02 não aparece no extremo oeste do Amazonas.
+- YouTube, 0 views: a falha de Shorts com 0 views ou queda repentina foi reconhecida em 21/12, sem data de início nem de conserto (pela imprensa; o aviso oficial não abriu). Os vídeos 4 e 5 saíram em 22/12: ligação é palpite. Não apagar, não reenviar e não julgar tema por um vídeo lento. https://www.buzzincontent.com/news/youtube-shorts-showing-0-views-youtube-confirms-glitch-and-says-a-fix-is-coming-12932544
+- Instagram (02/12, pela imprensa): conteúdo de IA realista sem etiqueta perde recomendação; desenho claramente estilizado não precisa dela. Manter a nossa. https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+
 ## Ferramentas
 
 - YouTube Analytics pelo Zapier: a curva (`elapsedVideoTimeRatio`) dá erro 400 com `maxResults`. No Instagram do Windsor não existe `comment_media_id`: usar `media_id`. (29/12)
@@ -212,4 +221,4 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 
 
-- Datas da falha de Shorts com 0 views e se ela atingiu os vídeos 4 e 5: https://support.google.com/youtube/thread/482113939 (o texto não abriu).
+- Quando a falha de Shorts com 0 views começou e se já foi consertada (reconhecida em 21/12): https://support.google.com/youtube/thread/482113939 (o texto não abre; não insistir).

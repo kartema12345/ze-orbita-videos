@@ -73,13 +73,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 12:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 16:17)
 
-- Troca de fase sem pulo: cada fase começa na última posição da anterior; misturar braço, tronco, pés e objeto por 0,2 s, no corte e no MEIO da cena (falha: 38, de 9,67 a 9,71 s, e três tábuas, aos 7,9, 8,3 e 8,8 s). Hoje: fita, tubo e relógio (18:50); corda, lençol e cesto (21:50).
-- Mão e objeto juntos: calcular primeiro a pose já misturada e só depois prender o objeto nela (falha: 37; no 38 deu certo até soltar).
-- Mudança grande sempre à vista: mostrar 0,5 s dela ou dizer na fala (falha: 38, colher e morro reaparecem no alto no corte de 13,54 s). Hoje: ida à cápsula (18:50). Tamanho e estrago pelo tempo total; nada volta limpo.
-- Explicação com acontecimento: no máximo 2 falas seguidas sem algo novo; barra ou gráfico mexe até o fim da fala (falha: 38, barra parada de 29,8 a 31,9 s).
-- Nada passa na frente nem através do Zé (falha: 38, balde no braço aos 32,2 s). Ação e base de comparação acima de 1.390 px: a legenda cobriu a barra da Terra de 28,4 a 31,9 s.
+- Olhar sem pulo: misturar `lk` (cabeça e olhos) e expressão por 0,2 s, no meio da cena e no corte; hoje só os braços são misturados (falha: 39, aos 1,3, 3,9, 15,4 e 36,1 s; `gerador/v39/cenas.js`, linhas 121 a 131 e 143). Às 18:50: furo, Nina e relógio. Às 21:50: corda e cesto.
+- Chão acima da legenda: objeto da ação ou da pergunta acima de 1.390 px (falha: 39, legenda no pé de 34,6 a 42 s e no fim). Às 18:50: fita rolando (10,2 a 11,3 s). Às 21:50: cesto tombando (10 a 12 s).
+- Mudança grande à vista: mostrar por 0,5 s ou dizer na fala, também quando algo se conserta (falha: 39, presilhas entram sem aviso de 35,5 a 36,2 s). Às 18:50: porta fechando. Às 21:50: varal envergando antes de arrebentar. Nada volta limpo.
+- Explicação com acontecimento: no máximo 2 falas da Nina seguidas sem algo novo; a das 21:50 já foi trocada na ficha (item 8).
+- Troca de fase: corda, lençol, cesto e fita começam na última posição da fase anterior; a cortina do 39 rasgou em 1 quadro (11,25 s).
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -270,9 +270,9 @@ Próximas:
   - "E se você soltasse fogos em cada planeta?" (fora do teste do Instagram; 30/12 às 18:50). PRONTO em 29/12: usar a ficha do item 21 da fila, que vale acima do que segue. Fatos lidos: fogos queimam sem ar, porque levam o próprio oxidante; no espaço não há som, a cor fica mais fraca e breve e eles vão mais longe (https://www.popsci.com/science/article/2013-06/fyi-fyi-what-would-happen-if-you-shot-fireworks-space e https://www.sciencefocus.com/space/fireworks-in-space); em Marte subiriam bem mais (https://www.inverse.com/science/33501-how-would-a-firework-work-on-mars). Para Vênus e gigantes gasosos ainda falta fonte. Segurança: o Zé nunca segura nem acende fogos; usa botão, de longe, e a fala diz que fogos são coisa de profissional.
   - Fogos, abertura sugerida em 29/12 (hipótese): cachorro caramelo já debaixo da mesa, orelha baixa, fogos na janela. "Nina! Ele não aguenta esse barulho!" Zé procura um planeta onde fogos não façam barulho; o cachorro fica em casa, seguro. Sem conselho veterinário e sem copiar o título nem a toca do outro canal. Sinal: 2,02 milhões, 35 vezes a mediana do canal (https://youtu.be/gyAd_5LxHtM ), mas é canal de 120 mil inscritos, com outros estouros sem fogos; é público de bicho. Fogos no espaço, 4 vídeos: até 1.323 (amostra de um agente).
   - "E se você passasse a virada na estação espacial?": em 24 h a estação dá cerca de 16 voltas e comemora 16 vezes; a hora oficial lá é a UTC, então a virada oficial é às 21 h de 31/12 em Brasília (https://www.nasa.gov/blogs/spacestation/2014/12/31/happy-new-year-16-times-on-space-station).
-- 01/01/2027, O CÉU DE 2027 (ideia de 27/12; 1 vídeo, até 11:50): "O que vai acontecer no céu em 2027?", com Zé e Nina e 4 ou 5 datas que dê para ver do Brasil, cada uma com dia, mês e hora na tela. Base: no canal Dossiê Cósmico, 8 de 18 vídeos de datas passaram de 5 vezes a mediana, contra 2 de 30 dos outros; é 1 canal, muito maior que o nosso. O público pergunta a hora. NÃO copiar datas daquele canal: uma delas é contestada nos comentários. Conferir todas em https://eclipse.gsfc.nasa.gov/OH/OH2027.html, https://science.nasa.gov/eclipses/future-eclipses e timeanddate.com; data sem fonte fica fora. No eclipse do Sol, pôr o aviso de segurança. Fora dos testes. REFORÇO de 29/12: usar "O que dá para ver DO BRASIL no céu em 2027?", abrindo com 06/02 (parcial em todo o Brasil, anel só no extremo sul). Um vídeo do eclipse de 02/08 fez 355.819 num canal de 508 inscritos com mediana de 1.146 (https://youtu.be/MHxjUsIauGg ), e 48 de 100 comentários lidos perguntam se dá para ver de onde moram. Contra: 50 vídeos do tema, mediana de 1.152 (amostra de um agente). O de 02/08 não seria visto aqui, segundo a imprensa: confirmar na NASA antes de dizer. Hora e cidade só com fonte; aviso do filtro ISO 12312-2. FALTA ROTEIRO.
+- 01/01/2027, O CÉU DE 2027 (PRONTO em 29/12: usar a ficha do item 24 da fila, que vale acima do que segue; 1 vídeo, até 11:50): "O que vai acontecer no céu em 2027?", com Zé e Nina e 4 ou 5 datas que dê para ver do Brasil, cada uma com dia, mês e hora na tela. Base: no canal Dossiê Cósmico, 8 de 18 vídeos de datas passaram de 5 vezes a mediana, contra 2 de 30 dos outros; é 1 canal, muito maior que o nosso. O público pergunta a hora. NÃO copiar datas daquele canal: uma delas é contestada nos comentários. Conferir todas em https://eclipse.gsfc.nasa.gov/OH/OH2027.html, https://science.nasa.gov/eclipses/future-eclipses e timeanddate.com; data sem fonte fica fora. No eclipse do Sol, pôr o aviso de segurança. Fora dos testes. REFORÇO de 29/12: usar "O que dá para ver DO BRASIL no céu em 2027?", abrindo com 06/02 (parcial em quase todo o Brasil, anel só no extremo sul). Um vídeo do eclipse de 02/08 fez 355.819 num canal de 508 inscritos com mediana de 1.146 (https://youtu.be/MHxjUsIauGg ), e 48 de 100 comentários lidos perguntam se dá para ver de onde moram. Contra: 50 vídeos do tema, mediana de 1.152 (amostra de um agente). O de 02/08 não seria visto aqui, segundo a imprensa: confirmar na NASA antes de dizer. Hora e cidade só com fonte; aviso do filtro ISO 12312-2. FALTA ROTEIRO.
 - 02/01/2027, TERRA MAIS PERTO DO SOL (periélio), às 23h38 de Brasília, a cerca de 147,1 milhões de km (https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html e https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/). 1 vídeo em 02/01, até 11:50: "E se a Terra chegasse MUITO mais perto do Sol?", com o fato real do dia. Explicar que o verão vem da inclinação, não da distância. Conferir os números do cenário. Opção de 29/12: a Terra para na órbita e cai no Sol em uns 65 dias (conta nossa), com o calor crescendo à vista; 100.185 views, 8 vezes a mediana (https://youtu.be/z2G7TrMZyDY ); contra: outros 7, mediana de 1.536 (amostra de um agente).
-- 06/02/2027, sábado de Carnaval, ECLIPSE DO SOL: parcial em todo o Brasil e anel completo só no extremo sul (Santa Vitória do Palmar e Chuí). É a melhor data do canal: preparar 3 vídeos entre 03 e 06/02. Conferir horário e cobertura por região em timeanddate.com ou NASA. Não usar a lista de cidades do anel da imprensa (o Olhar Digital inclui Paraná e Criciúma, o que não bate com o dado acima). Em TODOS, dizer na fala e na legenda que não se olha para o Sol sem filtro próprio (ISO 12312-2): óculos escuros, chapa de raio X e celular não protegem.
+- 06/02/2027, sábado de Carnaval, ECLIPSE DO SOL: parcial em QUASE todo o Brasil (corrigido em 29/12: pela nossa conta, não aparece em Tabatinga, Benjamin Constant e São Gabriel da Cachoeira, e quase nada no extremo oeste do Acre) e anel completo só no extremo sul (Santa Vitória do Palmar e Chuí). É a melhor data do canal: preparar 3 vídeos entre 03 e 06/02. Conferir horário e cobertura por região em timeanddate.com ou NASA. Não usar a lista de cidades do anel da imprensa (o Olhar Digital inclui Paraná e Criciúma, o que não bate com o dado acima). Em TODOS, dizer na fala e na legenda que não se olha para o Sol sem filtro próprio (ISO 12312-2): óculos escuros, chapa de raio X e celular não protegem.
 - 09/02/2027, CARNAVAL: 1 vídeo (confete e serpentina no vácuo ou em cada planeta).
 - 28/03 PÁSCOA (chocolate em cada planeta). 12/04 primeiro humano no espaço. 09/05 DIA DAS MÃES. 12/06 DIA DOS NAMORADOS. 24/06 SÃO JOÃO (fogueira e balão em cada planeta; na Terra, soltar balão é crime e perigoso: dizer). 30/06 Dia do Asteroide. 20/07 chegada à Lua. 08/08 DIA DOS PAIS. 04/10 primeiro satélite. 12/10 DIA DAS CRIANÇAS. 31/10 HALLOWEEN. 25/12 NATAL.
 
@@ -295,14 +295,14 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Não repetir: borracha nem planeta apagado (32).
    - Quadro 0: quintal claro. Uma parede de poeira marrom encosta nas costas do Zé e já sujou metade do lençol branco no varal. "Nina! Minha roupa limpa!" 0 a 5 s: mesmo lugar, a sujeira avança pelo lençol; aos 3 s, o varal enverga. "Voltei 4,6 bilhões de anos! Essa nuvem ia virar o Sol!" 5 a 9 s: a corda arrebenta para longe do Zé e a roupa cai. 10 a 12 s: o cesto tomba. Tudo segue sujo até o fim.
    - Pergunta (13 a 16 s): "Roupa limpa: guarda ou deixa na cadeira?" Zé: "Eu deixo na cadeira!" Nina: "Eu guardo! Cadeira não é armário!"
-   - Meio: "Se ela não desaba, não tem Sol, nem Terra, nem varal!" "E o que fez ela desabar?" "Talvez uma estrela que explodiu ali perto! O empurrão espremeu a nuvem!" "No meio, apertou tanto que o hidrogênio começou a virar hélio. Nasceu o Sol!" "E o que sobrou em volta foi grudando, até virar planeta!" "A Terra é feita de sobra?!" "Numa galáxia estudada, só dois ou três por cento do gás dessas nuvens vira estrela!" "Lá, uma nuvem dura uns dez milhões de anos, e quase todo o gás não vira nada!" "Um quilômetro cúbico de uma nuvem dessas pesa como um grãozinho de areia! Exagerei na poeira!"
+   - Meio: "Se ela não desaba, não tem Sol, nem Terra, nem varal!" "E o que fez ela desabar?" "Talvez uma estrela que explodiu ali perto! O empurrão espremeu a nuvem!" Zé: "Espremeu que nem pano de chão?!", com o lençol torcendo. "No meio, apertou tanto que o hidrogênio começou a virar hélio. Nasceu o Sol!" "E o que sobrou em volta foi grudando, até virar planeta!" "A Terra é feita de sobra?!" "Numa galáxia estudada, só dois ou três por cento do gás dessas nuvens vira estrela!" Zé: "E o resto do gás?" Nina: "Quase tudo não vira nada!" "Um quilômetro cúbico de uma nuvem dessas pesa como um grãozinho de areia! Exagerei na poeira!"
    - Virada: "Então eu nem existia?" "As peças dos seus ossos, sim! Vieram de estrelas mais velhas que o Sol!" "Sujei o lençol de mim?!"
    - Fim, até 5 s: "Me segue, que eu vou lavar tudo de novo! Eu deixo na cadeira! E você?"
    - Fatos: a nuvem de 4,6 bilhões de anos, o desabamento (a estrela que explodiu é só "talvez"), o Sol e os planetas (https://spaceplace.nasa.gov/solar-system-formation/). De 2 a 3% da MASSA das nuvens vira estrela, e não de 2 a 3% das nuvens; vida de uns 10 milhões de anos; os dois números são da galáxia NGC 300 (https://www.uni-heidelberg.de/en/newsroom/galaxies-cosmic-cauldrons). Elementos dos ossos (https://nasa.gov/general/how-are-we-made-of-star-stuff-we-asked-a-nasa-expert-episode-58); não citar cálcio nem ferro como se estivessem na página.
    - Conta nossa, com outra nuvem, a Barnard 68: 2 sóis em 12.500 UA de RAIO (https://arxiv.org/html/0809.1457v1) dão 0,14 mg por km³, um grão de uns 0,5 mm.
    - Não dizer o que haveria no lugar do sistema solar: não há fonte. Sinal de público fraco (ver `PESQUISA.md`).
    - Segurança: poeira longe do rosto; Nina: "Poeira de verdade? Entra em casa!" Descrição: poeira densa, quintal no passado e varal arrebentando são exagero.
-   - Tempo: estimado só por contagem, umas 186 palavras (os de 62 a 64 s têm de 182 a 212). Medir na gravação.
+   - Tempo: estimado só por contagem, umas 186 palavras (os de 62 a 64 s têm de 182 a 212). Medir na gravação. Em 29/12, 16:17, duas falas trocadas para não haver 3 explicações seguidas; cesto tombando acima de 1.390 px.
    - Títulos: "E se o sistema solar nunca tivesse existido?" (recomendado) / "A nuvem que ia virar o Sol sujou meu lençol" / "As peças dos seus ossos são mais velhas que o Sol" / "Sem Sol, sem Terra e sem varal"
 9. (feito: pular corda, vídeo 30, em 27/12)
 10. (feito: qual planeta você apagaria, vídeo 32, em 28/12)
@@ -325,11 +325,11 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Conta nossa: furo de 2 cm em cabine de 10 m³. O ar chega a 490 mmHg (como a uns 3.550 m de altitude) em 70 s no caso ideal e em 83 s no mais realista: dizer "uns setenta segundos". É o limite usado para a tripulação da Estação, NÃO prazo de desmaio: não dizer que o Zé apagaria.
    - Fatos: na Estação, com 10 minutos ou menos de reserva, param de procurar e se abrigam; furo visível e alcançável leva remendo; o ouvido estalando pode ser a primeira pista (https://robertthirsk.ca/2015/09/25/crew-response-to-rapid-station-depressurization/). A 5.500 m, a consciência útil dura 20 a 30 min, ou menos após queda rápida (https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1.pdf). Não mostrar dedo tapando o furo: um cosmonauta negou (https://phys.org/news/2018-09-cosmonaut-space-station-hole-calm.pdf).
    - Quadro 0: nave pousada na Lua, nada flutua. Zé com roupa de bordo, SEM capacete (com ele não haveria perigo). Ao lado dele, nunca na frente, a tira do papel higiênico sai pelo furo e aparece lá fora, na janela. O furo não cresce. "Nina! O espaço roubou meu papel higiênico!"
-   - 0 a 5 s: mesmo lugar, o rolo afina à vista. 2,6 s: "Uns setenta segundos, Zé! A nave furou!" 3 s: cronômetro 1:10, em tempo real. O tubo vazio fica girando até o fim. 6 a 7,4 s: a prateleira cai ao lado. 10,2 a 11,3 s: a fita de reparo cai e rola para longe.
+   - 0 a 5 s: mesmo lugar, o rolo afina à vista. 2,6 s: "Uns setenta segundos, Zé! A nave furou!" 3 s: cronômetro 1:10, em tempo real. O tubo vazio fica girando até o fim. 6 a 7,4 s: a prateleira cai ao lado. 10,2 a 11,3 s: a fita de reparo cai e rola para longe, acima de 1.390 px (a legenda cobre o chão).
    - Pergunta (12,9 s): "Acabou o papel: grita ou se vira?" Zé: grita. Nina: se vira. Os dois no plano.
    - Meio: "O espaço não suga, Zé! É o ar daqui que empurra!" "Se dá pra ver e alcançar, põem um remendo!" "Mas a fita sumiu!"
    - Virada (34 s): "Então para! Lá, com dez minutos ou menos, ninguém procura mais: todo mundo se abriga!" Uns 40 s: "Dez minutos?! A gente tem trinta segundos!" Vão para a cápsula.
-   - 47 a 48 s: porta fechada, relógio para em 0:25. "Sobrou ar como o de uma cidade a uns dois mil metros!" "Meu ouvido estalou!"
+   - 47 a 48 s: a porta fecha à vista, por 0,5 s, e o relógio para em 0:25. "Sobrou ar como o de uma cidade a uns dois mil metros!" "Meu ouvido estalou!"
    - Fim (60,8 a 64,4 s): "Me segue, que eu preciso de outro rolo! Eu grito! E você?"
    - Segurança: ninguém tapa o furo com o corpo nem prende a respiração. Descrição: tempo é estimativa nossa; a regra da Estação foi adaptada; papel puxado de longe é exagero.
    - Títulos: "E se a sua nave furasse?" (recomendado) / "70 segundos com a nave furada" / "Um furo de 2 cm na nave" / "Minha nave furou na Lua". Não usar "O espaço não suga: ele faz pior": é falso.
@@ -553,9 +553,143 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Descrição: "Magnetar é um tipo de estrela de nêutrons. O Museu de Ciência de Boston fala em metade do caminho até a Lua; para cartão de banco, nossa conta pede mais perto. Supomos 100 bilhões de teslas. Gravidade e calor desligados são faz de conta, e o arrasto dos metais é exagero. Não teste ímã no seu cartão."
    - Patinho: no telhado da cabine, à direita. Capa: "ESMAGOU O MEU CARRO!"
    - Títulos: "E se o ímã mais forte do universo chegasse perto da Terra?" (recomendado) / "O ímã que apagaria todos os cartões da Terra" (é a faixa, não o chip) / "E se um magnetar ficasse entre a Terra e a Lua?" / "O pior desse ímã não é o ímã" / "Do tamanho de uma cidade, com mais massa que o Sol"
-23. DATA: E se você comemorasse o Ano-Novo duas vezes? FALTA ROTEIRO (sugestão de 29/12, para 31/12 às 11:50, no lugar da virada na estação). Voo de Samoa a Samoa Americana: 35 min, sai em 01/01 e chega em 31/12 (https://www.aeroroutes.com/eng/261224-2627flights). Virada do roteiro: a estação dá cerca de 16 voltas em 24 h. Sinal: voo que pousa antes de decolar, 103.284 em 38 h, 16 vezes a mediana (https://youtu.be/uxIe35hel2Y ), e fogos vistos do espaço em cada fuso, 185.205, 28 vezes (https://youtu.be/tq-RS6AhAyA ); os dois são do mesmo canal, de 29 mil inscritos. Contra: "quem recebe o Ano-Novo primeiro" fez 2.698. Hipótese; roteiro e cenas próprios.
+23. E se você comemorasse o Ano-Novo duas vezes? PRONTO (29/12, 16:17, já com as correções do supervisor), DATA, para 31/12 às 11:50, 4 redes, EXP: nenhum. 202 palavras, uns 63 s estimados: medir na gravação.
+   - Vaga: 31/12 tem 3 envios no YouTube e no TikTok, e o das 11:50 é um deles. DATA é pulada na ordem do teste do YouTube; 11:50 fica fora do teste do Instagram; sem prazo, não conta no do TikTok. É o 2º vídeo de Ano-Novo, o limite de data grande. Tem de sair até 11:50.
+   - Sinal (hipótese de 1 canal de 29 mil inscritos): voo que pousa antes de decolar, 103.284, 16 vezes a mediana (https://youtu.be/uxIe35hel2Y ); fogos em cada fuso, 185.205, 28 vezes (https://youtu.be/tq-RS6AhAyA ). Contra: "quem recebe o Ano-Novo primeiro", 2.698, e 11 vídeos em espanhol do mesmo voo, máximo de 4.708. Em espanhol o forte é "onde já é 2027": 1.359.003 (https://youtu.be/UABXheCVNA0 ) e 122.443, no mesmo canal. Números de 29/12, 12:17, não relidos agora.
+   - Não repetir: terraço, toalha, copos, cachorro e "festa ou sofá" (21, na véspera); bolo e chapéu (14); mar puxado e plataforma (38); bola de ar ou objeto flutuando sem peso (37 e 39).
+   - Quadro 0: gramado verde de ilha, manhã clara, palmeiras, pista curta de grama ao fundo, placa "SAMOA, 1º DE JANEIRO". Um "2027" inflável gigante, vermelho e dourado, já tombado e murcho; o 7 está pela metade, com a ponta encostada no ombro do Zé, longe do rosto. Zé de camisa florida, mãos na cabeça. Tenda de palha com frutas à direita. Caixa da pergunta no alto, sem cobrir o 7.
+   - Dois estragos dos primeiros 9 s: (1) o "2027" murcha sem parar, de 0 a 5 s; aos 2 s o 7 se solta e sai voando pelo ar que escapa. (2) De 4 a 6,3 s o 7 dá voltas e derruba a tenda, longe dos dois; as frutas rolam.
+   - Ação (depois de 10,5 s, adiantar cada tempo em 1,3 s, como nas falas)
+      - 0 a 6,3 s, mesmo lugar; aos 2 s, mudar o enquadramento e seguir o 7 com a câmera.
+      - 8,8 s: aviãozinho coral de faz de conta, sem nome nem marca, hélice girando ao fundo. Ninguém chega perto da hélice.
+      - 10,5 s: Zé abre a mala, só com roupa suja; caixa com as duas opções.
+      - 16,9 s: decolagem vista de fora; cartão "SAI: 1º JAN / POUSA: 31 DEZ".
+      - 21,8 s: dentro da cabine, os dois sentados e de cinto; a folhinha de parede vira sozinha de 1º para 31.
+      - 27,6 s: de cima, duas ilhas e uma linha tracejada brilhante no mar; o avião cruza e muda de cor.
+      - 33,2 s: relógio do Zé parado na mesma hora e, ao lado, dois calendários com dias diferentes. 36 s: a linha pula para o outro lado de Samoa; o quadradinho "SEX 30" cai do calendário aos 41,2 s.
+      - 43,8 s: Samoa Americana, areia clara; o céu escurece à vista, em 0,5 s ou mais. Segundo "2027", azul, já em pé. 51 s: ele murcha igual ao primeiro.
+      - 52,5 s: a estação passa como ponto brilhante; corte para a Terra girando, com contador de 1 a 16 que anda até 59 s. 56,1 s: pilha de dezesseis camisas dobradas (varal, não: é do vídeo do sistema solar).
+      - O 7 rasgado e a folhinha virada seguem estragados até o fim. Fogos: nenhum.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! O meu Ano-Novo murchou!
+      - 1,8 Zé: Ih! Olha o sete! Ele tá fugindo!
+      - 4,0 Nina: Sai daí! Ele vai bater na tenda!
+      - 6,3 Zé: Lá se foi a tenda! Quero outra virada!
+      - 8,8 Nina: Dá tempo! Pega aquele aviãozinho!
+      - 10,5 (PERGUNTA) Zé: Na virada: roupa branca ou a que tiver limpa?
+      - 13,3 Zé: Eu vou com a que tiver limpa!
+      - 15,6 Nina: Eu, de branco! Aqui já é primeiro de janeiro! O avião pousa em trinta e um de dezembro!
+      - 20,8 Zé: Pousa antes de sair?! Ei! A folhinha voltou sozinha!
+      - 23,6 Nina: Só no calendário! O voo leva trinta e cinco minutos!
+      - 26,6 Nina: Entre Samoa e Samoa Americana passa a linha que troca a data!
+      - 30,2 Zé: E o meu relógio? Nem mexeu!
+      - 32,2 Nina: É a mesma hora! Só que no dia anterior!
+      - 34,9 Nina: E Samoa já trocou de lado! Em dois mil e onze, dormiu na quinta e acordou no sábado!
+      - 40,2 Zé: Justo a sexta?!
+      - 41,3 Nina: Sumiu do calendário deles!
+      - 42,7 Zé: Escureceu! Feliz Ano-Novo de novo!
+      - 44,4 Zé: Ganhei um dia de vida!
+      - 46,1 (VIRADA) Nina: Não! O seu corpo viveu as mesmas horas! Você só trocou a folhinha!
+      - 50,0 Zé: Ih! Murchou outra vez!
+      - 51,4 Nina: Olha lá no alto! A estação espacial passa pela virada dezesseis vezes!
+      - 55,0 Zé: Dezesseis?! Haja roupa limpa!
+      - 56,5 Nina: Cada volta na Terra cruza a meia-noite!
+      - 58,7 (FIM) Zé: Me segue, que eu vou atrás da terceira! Eu vou com a limpa! E você?
+   - Caixa da pergunta: BRANCO ou A QUE TIVER LIMPA. Zé: a que tiver limpa. Nina: branco.
+   - Instagram, 1ª linha: "Na virada: roupa branca ou a que tiver limpa?" Comentário do canal: "Eu vou com a que tiver limpa 😅 e vocês?" Na legenda, depois da pergunta: "Em Samoa já é 2027 desde as 8h de Brasília. Em Kiribati, desde as 7h." (é o ângulo que rendeu lá fora; não abrir o vídeo com ele)
+   - Fatos, com o que a página diz
+      - Voos: a lista traz seis voos de Samoa para a Samoa Americana que saem em 01/01/2027 e chegam em 31/12/2026, de 7h30 com chegada 8h05 até 13h30 com chegada 14h05. A página não escreve a duração: 35 min é a conta, com 24 h de diferença. É horário programado, pode mudar. https://www.aeroroutes.com/eng/261224-2627flights
+      - Fuso: Samoa em UTC+13, Samoa Americana em UTC-11, 24 h; Samoa teve horário de verão de 2010 a 2021. Em 2011 passou de quinta, 29/12, para sábado, 31/12. Eram 25 h só no horário de verão; hoje são 24 h. https://en.wikipedia.org/wiki/Time_in_Samoa (enciclopédia aberta; bate com a base de fusos do computador; a notícia de 2011, https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/ , apareceu na busca e não foi aberta).
+      - Estação: a NASA diz que a tripulação comemora 16 vezes, e que o ano começa oficialmente para ela à meia-noite UTC. https://www.nasa.gov/blogs/spacestation/2014/12/31/happy-new-year-16-times-on-space-station
+   - Contas nossas (Python)
+      - 01/01 às 7h30 em Samoa até 31/12 às 8h05 na Samoa Americana: 35 min.
+      - Meia-noite de 2027 em hora de Brasília: Samoa, 31/12 às 8h; UTC (estação), 31/12 às 21h; Samoa Americana, 01/01 às 8h.
+      - O primeiro desses voos sai às 15h30 de 31/12 em Brasília: na hora da publicação, ainda não saiu. Não dizer "já voou".
+      - Uma volta da estação, a 420 km (hipótese): 92,8 min, ou 15,5 por dia. Por isso "cerca de 16" na descrição.
+      - As duas capitais: uns 127 km em linha reta.
+   - Exagero: "2027" que voa, folhinha que vira sozinha, linha brilhante, estação e camisas.
+   - NÃO dizer: "voltou no tempo" como fato; "25 horas"; que Samoa é o primeiro lugar a virar o ano (outra ilha vira 1 h antes); que a Samoa Americana é a última; que a tripulação festeja de verdade a cada volta; nome da companhia ou do avião; que dá para ir e voltar no mesmo dia.
+   - Segurança: ninguém enche balão, põe plástico no rosto nem anda na pista; cinto no voo; sem fogos nem bebida.
+   - Descrição: "Horários programados, podem mudar. A diferença entre Samoa e Samoa Americana é de 24 h. A estação dá umas 15 a 16 voltas por dia. 35 minutos: conta nossa a partir dos horários."
+   - Patinho: na cesta de frutas da tenda, à direita, até 4 s; depois rola junto e para no gramado.
+   - Capa: "MURCHOU O MEU ANO-NOVO!"
+   - Convite: "Me segue, que eu vou atrás da terceira!" Despedida de uns 4,4 s.
+   - Títulos: "E se você comemorasse o Ano-Novo duas vezes?" (recomendado) / "O voo que sai em 2027 e pousa em 2026" / "Dá pra viver o dia 31 de dezembro duas vezes?" / "O país que dormiu na quinta e acordou no sábado" / "Eles passam pela virada 16 vezes"
+   - Certeza: alta para datas, fuso e 2011; alta para 16 (NASA); média para os horários do voo, de uma página só. Hipótese: que o tema renda.
 
-TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (FEITO, vídeo 39); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA, item 21, PRONTO); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, ímã mais forte do universo (item 22, PRONTO); 31/12 às 11:50, Ano-Novo duas vezes (DATA, item 23, FALTA ROTEIRO; reserva: virada na estação). 31/12 às 18:50, teste 1 de 4 do YouTube, de preferência com um astro: tema a escolher. Procurar também 3 temas com prazo de verdade para o teste do TikTok.
+24. O que dá para ver DO BRASIL no céu em 2027? PRONTO (29/12, 16:17, já com as correções do supervisor), DATA, para 01/01/2027 às 11:50, 4 redes, EXP: nenhum. 205 palavras, uns 63 s estimados: medir na gravação.
+   - Vaga: em 01/01 são 3 envios no YouTube e no TikTok, e o das 11:50 é um deles. DATA não conta no teste do YouTube nem no do Facebook, que começa nesse dia. Sem prazo: não conta no TikTok.
+   - CORREÇÃO PARA A PAUTA: "parcial em todo o Brasil" está errado. Por duas contas nossas, o extremo oeste do Amazonas (Tabatinga, Benjamin Constant, São Gabriel da Cachoeira) e a pontinha oeste do Acre não veem nada. Dizer "quase todo o Brasil", também nos 3 vídeos de fevereiro.
+   - Sinal: eclipse de 02/08, 355.819 num canal de 508 inscritos (https://youtu.be/MHxjUsIauGg ), com 48 de 100 comentários perguntando se dá para ver de onde moram. Contra: 50 vídeos do tema, mediana de 1.152. Números de 29/12, 12:17, não relidos. Em espanhol, "5 fechas de 2027" fez 264.213, cerca de 100 vezes a mediana, num canal de 887 inscritos (https://youtu.be/vqyPoMFRvtk ); contra, 26 vídeos do tema com mediana de 2.590 (amostra de um agente) e a superlua de 22/01 com 1.350 em outro canal. Responder "do Brasil" é hipótese.
+   - Não repetir: Sol que some (01), dois sóis (12), duas Luas (36), Terra girando ao contrário (20).
+   - Quadro 0: rua de bairro enfeitada para o Carnaval, tarde clara, casas amarelas e verdes, confete no chão, sem marca. Um painel de papelão em forma de Sol, com rosto, já amassado: uma Lua enorme de papel machê está enfiada nele, tampando um pedaço, e dois raios estão no chão. Zé de fantasia laranja, ao lado, mãos na cabeça. O Sol de verdade fica fora do quadro.
+   - Dois estragos dos primeiros 9 s: (1) a Lua afunda no painel sem parar, de 0 a 4 s. (2) De 4,3 a 6 s ela rola de novo e o painel cai para trás, longe dos dois; os raios saltam e o confete sobe.
+   - Ação (de 40 s em diante, adiantar 0,8 s, como nas falas)
+      - 0 a 8 s, mesmo lugar; aos 2,3 s, mudar o enquadramento. Nenhum número antes de 9 s.
+      - 8 s: Nina projeta um céu na parede; o Sol leva uma "mordida". Cartão "06/02, SÁBADO", só aos 9,2 s.
+      - 12,7 s: um despertador cai da bolsa do Zé e toca; caixa com as duas opções.
+      - 21,6 s: mapa do Brasil escurecendo do sul para o norte; pontinha do oeste sem sombra; anel só no extremo sul. Horas por região na tela, uma linha por vez (tabela abaixo).
+      - 24,7 s: Zé põe óculos de festa. 26,6 s: Nina tira, grande X vermelho; aparecem os óculos de eclipse. Texto "ISO 12312-2". Ninguém olha para o Sol em nenhuma cena.
+      - 30,2 s: fim da tarde, a Lua cheia nasce atrás das casas e deixa a rua prateada. Cartão "22/01, AO ANOITECER".
+      - 36,3 s: madrugada num campinho de futebol de bairro; riscos no céu. Cartão "06/05, 3h ÀS 5h (SP, RIO, BRASÍLIA)". 41 s: um risco passa, Zé se abaixa e senta no confete. 42,4 s: grãozinho ampliado.
+      - 44,4 s: Vênus, bem brilhante, e Marte, pequeno e avermelhado, sobre os telhados a oeste. Cartão "24/11, AO ESCURECER".
+      - 48,5 s: Zé abre uma cadeira de praia na rua. 51,3 s: globo, com a sombra passando pela Europa e pelo norte da África, longe do Brasil. 54,1 s: a cadeira fecha sozinha, com o Zé em pé e as mãos longe.
+      - 55,8 s: cartão "26/01/2028", anel sobre Manaus (só Manaus: em Tabatinga as fontes divergem). O painel amassado e os raios caídos seguem no chão até o fim.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! A Lua amassou o meu Sol!
+      - 2,3 Zé: Ih! Ela tá rolando de novo!
+      - 4,3 Nina: Cuidado! Lá vai o painel!
+      - 6,0 Zé: Caiu tudo! E era só enfeite!
+      - 8,0 Nina: E vai acontecer de verdade! Em seis de fevereiro, a Lua tampa um pedaço do Sol!
+      - 12,7 (PERGUNTA) Zé: Céu bonito: acorda de madrugada ou vê a foto depois?
+      - 15,7 Zé: Eu vejo a foto!
+      - 17,1 Nina: Eu, de madrugada! Mas esse é de dia!
+      - 19,6 Zé: E dá pra ver do Brasil?
+      - 21,6 Nina: De quase todo! O anel completo, só no extremo sul!
+      - 24,7 Zé: Então eu olho de óculos escuros!
+      - 26,6 Nina: Nunca! Só com óculos próprios pra eclipse! Nem uma olhadinha sem eles!
+      - 30,2 Nina: Antes, em vinte e dois de janeiro, a maior Lua cheia do ano!
+      - 34,1 Zé: Olha ela nascendo! Essa pode olhar!
+      - 36,0 Nina: Seis de maio, no fim da madrugada: chuva de meteoros, sem Lua pra atrapalhar!
+      - 40,2 Zé: Vai cair em mim?!
+      - 41,6 Nina: São grãozinhos! Queimam lá no alto!
+      - 43,6 Nina: Vinte e quatro de novembro, logo depois de escurecer: Vênus e Marte quase encostados!
+      - 47,7 Zé: E o eclipse total de agosto? Armei a cadeira!
+      - 50,5 (VIRADA) Nina: Pode desarmar! Do Brasil, não dá pra ver nada!
+      - 53,3 Zé: Nada?! Ai, a cadeira fechou!
+      - 55,0 Nina: Guarda os óculos! Em janeiro de dois mil e vinte e oito, tem anel no Amazonas!
+      - 59,7 (FIM) Zé: Me segue, que eu te aviso antes! Eu vejo a foto! E você?
+   - Caixa da pergunta: MADRUGADA ou FOTO. Zé: foto. Nina: madrugada.
+   - Instagram, 1ª linha: "Pra ver o céu: acorda de madrugada ou vê a foto depois?" Comentário do canal: "Eu vejo a foto 😅 e vocês?"
+   - AS DATAS (hora de Brasília)
+      - 06/02, sábado, eclipse do Sol. Tabela nossa, começo / máximo / fim / parte do Sol coberta: Chuí 10h57 / 12h44 / 14h26 / 86%, com anel; Porto Alegre 11h07 / 12h57 / 14h38 / 83%; São Paulo 11h31 / 13h21 / 14h59 / 78%; Rio 11h40 / 13h30 / 15h05 / 84%; BH 11h46 / 13h36 / 15h10 / 76%; Brasília 11h51 / 13h38 / 15h12 / 57 a 58%; Salvador 12h17 / 14h01 / 15h29 / 74%; Recife 12h38 / 14h16 / 15h40 / 71%; Fortaleza 12h46 / 14h21 / 15h42 / 53%; Belém 12h45 / 14h12 / 15h28 / 26%; Manaus 12h37 / 13h45 / 14h47 / 8%; Rio Branco 11h53 / 13h01 / 14h07 / 7%. Em Manaus, tirar 1 h; em Rio Branco, 2 h, para a hora local.
+      - 22/01, Lua cheia mais próxima do ano. Olhar para o leste logo depois do pôr do Sol. Nasce: Chuí 20h10, São Paulo 19h22, Brasília 19h14, Recife 18h08, Manaus 19h46, Rio Branco 20h28. Cheia exata às 9h17 da manhã; a noite de 21 também serve.
+      - 06/05, Eta Aquáridas. Melhor hora: Sul, Sudeste e Centro-Oeste, 3h às 5h; Nordeste, 2h às 4h; Amazonas e Acre, 4h às 6h. Longe de luz.
+      - 24/11, Vênus e Marte. Olhar para o oeste depois do pôr do Sol. Por volta de: Sudeste e Centro-Oeste, 19h; Sul, 19h30; Nordeste, 17h45 a 18h30 (no Recife somem às 19h17); Pará, 18h30; Manaus, 19h20; Acre, 20h.
+      - 02/08, eclipse total: NÃO se vê do Brasil.
+   - Fatos, com o que a página diz
+      - 06/02: a NASA dá máximo às 16h UT, anular, ponto de máximo no Atlântico Sul; a página não fala do Brasil. https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+      - Cidades do Brasil: Rio 84% às 13h29, Porto Alegre 83%, São Paulo 77,9%, Manaus 7,5%; na lista, só Santa Vitória do Palmar fica na faixa do anel, por uns 2 min 29 s. É loja de óculos, com dados da NASA; a nossa conta bate, com diferença de até 1 ponto. https://absoluteeclipse.eu/pt/pages/solar-eclipses-in/brazil
+      - Segurança: "NEVER safe to look directly at the sun without solar eclipse glasses". https://www.space.com/stargazing/solar-eclipses/annular-solar-eclipse-2027-everything-you-need-to-know-about-the-ring-of-fire-on-feb-6 (a norma ISO 12312-2 vem da PAUTA; a página não cita.)
+      - Janeiro, maio, agosto e novembro: a Lua cheia mais próxima de 2027 em 21 e 22/01; Eta Aquáridas na manhã de 06/05, até cerca de 60 por hora, sem Lua; eclipse total de 02/08 no sul da Europa e norte da África; Vênus e Marte em 24 e 25/11, melhor no Hemisfério Sul. https://earthsky.org/tonight/best-stargazing-of-2027-top-events/
+      - Segunda fonte: Lua cheia às 12h17 UTC de 22/01, Eta Aquáridas em 06/05 e Vênus perto de Marte em 25/11. https://starwalk.space/en/news/astronomical-events-calendar-2027
+      - Anel de 26/01/2028 no Brasil: na lista de https://absoluteeclipse.eu/pt/pages/solar-eclipses-in/brazil ; a nossa conta dá anel em Manaus, por uns 7 min.
+   - Contas nossas (Python, biblioteca de astronomia ephem): Lua de 22/01 a 357.644 km, uns 13% maior no céu que a cheia mais distante, de 18/07; Vênus e Marte a 0,31 grau em 24/11, menos que a largura da Lua, e 0,5 em 25/11; 02/08 abaixo de zero nas 23 cidades testadas, inclusive Noronha.
+   - Reserva, se quiserem trocar uma data: 12/05, por volta de 19h30, Lua a cerca de 1 grau de Júpiter (conta nossa; a segunda fonte dá 1,2 grau na noite de 12 para 13/05).
+   - Hora falada, não: ela muda com a região (às 19h, no Recife, Vênus está a 4 graus do horizonte e, no Acre, ainda há Sol; às 3h, no Acre, o ponto de onde saem os meteoros nem nasceu). As horas ficam na legenda, por região.
+   - NÃO dizer: "todo o Brasil"; anel no Paraná, em Criciúma ou no Rio; "Lua gigante"; quantos meteoros a pessoa verá (60 por hora é céu ideal); que os planetas se encostam (é só do nosso ponto de vista); hora sem "de Brasília" na tela; os eclipses fracos da Lua de 20/02 e 17/08 como espetáculo.
+   - Segurança, na fala e na legenda: "Nunca olhe para o Sol sem óculos próprios para eclipse (ISO 12312-2). Óculos escuros, chapa de raio X, celular e câmera não protegem. Criança, só com adulto." Óculos riscado ou furado não serve, nem em 2028. Madrugada na rua, só com adulto.
+   - Descrição: "Horas de Brasília. 06/02: no extremo oeste do Amazonas e do Acre, não aparece ou quase não aparece. Porcentagens e horários por cidade: conta nossa, conferida com a lista de cidades. Vênus e Marte só parecem próximos."
+   - Legenda (todas as redes): as 4 datas em linhas curtas, com a hora, para a pessoa salvar.
+   - Patinho: na janela da casa amarela, à esquerda, de 0 a 8 s.
+   - Capa: "MORDERAM O MEU SOL!" (o painel já amassado)
+   - Convite: "Me segue, que eu te aviso antes!" Cumprir com os vídeos de 03 a 06/02. Despedida de uns 3,9 s. Trocar o cenário nesses vídeos e no de 09/02, para não repetir a rua de Carnaval.
+   - Títulos: "O que dá para ver DO BRASIL no céu em 2027?" (recomendado) / "4 datas de 2027 para olhar o céu do Brasil" / "O Sol vai levar uma mordida em fevereiro" / "O eclipse de 2027 que dá para ver do Brasil" / "Esse eclipse famoso você NÃO vai ver daqui"
+   - Certeza: alta para 06/02, 22/01, 06/05 e 24/11; média para o limite oeste do eclipse, que é só conta nossa: conferir Tabatinga em mapa da NASA. "Grãozinhos que queimam no alto": conhecimento geral, sem página aberta. Hipótese: que o tema renda.
+
+25. E se a Terra tivesse anéis? (ideia de 29/12, para 31/12 às 18:50, teste 1 de 4 do YouTube, 4 a 8 s; FALTA ROTEIRO e nenhum fato conferido. Astro mudado à vista: 22, 25 e 31 passaram de 1.200 no Instagram, mas o 36 fez 129 em 19 h. Não repetir a varanda nem o gelo do 31. Reserva: Marte no lugar da Lua, que seria a terceira troca igual.)
+
+TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (FEITO, vídeo 39); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA, item 21, PRONTO); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, ímã mais forte do universo (item 22, PRONTO); 31/12 às 11:50, Ano-Novo duas vezes (DATA, item 23, PRONTO; reserva: virada na estação). 31/12 às 18:50, teste 1 de 4 do YouTube: Terra com anéis (item 25, FALTA ROTEIRO). 01/01 às 11:50: céu de 2027 do Brasil (DATA, item 24, PRONTO). Procurar também 3 temas com prazo de verdade para o teste do TikTok.
 
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
