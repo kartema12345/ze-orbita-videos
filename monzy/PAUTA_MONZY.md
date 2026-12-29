@@ -13,6 +13,14 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Só hashtag ligada ao vídeo, nada de tema alheio. O YouTube ignora todas acima de 60, e excesso ou hashtag enganosa pode tirar o vídeo da busca (https://support.google.com/youtube/answer/6390658). Até 3 aparecem junto do título.
 - Vídeo já enviado: editar pelo Windsor (update_video_details, conta 254098, só `description`). O postador não edita.
 
+## O CRIADOR TAMBÉM JOGA (dono, 29/12/2026, vale para todos os próximos Shorts)
+
+- Na parte do Monzy, dizer na fala E mostrar na tela: o criador do Monzy também é jogador e tira as dúvidas da galera. Dois caminhos: mensagem no painel do Monzy, ou a live dele na Twitch, canal OFHAAB (nome corrigido pelo dono: ofhaab, com O na frente; não é fhaab), onde geralmente está ao vivo o dia todo.
+- Fala modelo: "E o criador também joga: tira sua dúvida no painel do Monzy, ou na live, no canal Ofhaab, na Twitch." Na voz, escrever "Ô Fáb". Na tela: "O CRIADOR TAMBÉM JOGA" e "Dúvidas: painel do Monzy ou Twitch: OFHAAB" (só o nome, sem link).
+- Dizer "quase sempre em live"; nunca "ao vivo agora" nem prometer resposta na hora. Encurtar o resto do Monzy para a parte dele ficar em até 12 s e o Short em até 50 s.
+- Descrição: a mesma informação, sem link. Comentário: linha própria com https://www.twitch.tv/ofhaab.
+- Os Shorts 20, 21 e 22 já estavam enviados: levam isso só na descrição e no comentário.
+
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
 - LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
