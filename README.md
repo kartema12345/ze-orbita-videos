@@ -105,3 +105,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v37/` gera o vídeo 37, "E se a gravidade sumisse na hora do café?" (66 s). Mesmos comandos, trocando `v1` por `v37`; antes, `v37/build.py` monta o `main.js` a partir de `v37/cenas.js` e da base do `v34`. `v37/capa.py` gera a capa, `v37/chk.py` confere as cenas e `v37/junta.sh` junta as partes com o som (neste vídeo, também troca as cenas "copo" e "dez", refeitas: uso no topo do arquivo).
+
+
+`gerador/v38/` gera o vídeo 38, "E se uma colher de estrela de nêutrons caísse no mar?" (63 s). Mesmos comandos, trocando `v1` por `v38`; antes, `v38/build.py` monta o `main.js` a partir de `v38/cenas.js`, da base do `v34` e da colher do `v20`. `v38/capa.py` gera a capa, `v38/chk.py` confere as cenas e `bash v38/junta.sh saida.mp4` junta as partes com o som (neste vídeo, também troca a cena "fim", refeita).
