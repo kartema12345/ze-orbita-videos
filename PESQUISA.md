@@ -2,6 +2,52 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 29/12/2026, 9:17 (4 pesquisadores e 1 supervisor)
+
+18 itens: 6 aprovados, 9 corrigidos, 3 reprovados. Busca no YouTube: português (43 das 250 chamadas do Zapier, somando o supervisor).
+
+### Aprovados
+
+- Visto, vídeo 37: aos 6,88, 13,83 e 16,92 s, por uns 0,1 s, pão, caneca e mancha já estão na pose nova e a mão, na antiga (`gerador/v37/cenas.js`, linhas 128, 130 e 133, antes da mistura da 158).
+- Visto, vídeo 37: aos 40,75 e 60,17 s o braço troca de pose em 1 quadro (linhas 123 e 125).
+- "Sem trégua até 12 s" cumprida no 36 e no 37: sai das melhorias e fica na conferência final.
+- Medido: curtidas de 3,0% (20, 21, 22, 23 e 25; 202 em 6.814 views) para 1,3% (27, 31, 32 e 34; 72 em 5.416). Causa desconhecida.
+- Associação: pulo no Instagram e segundo 5 no TikTok, -0,67 em 12 vídeos; o supervisor refez 7 e achou -0,96.
+- Leituras das redes (abaixo).
+
+### Corrigidos
+
+- Terra ao contrário: pronta na fila, para 30/12 às 11:50. Mudou: pergunta mais curta, cenário longe do sistema solar, ação nos 26 s de explicação. Desertos e ventos: https://mpimet.mpg.de/en/communication/news/new-study-what-would-happen-to-the-climate-system-if-earth-turned-the-other-way-around e https://esd.copernicus.org/articles/9/1191/2018/
+- Isopor no fundo do mar: pronto na fila, para 30/12 às 14:50, comparação 3 de 4. Mudou: pressão dita de forma mais clara, ação de 19 a 45 s, nada de comida no quadro 0. Pressão e profundidade: https://oceanexplorer.noaa.gov/facts/deep-habitat.html e https://oceanexplorer.noaa.gov/facts/ocean-depth.html
+- Cachorro e fogos: 2,02 milhões, 35 vezes a mediana (https://youtu.be/gyAd_5LxHtM ), num canal grande com outros estouros. Virou sugestão de abertura para os fogos de 30/12.
+- Terra caindo no Sol: uns 65 dias, e não 64; opção para 02/01, e não 31/12.
+- Vídeo 36: a segunda Lua vai de 122 para 90 px perto de 12,3 s, a 145 aos 19,67 s e volta a 90 aos 58,17 s (`gerador/v36/cenas.js`, linha 98). Vídeo 37: pijama limpo de 50,2 a 54 s, num exemplo que não parece outro dia.
+- Tabela das melhorias: no 36, um peixe atravessa a borda (33,2 a 34,2 s) e a antena do Zé cobre a Lua, também aos 58,2 s.
+- Rotina sem gravidade no Facebook: hipótese; são 12 os outros vídeos, não 11.
+- Facebook, fala no começo (Emplifi, 11,7%): compara com vídeo só de música; os nossos já têm fala. Dúvida de capa, linha e duração fechada sem prova.
+
+### Reprovados
+
+- "Você toparia essa troca?": vem dos comentários de outro canal, com hostilidade ao Sul e aos argentinos, e não é sobre a vida da pessoa.
+- Trocar o fundo do mar: a amostra deixou de fora vídeos de 58 mil e 218 mil já registrados, e a vaga não vai ao YouTube.
+- Trocar a Terra do tamanho da Lua: mesma razão de rede; já há um de 15.232.
+
+### Leituras novas, 29/12, 9:21 a 9:23 (Windsor, idade da cópia não informada)
+
+- Instagram: 20 com 1.395; 21 com 1.478; 22 com 1.340; 23 com 1.289; 24 com 268; 25 com 1.312; 26 com 274; 27 com 1.553 e 23,1% de pulo (49 h); 28 com 200 e 24,7% (46 h); 29 com 247 e 28,2% (43 h); 30 com 256 e 35,3% (39 h); 31 com 1.239 e 30,1% (36 h); 32 com 1.197 e 22,6% (25 h); 33 com 583 e 21,5% (22 h), subindo; 34 com 1.427 e 16,0% (19 h); 35 com 160 e 32,3% (15 h); 36 com 93 e 38,0% (12 h); 37 com 445 e 14,2% (1 h 13), depois 522 e 12,2% na leitura do supervisor: cedo demais. Envios: 0. 81 seguidores, seguindo 116.
+- Facebook: 20 com 997; 21 com 1.081; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.019; 27 com 219; 28 com 215; 29 com 216; 30 com 222; 31 com 211; 32 com 206 (fechou 24 h sem saltar); sem 24 h ainda: 33 com 570, 34 com 420 (o supervisor leu 538 e 407, em cópia de 4 h 41), 35 com 214, 36 com 205 e 37 com 24. De 20 a 32, saltaram 4 de 13. 8 seguidores.
+- TikTok: 8 com 373; 10 com 118; 13 com 265; 15 com 494; 18 com 133; 20 com 339; 23 com 394; 25 com 182; 28 com 203; 30 com 92; 33 com 120 (22 h); 35 com 70 (15 h). Segundos 5 e 10: 33 com 45 e 32%; 35 com 24 e 14%. 2 seguidores.
+- YouTube: números próprios não lidos nesta execução.
+- Pessoas novas comentando nos vídeos 30 a 37: nenhuma além da já contada.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas), Terra ao contrário e isopor prontos, abertura dos fogos, opção para 02/01. Segue sem tema: 31/12 às 8:50 e os prazos 2 a 4 do TikTok. `SABEDORIA.md`: uma dúvida fechada e leituras novas.
+
+Quem trabalhou pior, segundo o supervisor: o agente 1 (contraprova do mar incompleta, pergunta tirada de comentários hostis, choque com 02/01); as medianas dele estão certas. Melhor: o agente 3.
+Não conferido: amostras do agente 1 (43, 38, 19 e 7 vídeos), TikTok e seguidores pelo supervisor, causa da seca no Sul no estudo, janela e cesto do submarino, som, duração real das falas novas, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
 ## 28/12/2026, 19:17 (4 pesquisadores e 1 supervisor)
 
 21 itens: 7 aprovados, 13 corrigidos, 1 reprovado. Busca no YouTube: russo, hindi, japonês, coreano, turco, indonésio e francês (45 das 250 chamadas do Zapier).

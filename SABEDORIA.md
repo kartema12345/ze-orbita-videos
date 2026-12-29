@@ -180,6 +180,18 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - YouTube, Shorts em série com temporadas: anunciado em 23/09, sem promessa de alcance; fontes divergem sobre quem já tem. https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/
 - Nenhuma regra oficial de dezembro sobre Shorts de canal novo foi achada.
 
+## Lido em 29/12/2026 (9:17: YouTube em português, redes e quadros)
+
+- Pulo, 36 vídeos: até 30,1%, 15 de 21 acima de 950 views no Instagram; acima, 0 de 15. Mesmo corte escolhido depois dos dados.
+- Abertura fraca aparece nas duas redes: em 12 vídeos, pulo no Instagram e segundo 5 no TikTok têm correlação de postos de -0,67 (associação, com 70 a 494 views no TikTok). Conferir a abertura nas duas antes de culpar horário.
+- Instagram, curtidas por view: 3,0% em 20, 21, 22, 23 e 25 e 1,3% em 27, 31, 32 e 34; o 27, com 49 h, segue em 1,2%. Não era atraso de contagem. Causa desconhecida.
+- Instagram, astro mudado: o 36 (duas Luas) tem 38% de pulo e 93 views em 12 h. Enfraquece o palpite de 22, 25 e 31.
+- Instagram, degraus: o 33 fez 583 com 22 h, o primeiro entre 513 e 979.
+- Facebook, rotina sem gravidade (hipótese montada depois dos dados): 21, 33 e 34 com 1.081, 570 e 420, contra 3 saltos nos outros 12 de 20 a 32. O 37 e o de dormir testam sem mudar nada: passam de 300 com 24 h?
+- Facebook, capa, primeira linha e duração em Reels de ciência: DÚVIDA FECHADA, nenhuma fonte oficial nem estudo de 2025 ou 2026 separa isso. A página de boas práticas da Meta não fala do assunto. Não repetir a busca. https://creators.facebook.com/create/best-practices
+- YouTube, português: cachorro com fogos e Terra ao contrário deram sinal; fundo do mar, mediana de 1.217 em 38 vídeos, e Terra do tamanho da Lua, até 1.334 em 7 (amostras de um agente). Não vale para decidir vaga que só vai ao Instagram e ao Facebook.
+- Técnica: objeto preso à mão se solta por 0,1 s quando usa a pose antes da mistura; braço que troca de pose no meio da cena pula em 1 quadro.
+
 ## Ferramentas
 
 - YouTube Analytics pelo Zapier: a curva (`elapsedVideoTimeRatio`) dá erro 400 com `maxResults`. No Instagram do Windsor não existe `comment_media_id`: usar `media_id`. (29/12)
@@ -191,6 +203,5 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 ## Falta descobrir
 
 
-- Facebook: o que têm em comum capa, primeira linha e duração dos Reels de ciência que passam da média (não pesquisado em 26/12).
 
 - Datas da falha de Shorts com 0 views e se ela atingiu os vídeos 4 e 5: https://support.google.com/youtube/thread/482113939 (o texto não abriu).

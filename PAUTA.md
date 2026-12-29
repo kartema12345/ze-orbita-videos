@@ -73,13 +73,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 28/12 às 19:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 9:17)
 
-- Sem trégua até 12 s: o estrago cresce o tempo todo de 0 a 5 s e o último tropeço, visível, vem entre 10 e 12 s. Duas Luas: o barco tomba sem parar; o encalhe no telhado é esse tropeço.
-- Nada passa na frente nem através do Zé, nem a mão dele através de objeto (falha: 35, mão dentro da grade do ventilador, de 12,7 a 14,8 s). Duas Luas: mão no cabo do remo; barco e remo inteiros no quadro.
-- Estragou, continua: calcular água, inclinação e remo pelo tempo total do vídeo, não por cena. Objeto não volta novo nem muda de tamanho (falha: 35, guarda-sol e protetor).
-- Corte sem queda de braço: desligar a mistura com a pose parada (`gerador/v35/cenas.js`, linha 110, `en`) quando a pose continua de uma cena para a outra ou quando ele segura algo (falha: 35, aos 4,5 e 57,8 s).
-- Imagem livre: ação acima de 1.390 px de altura; Luas e antena da Nina fora de 200 a 360 px durante a pergunta; Zé e estrago no plano quando a Nina responde. Diagrama sempre com algo se mexendo (hipótese).
+- Mão e objeto juntos: calcular primeiro a pose já misturada e só depois prender o objeto nela (falha: 37, `gerador/v37/cenas.js`, linhas 128, 130 e 133 antes da 158). Colher: vara e bolha. Depois: tira e cortina (dormir), fita (nave), cesto (sistema solar).
+- Braço nunca troca de pose em 1 quadro: misturar por 0,2 s também no MEIO da cena, não só no corte (falha: 37, aos 40,75 e 60,17 s, linhas 123 e 125). Colher: a hora em que a vara escapa.
+- Tamanho e estrago pelo tempo total, inclusive em diagrama e exemplo (falhas: 36, Lua muda de tamanho; 37, pijama volta limpo). Colher: morro, bolha, tábuas, balde e cadeira. Exemplo de "outro dia" precisa parecer outro dia.
+- Explicação com acontecimento: no máximo 2 falas seguidas da Nina sem algo novo na imagem. Colher: balde e cadeira voltam molhados no meio da explicação.
+- Nada passa na frente nem através do Zé ou de borda (falha: 36, peixe, 33,2 a 34,2 s); ação acima de 1.390 px; antena e legenda fora do assunto. Colher: fora da bolha e do morro.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -268,9 +268,10 @@ Próximas:
 - 25/12/2026, NATAL: os 2 vídeos já saíram (17 às 8:16 e 18 às 11:09). Não publicar mais nada de Natal: à tarde e à noite, fila normal.
 - 30 e 31/12, ANO-NOVO (revisto em 25/12; troca "Quando é Ano-Novo em cada planeta?", porque os vídeos que só contam tempo renderam pouco):
   - "E se você soltasse fogos em cada planeta?" (fora do teste do Instagram; sugestão: 30/12 às 18:50). Fatos lidos: fogos queimam sem ar, porque levam o próprio oxidante; no espaço não há som, a cor fica mais fraca e breve e eles vão mais longe (https://www.popsci.com/science/article/2013-06/fyi-fyi-what-would-happen-if-you-shot-fireworks-space e https://www.sciencefocus.com/space/fireworks-in-space); em Marte subiriam bem mais (https://www.inverse.com/science/33501-how-would-a-firework-work-on-mars). Para Vênus e gigantes gasosos ainda falta fonte. Segurança: o Zé nunca segura nem acende fogos; usa botão, de longe, e a fala diz que fogos são coisa de profissional.
+  - Fogos, abertura sugerida em 29/12 (hipótese): cachorro caramelo já debaixo da mesa, orelha baixa, fogos na janela. "Nina! Ele não aguenta esse barulho!" Zé procura um planeta onde fogos não façam barulho; o cachorro fica em casa, seguro. Sem conselho veterinário e sem copiar o título nem a toca do outro canal. Sinal: 2,02 milhões, 35 vezes a mediana do canal (https://youtu.be/gyAd_5LxHtM ), mas é canal de 120 mil inscritos, com outros estouros sem fogos; é público de bicho. Fogos no espaço, 4 vídeos: até 1.323 (amostra de um agente).
   - "E se você passasse a virada na estação espacial?": em 24 h a estação dá cerca de 16 voltas e comemora 16 vezes; a hora oficial lá é a UTC, então a virada oficial é às 21 h de 31/12 em Brasília (https://www.nasa.gov/blogs/spacestation/2014/12/31/happy-new-year-16-times-on-space-station).
 - 01/01/2027, O CÉU DE 2027 (ideia de 27/12; 1 vídeo, até 11:50): "O que vai acontecer no céu em 2027?", com Zé e Nina e 4 ou 5 datas que dê para ver do Brasil, cada uma com dia, mês e hora na tela. Base: no canal Dossiê Cósmico, 8 de 18 vídeos de datas passaram de 5 vezes a mediana, contra 2 de 30 dos outros; é 1 canal, muito maior que o nosso. O público pergunta a hora. NÃO copiar datas daquele canal: uma delas é contestada nos comentários. Conferir todas em https://eclipse.gsfc.nasa.gov/OH/OH2027.html, https://science.nasa.gov/eclipses/future-eclipses e timeanddate.com; data sem fonte fica fora. No eclipse do Sol, pôr o aviso de segurança. Fora dos testes.
-- 02/01/2027, TERRA MAIS PERTO DO SOL (periélio), às 23h38 de Brasília, a cerca de 147,1 milhões de km (https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html e https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/). 1 vídeo em 02/01, até 11:50: "E se a Terra chegasse MUITO mais perto do Sol?", com o fato real do dia. Explicar que o verão vem da inclinação, não da distância. Conferir os números do cenário.
+- 02/01/2027, TERRA MAIS PERTO DO SOL (periélio), às 23h38 de Brasília, a cerca de 147,1 milhões de km (https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html e https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/). 1 vídeo em 02/01, até 11:50: "E se a Terra chegasse MUITO mais perto do Sol?", com o fato real do dia. Explicar que o verão vem da inclinação, não da distância. Conferir os números do cenário. Opção de 29/12: a Terra para na órbita e cai no Sol em uns 65 dias (conta nossa), com o calor crescendo à vista; 100.185 views, 8 vezes a mediana (https://youtu.be/z2G7TrMZyDY ); contra: outros 7, mediana de 1.536 (amostra de um agente).
 - 06/02/2027, sábado de Carnaval, ECLIPSE DO SOL: parcial em todo o Brasil e anel completo só no extremo sul (Santa Vitória do Palmar e Chuí). É a melhor data do canal: preparar 3 vídeos entre 03 e 06/02. Conferir horário e cobertura por região em timeanddate.com ou NASA. Não usar a lista de cidades do anel da imprensa (o Olhar Digital inclui Paraná e Criciúma, o que não bate com o dado acima). Em TODOS, dizer na fala e na legenda que não se olha para o Sol sem filtro próprio (ISO 12312-2): óculos escuros, chapa de raio X e celular não protegem.
 - 09/02/2027, CARNAVAL: 1 vídeo (confete e serpentina no vácuo ou em cada planeta).
 - 28/03 PÁSCOA (chocolate em cada planeta). 12/04 primeiro humano no espaço. 09/05 DIA DAS MÃES. 12/06 DIA DOS NAMORADOS. 24/06 SÃO JOÃO (fogueira e balão em cada planeta; na Terra, soltar balão é crime e perigoso: dizer). 30/06 Dia do Asteroide. 20/07 chegada à Lua. 08/08 DIA DOS PAIS. 04/10 primeiro satélite. 12/10 DIA DAS CRIANÇAS. 31/10 HALLOWEEN. 25/12 NATAL.
@@ -352,7 +353,64 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Sinal lá fora, em inglês: 2,95 milhões, 70 vezes a mediana do canal (https://youtu.be/BD1OX3cnqg0 ), e 91 mil num canal de 156 inscritos (https://youtu.be/LJWd6OGrAdM ); contra: outros 12 fizeram até 1.807.
 
 15. (feito: duas Luas, vídeo 36, em 28/12)
-16. E se você descesse até o fundo do mar? (ideia de 28/12, hipótese; só de 30/12 em diante, para não juntar três vídeos de mar em 24 h. Um canal de 336 inscritos fez 58 mil, 33 vezes a mediana, https://youtu.be/FUwNgKqy9tM ; outro, 218 mil, umas 10 vezes a mediana recente dele, https://youtu.be/FxjaSE2ffG4 . De submarino, nunca mergulho. Nenhum fato conferido. Em espanhol, 28/12, sinal misto: 25.179, https://youtu.be/GMzJLzrQ0zs , e 20.591 em 1 dia, https://youtu.be/nRouJKbUEkU ; mediana de 2.234 em 19 vídeos. Data livre, depois do item 18. Em russo, 28/12, soltar um objeto foi melhor que mostrar o que tem lá: âncora com 388.662, 4,9 vezes a mediana de 29 curtos, num canal grande, https://youtu.be/W9QB1NNMJ08 ; contra: "11 km na Fossa das Marianas", em hindi, fez 1.226. Testar a pergunta "E se você soltasse X no fundo do mar?")
+16. E se você levasse um isopor pro fundo do mar? PRONTO (29/12, 9:25), para 30/12 às 14:50, só Instagram e Facebook, EXP Instagram comparação 3 de 4. 198 palavras depois da revisão, uns 63 s estimados.
+   - REVISÃO DO SUPERVISOR (vale sobre o resto da ficha): para seguir como comparação do teste, sem cara de CASA, nada de comida à vista no quadro 0. De 19 a 45 s falta ação: aos 31 s a caixinha bate no vidro; aos 39 s, mostrar o pote amassado ao lado da garrafa inteira. Janela e cesto do submarino são desenho nosso, sem fonte.
+   - Por que "levasse" e não "soltasse": isopor solto boia, então a pergunta "soltasse" seria falsa. Além disso, ninguém joga isopor no mar.
+   - Não repetir: colher, morro de água, balde e "Na praia: entra ou fica?" (29/12); "barco ou submarino" (27); barco tombando (36); refrigerante (34).
+   - Quadro 0: mar azul iluminado pelos faróis. Submarino coral, com Zé atrás de uma janela redonda grande. Do lado de fora, no cesto da frente e inteira no quadro, a caixa de isopor branca já enrugada e bem menor que as cintas vermelhas, agora folgadas. Uma cordinha a prende e uma rede fecha o cesto. Nada de cozinha nem de casa.
+   - Ação
+      - 0 a 5 s, mesmo lugar: a caixa encolhe sem parar. Aos 3 s, uma cinta escorrega.
+      - 7,2 a 9,5 s: a tampa racha e o pote fechado de comida, cheio de ar, amassa. Os pedaços ficam na rede.
+      - 9,7 a 11,9 s: a segunda cinta solta. A caixa sai do cesto e fica presa só pela cordinha, puxada para cima, porque o submarino desce.
+      - Tamanho calculado pelo tempo total, só diminui até 1/3 da largura. Fica assim na volta.
+      - Zé nunca atravessa o vidro. A garrafa cheia de água fica no cesto, quase igual.
+      - 54,9 s: volta à superfície. 57 s: Zé no convés com a caixinha na palma da mão.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! O mar tá esmagando meu isopor!
+      - 2,4 Nina: Isopor é cheio de ar, Zé! E a água aperta!
+      - 5,1 Zé: Para! O meu almoço tá aí dentro!
+      - 7,2 Zé: A tampa rachou! E amassou a minha marmita!
+      - 9,7 Zé: Ih! A cinta soltou! Segura, cordinha!
+      - 12,1 (PERGUNTA, a escolha cai perto de 13,5) Zé: Lá se foi o almoço! Passeio: leva comida ou compra lá?
+      - 15,6 Zé: Eu levo! Sempre!
+      - 16,9 Nina: Eu compro! E a minha ninguém amassa!
+      - 19,2 Zé: Mas quem tá amassando? Não tem ninguém lá fora!
+      - 22,0 Nina: É a água! Cada dez metros dela apertam igual a todo o ar lá de cima!
+      - 26,9 Nina: E o fundo do mar fica, em média, a uns três mil e setecentos metros!
+      - 31,0 Nina: Dá quase quatrocentos quilos em cima de uma unha!
+      - 34,0 Zé: Da minha unha?! Ninguém abre essa porta!
+      - 36,5 Nina: Calma! O submarino é duro, feito pra aguentar!
+      - 39,4 Zé: E por que a garrafa de água não amassou?
+      - 41,8 Nina: Porque tá cheia! Água quase não encolhe! Quem encolhe é o ar!
+      - 45,5 Zé: Pelo menos aqui ninguém nunca jogou lixo!
+      - 48,0 (VIRADA) Nina: Jogaram! Na fossa mais funda do mar, já acharam uma sacola plástica!
+      - 52,1 Nina: E plástico, lá, pode durar milhares de anos!
+      - 54,9 Zé: Então o meu isopor volta comigo!
+      - 57,0 Zé: Ué! Ele não cresceu de volta?! Só cabe uma azeitona!
+      - 60,0 (FIM, 3 s) Zé: Me segue, que eu vou almoçar azeitona! Eu levo! E você?
+   - Caixa da pergunta: LEVA ou COMPRA LÁ.
+   - Fatos, com fonte aberta
+      - Isopor: feito de bolinhas "puffed up with air". O mar fundo reduz os copos "to a fraction of their former size", e eles voltam "much smaller and denser". https://www.livescience.com/62782-styrofoam-cups-deep-sea-shrunkencupoff.html
+      - Pressão: "increases by one atmosphere [...] for every 10 meters". Lá "light is virtually absent". https://oceanexplorer.noaa.gov/facts/deep-habitat.html
+      - Profundidade média de 3.682 m; ponto mais fundo, 10.935 m. https://oceanexplorer.noaa.gov/facts/ocean-depth.html
+      - Submarino de pesquisa: vai "as deep as 4,500 meters", com "two scientists and a pilot". https://divediscover.whoi.edu/interactives/VehiclesDeep.html
+      - Sacola: "found in the Mariana Trench, 10,898m below the surface". No mar fundo, o plástico "can persist for thousands of years". https://www.unep.org/news-and-stories/story/single-use-plastic-has-reached-worlds-deepest-ocean-trench
+   - Conta nossa (Python)
+      - A 3.682 m, com água de 1.035 kg/m³: 369 atmosferas só de água, ou 381 kg em cada cm². Hipótese: unha de 1 cm².
+      - A água encolheria uns 1,5 a 1,7%, com valores de rigidez de memória, sem fonte aberta.
+      - Largura: se todo o ar saísse, sobraria de 24 a 31% (densidades supostas de 15 a 30 kg/m³). Por isso, 1/3 na tela é estimativa.
+   - Exagero: descida e encolhimento em segundos; caixa encolhendo por igual (de verdade, entorta); tampa e marmita no mesmo instante; "só cabe uma azeitona".
+   - NÃO dizer
+      - "Isopor afunda sozinho", "vira pó" ou "implode".
+      - "O fundo do mar tem 11 km": é só o ponto mais fundo. O submarino da cena está a 3.700 m, não na fossa.
+      - "A água não encolhe": é "quase não".
+      - "Quatrocentos quilos no corpo": é por cm².
+      - Que a sacola estava no ponto exato mais fundo.
+      - Nada sobre acidente real de submarino.
+   - Segurança: ninguém sai, mergulha nem abre a porta. Tudo volta amarrado; nada fica no mar.
+   - Descrição: "Não jogue isopor nem plástico no mar. Descida acelerada; o tamanho final é estimativa nossa. Só submarino feito para isso vai tão fundo."
+   - Títulos: "E se você levasse um isopor pro fundo do mar?" (recomendado) / "O mar esmagou meu isopor" / "Quase 400 quilos em cima de uma unha" / "O que o fundo do mar faz com um isopor?" / "Desci com um isopor, voltei com uma caixinha".
+   - Registro da ideia, antes de conferir os fatos: (ideia de 28/12, hipótese; só de 30/12 em diante, para não juntar três vídeos de mar em 24 h. Um canal de 336 inscritos fez 58 mil, 33 vezes a mediana, https://youtu.be/FUwNgKqy9tM ; outro, 218 mil, umas 10 vezes a mediana recente dele, https://youtu.be/FxjaSE2ffG4 . De submarino, nunca mergulho.  Em espanhol, 28/12, sinal misto: 25.179, https://youtu.be/GMzJLzrQ0zs , e 20.591 em 1 dia, https://youtu.be/nRouJKbUEkU ; mediana de 2.234 em 19 vídeos. Data livre, depois do item 18. Em russo, 28/12, soltar um objeto foi melhor que mostrar o que tem lá: âncora com 388.662, 4,9 vezes a mediana de 29 curtos, num canal grande, https://youtu.be/W9QB1NNMJ08 ; contra: "11 km na Fossa das Marianas", em hindi, fez 1.226. Testar a pergunta "E se você soltasse X no fundo do mar?")
 
 17. E se os talheres grudassem no espaço? (ideia de 28/12, hipótese; só de 31/12 em diante, para não juntar duas colheres no mesmo dia. Solda a frio: o óxido impede; só metal raspado ou esfregado no vácuo pode soldar. Não dizer que gruda só de encostar. https://livescience.com/chemistry/why-does-metal-stick-together-in-space . Um vídeo fez 7,08 milhões, https://youtu.be/tXBZ19WB0ng , mas a mediana de outros 49 é de 1.490, amostra de um agente)
 18. CONTINUAÇÃO do 25: E se a Terra fosse do tamanho da Lua? PRONTO (28/12 às 16:17), para 30/12 às 21:50, 61 a 75 s. Não cabe em 29/12: a continuação do dia é a colher.
@@ -367,9 +425,62 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Títulos: "E se a Terra fosse do tamanho da Lua?" (recomendado) / "Meu chá ferveu sem fogo" / "A Terra encolheu e o ar vai embora" / "Um pulo de um metro e meio na praça"
    - Sinal misto, em espanhol: 15.232, 1,5 vez a mediana do canal (https://youtu.be/HVYhpIsk6go ); outros 5 com até 1.485. Terra de outro tamanho: 40.381 (https://youtu.be/Gv2IZyCgyWs ) e 20.904, 13 vezes a mediana (https://youtu.be/W3z2Ze92pOY ).
 19. E se um objeto comum ligasse a sua casa ao espaço? (ideia de 28/12, hipótese de 1 canal de 253 inscritos: tirolesa desde a Lua, 37.861 views, e escada até o espaço, 24.985, contra mediana de 1.590; no mesmo canal, elevador fez 3.007 e balão, 1.254. Usar outro objeto e outra cena. Lembra o nosso 24, a pé até a Lua, que rendeu pouco no Instagram. Nenhum fato conferido. https://youtu.be/09m76lBhw9c , https://youtu.be/2_5FshMTYjc . Segundo canal, em hindi, 28/12: corda da Lua à Terra, 104.021 em menos de 1 dia, https://youtu.be/uhOyBI5CWWQ ; cano, 89.032, https://youtu.be/4E2VG-RXqds ; elevador, 20.709; mediana de 2.687 nos outros 15. São 39, 33 e 8 vezes. Segue hipótese, agora de 2 canais)
-20. E se a Terra girasse ao contrário? (ideia de 29/12, hipótese. Dois canais pequenos: 17.202 views, 7,7 vezes a mediana recente, https://youtu.be/5r6_xkUctSE , e 18.063, 3,8 vezes, https://youtu.be/KWc3OrDHPts . Contra: "17 vezes mais rápido" fez 2.754, e um tema irmão, a Terra com o dobro, fez 16.983 em um deles e 1.232 no nosso 25. Roteiro próprio; não repetir o 09, a Terra parando de girar. Nenhum fato conferido.)
+20. E se a Terra girasse ao contrário? PRONTO (29/12, 9:25), para 30/12 às 11:50, 4 redes, vídeo normal. 197 palavras depois da revisão. Uns 63 s, estimados pelo ritmo das falas dos vídeos 32 a 37: medir na gravação.
+   - REVISÃO DO SUPERVISOR (vale sobre o resto da ficha): lavoura aberta com morros verdes e areia amarelo-clara, sem varal nem parede de poeira, para não parecer o sistema solar (29/12 às 21:50). De 20,9 a 46,6 s há 26 s quase só de explicação; pôr acontecimento: a cadeira do cochilo, à vista desde o quadro 0, é engolida aos 28,6 s; o chapéu do espantalho some aos 35 s; o globo muda de cor no Sul aos 40,5 s. Nenhuma piada contra o Sul nem contra a Argentina. Não conta no teste de prazo do TikTok.
+   - Sinal em português (29/12): 33.605 num canal de 84 inscritos, 25 vezes a mediana de 13 vídeos (https://youtu.be/p9aCEQ0MbV8 ). Contra: mediana de 1.364 em 43 vídeos (amostra de um agente). Misto. Três concorrentes usam o mesmo estudo alemão e um já tem os 8 minutos e o Saara verde: o nosso é a horta, os 367 dias e a pergunta.
+   - Não repetir
+      - Do 09: ventania arrastando gente e vaca, mar indo para os polos, "freou", pijama.
+      - Do 25 e do 31: quintal e varanda. Do item 8: varal e poeira.
+      - Aqui o vilão é a duna, que avança devagar e sem vento forte.
+   - Quadro 0: horta no Sul do Brasil, de dia. Uma duna alta já cobriu metade da horta. Zé puxa pelo cabo um carrinho de mão cheio de melancias, com a roda enterrada. Um globo projetado pela Nina, no alto e ao lado, já gira ao contrário. Caixa pequena, longe do globo e do carrinho.
+   - Sentido do giro (não errar): com o norte para cima, hoje a superfície do globo passa da esquerda para a direita. Ao contrário, passa da direita para a esquerda. As sombras também andam no sentido contrário, sem o Sol virar assunto.
+   - Ação
+      - 0 a 5 s, mesmo lugar: a areia sobe sem parar pela roda. Aos 3 s, uma melancia rola e some na duna.
+      - 8 a 10 s: a cerca deita e o espantalho tomba, ao lado do Zé.
+      - 10,5 a 12,5 s: o cabo quebra e Zé cai sentado com ele na mão.
+      - A areia calculada pelo tempo total nunca desce. Cerca, espantalho e carrinho seguem estragados até o fim.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! Minha horta virou areia!
+      - 2,2 Nina: Inverti o giro da Terra, Zé! Ela tá girando ao contrário!
+      - 5,5 Zé: Essa areia tá engolindo minhas melancias!
+      - 8,0 Zé: Olha a cerca! E lá se foi o espantalho!
+      - 10,5 Zé: Ai! Quebrou! Fiquei só com o cabo!
+      - 12,7 (PERGUNTA) Zé: Dois dias a mais no ano: você dorme ou viaja?
+      - 15,7 Zé: Eu durmo!
+      - 16,7 Nina: Eu viajo! Robô nem tem sono!
+      - 18,7 Zé: E de onde saíram esses dois dias?
+      - 20,9 Nina: Do giro! O Sol nasceria no oeste, e cada dia teria uns oito minutos a menos!
+      - 25,4 Nina: Aí caberiam trezentos e sessenta e sete dias no ano!
+      - 28,6 Zé: Tiraram oito minutos do meu cochilo?!
+      - 30,9 Nina: E o vento também vira! Perto do Equador, ele passaria a vir do oeste!
+      - 35,1 Zé: E o que o vento tem a ver com a minha horta?
+      - 37,5 Nina: Ele carrega a chuva! Mudou o vento, mudou a chuva!
+      - 40,5 Nina: Cientistas testaram no computador: o Sul do Brasil e a Argentina virariam os maiores desertos do mundo!
+      - 46,6 Zé: O Sul?! Então acabou a água do meu chimarrão!
+      - 49,3 Zé: Pronto! Você secou o planeta inteiro!
+      - 51,6 (VIRADA) Nina: Pelo contrário! O Saara ficaria verde! E, somando tudo, sobraria menos deserto!
+      - 56,4 Zé: Menos deserto?! E ele veio parar logo na minha horta?!
+      - 59,5 (FIM, 3,1 s) Zé: Me segue, que eu vou plantar no Saara! Eu durmo! E você?
+   - Caixa da pergunta: DORMIR ou VIAJAR. Gravar a pergunta para entrar perto de 13 s.
+   - Fatos, com fonte aberta
+      - Desertos: "Southern Brazil and Argentina become the Earth's biggest deserts". A mesma página diz que o Saara e o deserto da Arábia ficam verdes. https://mpimet.mpg.de/en/communication/news/new-study-what-would-happen-to-the-climate-system-if-earth-turned-the-other-way-around
+      - Artigo revisado (Mikolajewicz e outros, 2018): "the trades blow from the west". A área de deserto permanente cai uns 25%, de 42 para 31 milhões de km². O nascer do Sol foi invertido no modelo. https://esd.copernicus.org/articles/9/1191/2018/
+   - Conta nossa (Python)
+      - Hipóteses: mesma velocidade de giro, mesma órbita, só o sentido trocado. Giro de 86.164 s e ano de 365,2564 dias.
+      - Dia de Sol: 1/(1/giro + 1/ano) = 23 h 52 min, ou 7,8 min a menos. O ano passa a ter 367,26 dias, dois a mais. A duração do ano não muda.
+   - Exagero: botão que inverte o giro; deserto em segundos; duna alta (deserto pode não ter duna).
+   - NÃO dizer
+      - Que a inversão é na hora ou pode acontecer. O estudo compara dois climas já estáveis, depois de quase 7 mil anos simulados.
+      - "O Brasil inteiro vira deserto": é o Sul.
+      - "O ano fica mais comprido" ou "a Terra gira mais rápido".
+      - "Todos os ventos viram do oeste": nas latitudes médias passam a vir do leste.
+      - Que o vento é a única causa da seca do Sul: a leitura não achou uma explicação específica. A fala da chuva é geral.
+   - Segurança: areia só até a roda e as melancias, nunca acima do joelho do Zé nem no rosto; ninguém cava nem se enterra.
+   - Descrição: "Inverter o giro é faz de conta. O clima vem de uma simulação; a duna rápida é exagero. Dias por ano: conta nossa."
+   - Títulos: "E se a Terra girasse ao contrário?" (recomendado) / "E se o Sol nascesse no oeste?" / "O ano teria dois dias a mais se a Terra girasse ao contrário" / "Minha horta virou deserto". Os dois últimos afirmativos dependem do "e se": usar só em capa ou legenda.
+   - Registro da ideia, antes de conferir os fatos: (ideia de 29/12, hipótese. Dois canais pequenos: 17.202 views, 7,7 vezes a mediana recente, https://youtu.be/5r6_xkUctSE , e 18.063, 3,8 vezes, https://youtu.be/KWc3OrDHPts . Contra: "17 vezes mais rápido" fez 2.754, e um tema irmão, a Terra com o dobro, fez 16.983 em um deles e 1.232 no nosso 25. Roteiro próprio; não repetir o 09, a Terra parando de girar. )
 
-TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (item 6, PRONTO); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, nas 4 redes); 30/12 às 14:50, fundo do mar, de submarino (item 16; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA; faltam fontes para Vênus e gigantes gasosos); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, tema de fora de casa, a escolher; 31/12 às 11:50, virada na estação (DATA). Procurar também 3 temas com prazo de verdade para o teste do TikTok.
+TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (item 6, PRONTO); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA; faltam fontes para Vênus e gigantes gasosos); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, tema de fora de casa, a escolher; 31/12 às 11:50, virada na estação (DATA). Procurar também 3 temas com prazo de verdade para o teste do TikTok.
 
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
