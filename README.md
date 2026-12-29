@@ -108,3 +108,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v38/` gera o vídeo 38, "E se uma colher de estrela de nêutrons caísse no mar?" (63 s). Mesmos comandos, trocando `v1` por `v38`; antes, `v38/build.py` monta o `main.js` a partir de `v38/cenas.js`, da base do `v34` e da colher do `v20`. `v38/capa.py` gera a capa, `v38/chk.py` confere as cenas e `bash v38/junta.sh saida.mp4` junta as partes com o som (neste vídeo, também troca a cena "fim", refeita).
+
+
+`gerador/v39/` gera o vídeo 39, "E se você fosse dormir no espaço?" (63 s). Mesmos comandos, trocando `v1` por `v39`; antes, `v39/build.py` monta o `main.js` a partir de `v39/cenas.js` e da base do `v34`. `v39/capa.py` gera a capa, `v39/chk.py` confere as cenas e `bash v39/junta.sh a b '' saida.mp4` junta as partes com o som.
