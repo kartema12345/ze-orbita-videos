@@ -2,6 +2,11 @@
 
 Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
 
+## PREÇO DO MONZY (dono, 29/12/2026, vale acima das regras de preço mais abaixo)
+
+- O mensal fica em R$ 4,90 até 23/03/2027 (data do site; o dono confirmou em 29/12 que só sobe daqui a uns 2 meses e pouco). ATÉ LÁ, SITE QUE NÃO ABRE NÃO TRAVA A PROGRAMAÇÃO: programar normalmente e não pedir confirmação a ele.
+- Só parar e avisar se o site abrir e mostrar outro valor, ou se o dono disser que mudou. Nada com R$ 4,90 pode ser programado para depois de 23/03/2027.
+
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
 - LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
@@ -135,7 +140,6 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 ## Shorts 11, 12 e 13 (25/12/2026, enviados à fila)
 
 - PREÇO CONFERIDO em 25/12 11:45 no site: 30 dias R$ 4,90 (lançamento até 23/03/2027, depois R$ 11,90), 7 dias R$ 1,90, 90 dias R$ 12,90. Pro = 4 contas; grátis = 1. No Pix nada renova sozinho; assinatura no cartão é opcional. Na descrição, dizer "no Pix, não renova sozinho".
-- De madrugada a leitura do site pode ser bloqueada por falta de aprovação: nesse caso, deixar os vídeos em `monzy/aguardando_preco/` e avisar o dono.
 - 11 `monzy_11_charizard_x_gengar.mp4` | 44,5 s | DUELO de fichas: Charizard x Gengar, placar 2 a 2 | 25/12 12:14
 - 12 `monzy_12_fraqueza_x4.mp4` | 37,3 s | DICA: ler fraqueza no Hunt Analyser, Larvesta x pedra ×4 | 25/12 16:40
 - 13 `monzy_13_quanto_pedem.mp4` | 40,4 s | ADIVINHA: preço pedido, de 1.100 a 130 mil Gemas | 25/12 20:40
@@ -180,14 +184,15 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 14, 15 e 16 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
 - Leitura: duelo segue na frente; torneio e dinheiro no título seguem fracos.
 
-## Shorts 20, 21 e 22: PRONTOS, ESPERANDO O PREÇO (situação em 29/12/2026)
+## Shorts 20, 21 e 22 (29/12/2026)
+
+- LIBERADOS: o dono confirmou o preço em 29/12 às 8h30 e os três foram para a fila do postador. As linhas abaixo sobre espera são histórico.
 
 - 29/12 às 6h11: o site do Monzy e o do jogo não abriram de novo (permissão sem resposta; o terminal também é bloqueado). Nada programado. Em 28/12 não saiu Short. O dono foi avisado por notificação às 6h20.
 - Nada novo produzido em 29/12: estes três são os do dia. Arquivos da fila já com data de 29/12 (11:40, 16:40, 20:40); se passarem do dia, mudar data e nome.
 - Vídeos reconferidos em 29/12: 1080x1920, 30 qps, som e textos certos, sem chat, saldo ou vendedor.
 
 - PREÇO NÃO CONFERIDO: em 28/12 às 6h15 o site do Monzy e o do jogo não abriram (permissão sem resposta). NÃO foram programados. O dono foi avisado.
-- PARA PROGRAMAR, depois que o dono confirmar os R$ 4,90 ou o site abrir: `git mv monzy/aguardando_preco/fila_pronta/*.json postador/fila/`, acertar o campo `quando` se o horário já passou (2 horas entre eles, no máximo 3 em 23h30) e enviar ao GitHub. Não mover os vídeos.
 - 20 `monzy_20_quem_e_esse_pokemon.mp4` | 41,8 s | QUEM É ESSE?: shiny em blocos, 4 rodadas | previsto 11:40
 - 21 `monzy_21_dois_venusaur.mp4` | 50,0 s | MESMO POKÉMON, 2 PREÇOS: o de nível 5.422 pede mais que o de 10.037 | previsto 16:40
 - 22 `monzy_22_quantas_larvestas.mp4` | 44,7 s | CONTA NA TELA: 36 Larvestas, uns 12 minutos por nível | previsto 20:40
