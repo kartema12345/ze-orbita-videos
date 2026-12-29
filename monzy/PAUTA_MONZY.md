@@ -7,6 +7,12 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - O mensal fica em R$ 4,90 até 23/03/2027 (data do site; o dono confirmou em 29/12 que só sobe daqui a uns 2 meses e pouco). ATÉ LÁ, SITE QUE NÃO ABRE NÃO TRAVA A PROGRAMAÇÃO: programar normalmente e não pedir confirmação a ele.
 - Só parar e avisar se o site abrir e mostrar outro valor, ou se o dono disser que mudou. Nada com R$ 4,90 pode ser programado para depois de 23/03/2027.
 
+## HASHTAGS (dono, 29/12/2026: "coloque bastante # nos vídeos pra alcançar mais gente")
+
+- Todo Short leva 15 hashtags na descrição, na última linha: 5 do vídeo (começando por #pokeidle #pokemon e o Pokémon que aparece) e 10 fixas: #pokemonbrasil #pokeidleio #jogodepokemon #idlegame #jogosonline #jogogratis #gamesbrasil #gameplay #monzy #shorts.
+- Só hashtag ligada ao vídeo, nada de tema alheio. O YouTube ignora todas acima de 60, e excesso ou hashtag enganosa pode tirar o vídeo da busca (https://support.google.com/youtube/answer/6390658). Até 3 aparecem junto do título.
+- Vídeo já enviado: editar pelo Windsor (update_video_details, conta 254098, só `description`). O postador não edita.
+
 ## PADRÃO ATUAL: JOGO REAL NA TELA (aprovado pelo dono em 24/12/2026: "agora ficou bom")
 
 - LIBERADO: produzir e publicar neste estilo. O dono pediu: "sempre gere mais nesse pique". Modelos: `monzy/v5` (09, apresentação do jogo) e `monzy/v6` (10, dinheiro e torneios).
@@ -223,7 +229,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-(nenhum: 20, 21 e 22 estão prontos, mas FORA da fila, esperando o preço)
+- 29/12/2026 11:40 | 20 Quem é esse Pokémon SHINY? | id tEtlp9SS6RY | postador
+- 29/12/2026 16:40 | 21 Mega VENUSAUR nível 5 mil mais CARO | id KseD7f0CoR8 | postador
+- 29/12/2026 20:40 | 22 Quantas LARVESTAS pro CHARIZARD | id 8UzMu96hDUA | postador
 
 ## Publicados
 
