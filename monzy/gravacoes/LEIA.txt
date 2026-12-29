@@ -3,3 +3,4 @@ Mundo (1148x664): cidade_charizard (Mega Charizard Y shiny voando aos 7-13 s), c
 Janelas: mapa (Hunt Analyser), ficha (Mega Charizard Y shiny), ficha2 (Mega Gengar shiny), merc (Mercado da Comunidade, só shiny), monzy (janela do Monzy com o jogo), barra_monzy.jpg (menu lateral).
 Os originais não ficam aqui: o repositório é público e um deles mostra uma notificação pessoal no canto da tela.
 merc_limpo: o mesmo merc, com os nomes dos vendedores cobertos. Usar este, nunca o merc.mp4.
+tela_live_torre.jpg (584x252, 29/12/2026): recorte limpo da tela da live do dono, Mega Charizard Y shiny lutando na Torre. Baixa resolucao: so para a cena do anuncio da live, em faixa ou de fundo, nunca em tela cheia nitida.

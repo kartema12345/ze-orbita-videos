@@ -18,6 +18,8 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Todo Short novo tem uma cena só da live, de 3 a 4 s, depois do preço do Monzy e antes de "LINK NOS COMENTÁRIOS". Substitui a frase curta da live da seção abaixo; o painel do Monzy pode ir na mesma cena, em letra menor.
 - NA TELA: "LIVE DE POKEIDLE" grande, "TWITCH: OFHAAB" em destaque e "quase todo dia". Fundo com gravação real do jogo. Sem link, sem selo "AO VIVO" aceso e sem imitar a tela ou o logo da Twitch.
 - NA FALA, variar a cada Short, para não cansar. Modelos (na voz, "Ô Fáb"): "Quer ver o jogo ao vivo? O criador do Monzy faz live quase todo dia: ofhaab, na Twitch." | "Ficou com dúvida? Pergunta na live do ofhaab, na Twitch, quase todo dia." | "Vem jogar com a gente: live de PokeIdle no canal ofhaab, na Twitch."
+- IMAGEM DA CENA: `monzy/gravacoes/tela_live_torre.jpg`, recorte limpo de um print da live mandado pelo dono em 29/12, com movimento lento de zoom. A tela inteira da live tem QR de doação, saldo, chat e nome de seguidor: não mostrar nada disso.
+- VISTO NO PRINT (29/12/2026): Torre no andar 19 de 40, selvagens nível 1.120, +10% de dano; Mega Charizard Y shiny nível 4.962 (era 3.318 em 24/12); rank Mestre no PvP com 3.486 PR; evento de +125% XP. Bons temas novos: "o que é a Torre?" e "de 3.318 a 4.962 em 5 dias". Faltam gravações para os dois.
 - Não inventar horário, número de espectadores, sorteio nem prêmio. Se o dono informar os horários, passar a dizer.
 - No comentário, a linha da live vem logo depois do link do jogo. Na descrição, uma linha própria: "Live de PokeIdle quase todo dia na Twitch: canal ofhaab".
 - Parte final (Monzy + live + fecho) com até 14 s; o jogo continua sendo a maior parte e o começo do vídeo.
