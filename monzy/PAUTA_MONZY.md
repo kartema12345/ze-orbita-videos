@@ -180,7 +180,11 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 14, 15 e 16 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
 - Leitura: duelo segue na frente; torneio e dinheiro no título seguem fracos.
 
-## Shorts 20, 21 e 22 (28/12/2026): PRONTOS, ESPERANDO O PREÇO
+## Shorts 20, 21 e 22: PRONTOS, ESPERANDO O PREÇO (situação em 29/12/2026)
+
+- 29/12 às 6h11: o site do Monzy e o do jogo não abriram de novo (permissão sem resposta; o terminal também é bloqueado). Nada programado. Em 28/12 não saiu Short. O dono foi avisado por notificação às 6h20.
+- Nada novo produzido em 29/12: estes três são os do dia. Arquivos da fila já com data de 29/12 (11:40, 16:40, 20:40); se passarem do dia, mudar data e nome.
+- Vídeos reconferidos em 29/12: 1080x1920, 30 qps, som e textos certos, sem chat, saldo ou vendedor.
 
 - PREÇO NÃO CONFERIDO: em 28/12 às 6h15 o site do Monzy e o do jogo não abriram (permissão sem resposta). NÃO foram programados. O dono foi avisado.
 - PARA PROGRAMAR, depois que o dono confirmar os R$ 4,90 ou o site abrir: `git mv monzy/aguardando_preco/fila_pronta/*.json postador/fila/`, acertar o campo `quando` se o horário já passou (2 horas entre eles, no máximo 3 em 23h30) e enviar ao GitHub. Não mover os vídeos.
@@ -198,6 +202,11 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 11 Charizard x Gengar 449 | 09 Charizard shiny 181 | 01 4 contas 162 | 17 Dratini ou Blastoise 147 | 12 Hunt Analyser 93 | 14 dez regiões 83 | 13 quanto pedem 71 | 19 PvP 59 | FuK11zsHuok 57 | 16 IV 56 | 15 Mundial 22 | 18 raridade 20 (saiu às 20:40) | 10 US$ 1.000 12
 - Leitura: duelo e adivinhação com dois Pokémon no título rendem mais (11 e 17). O 17 fez 147 em cerca de 14 horas.
 - 17, 18 e 19 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
+
+## Medição de 29/12/2026, 6h20 (views, dados do Windsor)
+
+- 11 Charizard x Gengar 456 | 09 Charizard shiny 182 | 01 4 contas 169 | 17 Dratini ou Blastoise 157 | 12 Hunt Analyser 109 | 14 dez regiões 88 | 13 quanto pedem 76 | 19 PvP 74 | 16 IV 66 | FuK11zsHuok 62 | 18 raridade 54 | 15 Mundial 25 | 10 US$ 1.000 13
+- Nenhum comentário do público: nada a responder.
 
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
@@ -229,4 +238,4 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Comentários respondidos (ids)
 
-(nenhum até 28/12/2026: só há comentários do próprio canal)
+(nenhum até 29/12/2026: só há comentários do próprio canal)
