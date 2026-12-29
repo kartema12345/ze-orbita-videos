@@ -206,8 +206,16 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Ano-Novo: "onde já é 2027" fez 1.359.003 e 122.443, no mesmo canal de 5.220 inscritos; o voo que volta de ano, em espanhol, até 4.708 em 11 vídeos. Contra: outros 30 de Ano-Novo, mediana de 1.438 (amostra de um agente). https://youtu.be/UABXheCVNA0
 - Terra perto do Sol: 38.881 (23 vezes a mediana) e 1.660, no mesmo canal; 20 vídeos do tema, mediana de 2.519 (amostra de um agente). Sinal misto. https://youtu.be/sf8lV0dgo34
 - Hora de céu muda com a região do Brasil: falar "ao escurecer" ou "no fim da madrugada" e deixar as horas por cidade na legenda. O eclipse de 06/02 não aparece no extremo oeste do Amazonas.
-- YouTube, 0 views: a falha de Shorts com 0 views ou queda repentina foi reconhecida em 21/12, sem data de início nem de conserto (pela imprensa; o aviso oficial não abriu). Os vídeos 4 e 5 saíram em 22/12: ligação é palpite. Não apagar, não reenviar e não julgar tema por um vídeo lento. https://www.buzzincontent.com/news/youtube-shorts-showing-0-views-youtube-confirms-glitch-and-says-a-fix-is-coming-12932544
+- YouTube, 0 views (corrigido em 29/12, 19:17): o aviso oficial da falha de Shorts já estava com "[FIXED]" no título numa cópia de 22/12 às 8:32, antes dos vídeos 4 (14:28) e 5 (18:14): não explica os dois, nem vídeo lento de agora. O corpo do aviso não abre; início exato desconhecido. Não apagar, não reenviar e não julgar tema por um vídeo lento. https://support.google.com/youtube/thread/482113939
 - Instagram (02/12, pela imprensa): conteúdo de IA realista sem etiqueta perde recomendação; desenho claramente estilizado não precisa dela. Manter a nossa. https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+
+## Lido em 29/12/2026 (19:17: YouTube em turco, russo e outras; Facebook)
+
+- Terra com anéis: 75 vídeos em 4 línguas, mediana de 1.245, máximo de 29.162 (amostra de um agente; os 2 maiores conferidos). Tema lotado e fraco no YouTube. https://youtu.be/hFWkp7HsKlk
+- Encolher como formiga em casa: 333.562 e 104.423, contra 31.427 e 4.789, no mesmo canal turco de 210 inscritos (mediana de 8.884 em 40). Hipótese de 1 canal. https://youtu.be/2RVOyqybOFI
+- Terra mudando de tamanho, no mesmo canal: Mercúrio 48.941 e Júpiter 41.480, umas 5 vezes a mediana. Contra: metade do tamanho, em francês, 1.141 (sem conferência).
+- Facebook, rotina sem gravidade: o 37 passou de 300 (412 com 11 h). Já são 4 (21, 33, 34 e 37), contra 3 dos outros 13 com 24 h. Hipótese mais forte, sem causa provada; o 39 é o próximo a conferir.
+- Prazo em cena: o número precisa valer também depois que a cena muda. Em Marte, soltar o paraquedas encurta a queda, e o rótulo do cronômetro teve de mudar. Refazer a conta a cada fase.
 
 ## Ferramentas
 
@@ -221,4 +229,3 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 
 
-- Quando a falha de Shorts com 0 views começou e se já foi consertada (reconhecida em 21/12): https://support.google.com/youtube/thread/482113939 (o texto não abre; não insistir).

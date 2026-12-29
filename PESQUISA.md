@@ -2,6 +2,54 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 29/12/2026, 19:17 (4 pesquisadores e 1 supervisor)
+
+18 itens: 10 aprovados, 7 corrigidos, 1 reprovado. Busca no YouTube: turco, russo, francês, alemão e indonésio (18 chamadas ao Zapier, somando os agentes e o supervisor).
+
+### Aprovados
+
+- Terra com anéis, tema fraco: 75 vídeos, mediana de 1.245, máximo de 29.162 (https://youtu.be/hFWkp7HsKlk ; amostra de um agente).
+- Fortes, só registro: sal do mar na terra, 71.029 (https://youtu.be/h47ORr1-NA0 ); Terra sem girar, 89.079 (https://youtu.be/RIX2vM2tqMU ), mas 3.781 em outro canal, e já fizemos o 09; Apophis, 87.332 (https://youtu.be/e7wuFtpJiag ; mediana não lida).
+- Visto, vídeo 40: a fita atravessa a caixa roxa (7 a 10 s) e a perna do Zé (10,7 s); `gerador/v40/cenas.js`, linha 165.
+- Visto, vídeo 40, regras: estrago no quadro 0, prateleira aos 6 s, cronômetro aos 3,2 s e coerente, pergunta aos 12 s, um número por vez, despedida de 3,2 s.
+- Mudança à vista e troca de fase deram certo no 40: viram conferência final.
+- Riscos do sistema solar (21:50) e da meia (8:50): poeira marrom perto da pele e flocos claros em parede clara (palpite).
+- Facebook, rotina sem gravidade (hipótese): o 37 passou de 300; 21, 33, 34 e 37 contra 3 dos outros 13.
+- Medido, teste da casa: medianas de pulo de 24,9% (34, 37, 39) e 25,4% (29 e 32), quase empate. Só 34, 29 e 32 têm 24 h. Esperar 02/01.
+- Falha de Shorts com 0 views: título oficial já com "[FIXED]" em 22/12 às 8:32. Não explica os vídeos 4 e 5.
+- Leituras das redes e alertas (abaixo).
+
+### Corrigidos
+
+- Encolher como formiga: 333.562 (umas 37 vezes a mediana de 8.884), 104.423, 31.427 e 4.789, tudo de 1 canal (https://youtu.be/2RVOyqybOFI ). Virou ideia, item 27.
+- Terra mais perto do Sol: em Brasília é 02/01 às 23h38, não 3/01.
+- Terra com anéis: ficha pronta (item 25). Mudou: três falas, pergunta clara sozinha, sinal fraco registrado.
+- Pousar em Marte: ficha pronta (item 26). Mudou: rótulo do cronômetro depois que o paraquedas solta (errado em uns 1,5 s), sinal com data, painel no lugar de diagrama em tela cheia.
+- Vídeo 40, olhar: pula em 1 quadro (visto aos 26,3 s; os outros pontos, em quadros do agente ou no código). O conserto no corte calcula o olhar final da cena anterior.
+- Vídeo 40, explicação: 15,3 dos 20,6 s sem o Zé. Efeito na audiência não medido.
+- Vídeo 38: segura pouco (12,3 s de média no Instagram; 25% no segundo 5 do TikTok, 49 views). Trecho e causa desconhecidos.
+
+### Reprovado
+
+- Terra do tamanho de Mercúrio (48.941) como apoio ao vídeo de 30/12 às 21:50: ele não vai ao YouTube. O vídeo segue na fila.
+
+### Leituras novas, 29/12, 19:21 (Windsor, cópia de 2 h 59 no Instagram do 20 ao 25; idade não informada no resto; TikTok e YouTube na hora)
+
+- Instagram: 20 com 1.395; 21 com 1.478; 22 com 1.340; 23 com 1.289; 24 com 269; 25 com 1.312; 26 com 274; 27 com 1.555; 28 com 201; 29 com 247; 30 com 256; 31 com 1.239; 32 com 1.197 e 22,6% de pulo (35 h); 33 com 691 e 21,8% (32 h); 34 com 1.431 e 16,1% (29 h); 35 com 164 e 32,1% (25 h); 36 com 129 e 38,1% (22 h); 37 com 1.022 e 24,9% (11 h); 38 com 444 e 27,5% (8 h 15); 39 com 238 e 25,8% (5 h; o 34 tinha 1.416); 40 com 56 e 8,2% (1 h 17, cedo). Envios: 0. 82 seguidores, seguindo 116.
+- Facebook: 20 com 997; 21 com 1.081; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.020; 27 com 219; 28 com 215; 29 com 216; 30 com 222; 31 com 211; 32 com 207; 33 com 599; 34 com 451; 35 com 214 (25 h). Sem 24 h ainda: 36 com 206, 37 com 412 (11 h), 38 com 144, 39 com 146 e 40 com 18.
+- TikTok: 20 com 339; 23 com 394; 25 com 182; 28 com 204; 30 com 92; 33 com 158 (32 h); 35 com 73 (25 h: não bateu a meta de 100); 38 com 49 (8 h); 40 com 10 (1 h 17). Segundos 5 e 10: 33 com 44 e 31%; 35 com 26 e 14%; 38 com 25 e 10%; 40 com 46 e 38%, só 10 views, não prova nada.
+- YouTube: 20 com 1.630; 23 com 1.474; 25 com 1.239; 28 com 1.428; 30 com 1.245; 33 com 1.224; 35 com 959 (24 h 30); 38 com 320 (7 h 31); 40 com 3 (31 min). O 38 passou de 300, mas às 6 h devia ter uns 286 (estimativa): contar na decisão de 02/01.
+- Teste de entrega, TikTok: com o 35, 10 de 12 acima de 100, ainda mais de 3 em 4. Subir para 3 por dia em 30/12 continua valendo.
+- Pessoas novas comentando nos vídeos 30 a 40: nenhuma além da já contada (lista com até 5 h 56 de atraso). Nenhum comentário sem resposta à vista.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média (máximo de 2,8, no Facebook).
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas); itens 25 e 26 prontos; ideia 27; "Lá se foi" trocado nas fichas 16, 20 e 21. Falta roteiro: tema de 02/01 (Terra mais perto do Sol), testes 2 a 4 e comparação 2 em diante do YouTube, prazos 3 e 4 do TikTok. `SABEDORIA.md`: anéis, encolher, Facebook, falha de Shorts.
+
+Quem trabalhou pior, segundo o supervisor: o agente 1 (omitiu um vídeo de 104 mil no próprio canal do achado e não buscou sistema solar nem meia). Melhor: o agente 3.
+Não conferido: redes na fonte pelo supervisor (só as contas), amostra dos 75 vídeos, som do 40, duração real das falas novas, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
 ## 29/12/2026, 16:17 (4 pesquisadores e 1 supervisor)
 
 22 itens: 12 aprovados, 8 corrigidos, 2 reprovados. Busca no YouTube: espanhol (34 chamadas ao Zapier, somando os agentes e o supervisor).

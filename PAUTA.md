@@ -73,13 +73,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 16:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 19:17)
 
-- Olhar sem pulo: misturar `lk` (cabeça e olhos) e expressão por 0,2 s, no meio da cena e no corte; hoje só os braços são misturados (falha: 39, aos 1,3, 3,9, 15,4 e 36,1 s; `gerador/v39/cenas.js`, linhas 121 a 131 e 143). Às 18:50: furo, Nina e relógio. Às 21:50: corda e cesto.
-- Chão acima da legenda: objeto da ação ou da pergunta acima de 1.390 px (falha: 39, legenda no pé de 34,6 a 42 s e no fim). Às 18:50: fita rolando (10,2 a 11,3 s). Às 21:50: cesto tombando (10 a 12 s).
-- Mudança grande à vista: mostrar por 0,5 s ou dizer na fala, também quando algo se conserta (falha: 39, presilhas entram sem aviso de 35,5 a 36,2 s). Às 18:50: porta fechando. Às 21:50: varal envergando antes de arrebentar. Nada volta limpo.
-- Explicação com acontecimento: no máximo 2 falas da Nina seguidas sem algo novo; a das 21:50 já foi trocada na ficha (item 8).
-- Troca de fase: corda, lençol, cesto e fita começam na última posição da fase anterior; a cortina do 39 rasgou em 1 quadro (11,25 s).
+- Olhar sem pulo (falhou de novo no 40, aos 15,2 e 26,3 s; `gerador/v40/cenas.js`, linhas 127 a 139): no meio da cena, trocar `a<T?A:B` por `mix(A,B,ss(T,T+.2,a))` em cada eixo de `lk`; no corte, calcular o `lk` final da cena anterior e misturar com o novo por 0,2 s, como os braços já fazem com `en`. Não guardar em variável: a geração roda em mais de um processo. 21:50: corda e cesto. 8:50: meia e troca da sola para os dedos.
+- Nada atravessa o Zé nem outro objeto (falha: 40, a fita cruza a caixa roxa de 7 a 10 s e a perna aos 10,7 s; linha 165), e o objeto da ação fica acima de 1.390 px. 21:50: corda, roupa e cesto caem ao lado ou à frente dos pés. 8:50: flocos maiores, com borda escura na parede clara, longe do corpo.
+- Explicar com o Zé em cena: no máximo 1 plano seguido sem ele e 2 falas da Nina sem algo novo (no 40, 15,3 dos 20,6 s de 20,7 a 41,3 s ficam sem o Zé). Prazo correndo: cronômetro sempre na tela. 21:50: explicar no quintal, com o lençol sujando e torcendo. 8:50: flocos indo ao filtro no mesmo quarto.
+- Não usar "Lá se foi": já saiu em vídeos seguidos. Trocado nas fichas 16, 20 e 21; só a 23 ficou com ela.
+- Conferir antes de publicar: mudança grande à vista (0,5 s ou dita na fala) e objeto que começa na última posição da fase anterior. O 40 cumpriu as duas; é 1 vídeo só.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -341,7 +341,7 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
       - 5,1 Zé: Para! O meu almoço tá aí dentro!
       - 7,2 Zé: A tampa rachou! E amassou a minha marmita!
       - 9,7 Zé: Ih! A cinta soltou! Segura, cordinha!
-      - 12,1 (PERGUNTA, a escolha cai perto de 13,5) Zé: Lá se foi o almoço! Passeio: leva comida ou compra lá?
+      - 12,1 (PERGUNTA, a escolha cai perto de 13,5) Zé: Adeus, almoço! Passeio: leva comida ou compra lá?
       - 15,6 Zé: Eu levo! Sempre!
       - 16,9 Nina: Eu compro! E a minha ninguém amassa!
       - 19,2 Zé: Mas quem tá amassando? Não tem ninguém lá fora!
@@ -413,7 +413,7 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
       - 0,1 Zé: Nina! Minha horta virou areia!
       - 2,2 Nina: Inverti o giro da Terra, Zé! Ela tá girando ao contrário!
       - 5,5 Zé: Essa areia tá engolindo minhas melancias!
-      - 8,0 Zé: Olha a cerca! E lá se foi o espantalho!
+      - 8,0 Zé: Olha a cerca! E derrubou o espantalho!
       - 10,5 Zé: Ai! Quebrou! Fiquei só com o cabo!
       - 12,7 (PERGUNTA) Zé: Dois dias a mais no ano: você dorme ou viaja?
       - 15,7 Zé: Eu durmo!
@@ -478,7 +478,7 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
       - 29,4 Zé: O som quase não chega! Mas de perto tem!
       - 32,2 Zé: Júpiter! Ué, cadê o chão?
       - 33,8 Nina: Não tem chão firme! E a gravidade aí passa do dobro da nossa!
-      - 37,8 Zé: Ei! Lá se foi a minha plataforma!
+      - 37,8 Zé: Ei! A minha plataforma caiu!
       - 40,0 Zé: Mercúrio! Três, dois, um... Ih, falhou?
       - 42,0 (VIRADA) Nina: Olha pra cima! Estourou! Aí quase não tem ar pra levar o som!
       - 45,9 Zé: Mas sem ar, como é que queimou?
@@ -674,9 +674,146 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Títulos: "O que dá para ver DO BRASIL no céu em 2027?" (recomendado) / "4 datas de 2027 para olhar o céu do Brasil" / "O Sol vai levar uma mordida em fevereiro" / "O eclipse de 2027 que dá para ver do Brasil" / "Esse eclipse famoso você NÃO vai ver daqui"
    - Certeza: alta para 06/02, 22/01, 06/05 e 24/11; média para o limite oeste do eclipse, que é só conta nossa: conferir Tabatinga em mapa da NASA. "Grãozinhos que queimam no alto": conhecimento geral, sem página aberta. Hipótese: que o tema renda.
 
-25. E se a Terra tivesse anéis? (ideia de 29/12, para 31/12 às 18:50, teste 1 de 4 do YouTube, 4 a 8 s; FALTA ROTEIRO e nenhum fato conferido. Astro mudado à vista: 22, 25 e 31 passaram de 1.200 no Instagram, mas o 36 fez 129 em 19 h. Não repetir a varanda nem o gelo do 31. Reserva: Marte no lugar da Lua, que seria a terceira troca igual.)
+25. E se a Terra tivesse anéis? PRONTO (29/12, 19:17, já com as correções do supervisor), para 31/12 às 18:50, 4 redes. EXP YouTube 4 a 8 s, TESTE 1 de 4 (só se o curto fechar sem bater a meta). Sem prazo: não conta no TikTok. 208 palavras, uns 64,2 s estimados pelo ritmo das falas dos vídeos 30 a 40: medir na gravação.
+   - Par do teste: comparação 1 é o ímã (item 22, 205 palavras, 64,2 s). Os dois têm céu mudado e objeto comum esmagado de dia.
+   - Sinal conhecido: fraco. 75 vídeos em 4 línguas, mediana de 1.245, só 2 acima de 10 mil, máximo de 29.162 (https://youtu.be/hFWkp7HsKlk ; amostra de um agente); num canal com mediana de 8.884, 8.093. Fica porque o teste mede a curva de 5 a 9 s, não as views, e precisa de um par com astro para o ímã: não esperar estouro. Parentes: Saturno no lugar da Lua, 385 mil no Dacosmos (10 vezes a mediana) e 22 mil no imaginexlab, contra mediana de 1.319 em 12 vídeos em espanhol. No Instagram, nossos 22, 25 e 31 passaram de 1.200, mas o 36 fez 129 em 19 h. Que renda é hipótese.
+   - Não repetir: varanda, rede, poste, telhadinho, gelo e limite de Saturno (31); quintal e cadeira (25); melancias (20 da fila); lençol, cesto e varal (8 da fila); placa que cai na cancela (22 da fila); barco no telhado (36); terraço noturno (21 da fila).
+   - NÃO MUDAR, por causa do teste: o satélite chega entre 4,7 e 7,5 s, no mesmo lugar, e nada de número, medida, cartão ou diagrama até 9 s. "Uma", na fala do Zé, é artigo. O primeiro número só entra aos 54,5 s.
+   - Quadro 0: laje de cimento pintada de azul-claro, com mureta alta, manhã clara, casas coloridas ao fundo. No alto do quadro, atravessando o céu, um arco largo e claro de pedra, em faixas bege e cinza. No meio, sobre um pilarzinho de tijolo, a caixa-d'água azul, já furada: pedra cravada na lateral, rachadura e um jato de água. Zé ao lado, touca de banho e toalha laranja no ombro, mãos na cabeça. Caixa da pergunta no alto, sem cobrir a caixa-d'água nem todo o arco.
+   - Os dois estragos dos primeiros 9 s
+      - (1) 0 a 4,7 s: a rachadura cresce sem parar e o jato engrossa; aos 2,6 s, mudar o enquadramento na mesma laje. Zé se afasta.
+      - (2) 4,7 s: sombra cresce no piso, Zé olha para cima. 5,8 s: um satélite de desenho, com uma asa só, esmaga a caixa vazia de gente em volta; ela se parte e a água toda se espalha. 6,8 s: reação do Zé, ensopado. O satélite fica encravado no pilar.
+   - Ação por tempo
+      - 9,3 s: Nina aponta para cima; de longe, uma pedra do anel bate num satélite (0,8 s, sem texto).
+      - 11,7 s: Zé abre a torneira da laje: uma gota. Caixa com as duas opções.
+      - 17,8 s: a câmera sobe até o arco. 19,9 s: zoom, pedras girando. 22,8 s: um bloco de gelo faz fumacinha e some, ao lado das pedras, que ficam.
+      - 26,3 s: Macapá, à beira do rio; o arco afina à vista, em 0,5 s, até virar uma linha que sobe reta e passa por cima da cabeça.
+      - 32,4 s: Porto Alegre, parque; a linha se abre num arco largo, inclinado, do lado NORTE.
+      - 34,8 s: "JULHO" na tela, sem dia (no fim do mês a sombra já saiu de Porto Alegre); o arco cobre parte do Sol, a luz cai em 0,5 s ou mais. 38,6 s: a poça congela sob o chinelo. Sem neve.
+      - 40,7 s: volta à laje quebrada. 42,6 s: asteroide passa perto do globo, estica e se desfaz; os pedaços se espalham num anel achatado sobre o equador.
+      - 49,2 s: Terra antiga com anel. 54,5 s: 21 marcas acendem numa faixa larga dos dois lados do equador. Texto "HIPÓTESE DE 2024".
+      - 58,8 s: pedrinha fura o balde do Zé, longe da mão dele. A água escorre até o fim. Caixa-d'água, pilar, satélite e balde seguem quebrados.
+   - Objeto da ação acima da legenda (1.390 px): caixa-d'água no pilar, na metade de cima; satélite acima dela; balde sobre a mureta, nunca no chão; a poça de 38,6 s em plano de cima, no meio do quadro.
+   - Falas (tempos estimados)
+      - 0.1 Zé: Nina! Caiu pedra na minha caixa-d'água!
+      - 2.6 Nina: Sai de perto, Zé! É pedra do anel!
+      - 4.7 Zé: Que anel?! Ih! Vem coisa maior!
+      - 6.8 Zé: Um satélite?! Esmagou a caixa inteira!
+      - 9.3 Nina: Pedra do anel acertou ele lá no alto!
+      - 11.7 Zé: E o meu banho?! Banho: de manhã ou à noite?
+      - 14.4 Zé: Eu tomo à noite!
+      - 15.8 Nina: Eu, de manhã! Com paninho seco!
+      - 17.8 Zé: E o que é esse arco no céu?
+      - 19.9 Nina: É um anel, tipo o de Saturno! Só que de pedra!
+      - 22.8 Nina: O de lá é quase todo de gelo! Perto do Sol, gelo não dura!
+      - 26.3 Zé: Vou ver lá de Macapá! Emagreceu?!
+      - 28.5 Nina: Aí passa a linha do equador! Você vê o anel de lado, um risquinho!
+      - 32.4 Zé: E de Porto Alegre? Eita, que largura!
+      - 34.8 Nina: Em julho, ele tampa parte do Sol! O inverno podia esfriar mais!
+      - 38.6 Zé: Tô vendo! Congelou a minha poça!
+      - 40.7 Zé: Mas de onde veio tanta pedra?
+      - 42.6 Nina: De um asteroide que passou perto demais! A gravidade da Terra quebrou ele!
+      - 47.1 Zé: Ainda bem que é só faz de conta!
+      - 49.2 Nina: Talvez não! A Terra pode ter tido um, bem antes dos dinossauros!
+      - 53.0 Zé: Sério?! E cadê ele?
+      - 54.5 Nina: Caiu aos poucos! A pista: vinte e uma crateras, perto do equador daquela época!
+      - 59.2 Zé: Outra pedra?! No meu balde, não!
+      - 61.3 Zé: Me segue, que eu fiquei sem banho! Eu tomo à noite! E você?
+   - Marcas: PERGUNTA aos 11,7 s; VIRADA aos 49,2 s; FIM aos 61,3 s, uns 3,4 s. No máximo 2 falas seguidas da Nina, e a segunda (22,8 s) traz o gelo sumindo.
+   - Caixa da pergunta: "BANHO:" em cima, DE MANHÃ ou À NOITE embaixo. Zé: à noite. Nina: de manhã.
+   - Instagram, 1ª linha: "Banho: de manhã ou à noite?" Comentário do canal: "Eu tomo à noite 😅 e vocês?"
+   - Fatos, com página aberta hoje (lidas por resumo automático)
+      - Sem gelo: "they wouldn't have ice". No equador, o anel parece "a thin line rising straight up from the horizon"; em latitudes médias, "a giant arch, crossing from one end of the sky to the other". O anel faz sombra no hemisfério em inverno, e os invernos "might be colder and more severe". https://space.com/what-if-earth-had-rings.html
+      - Hipótese do anel antigo: "the positions of 21 asteroid impact craters"; "All these craters are located within 30 degrees of the equator"; "As the asteroid passed within Earth's Roche limit, it broke apart due to tidal forces"; "Over millions of years, material from this ring gradually fell to Earth". A idade, 466 milhões de anos, está no título. É especulação dos autores, não fato provado. https://www.monash.edu/science/news-events/news/2024/earth-may-have-had-a-ring-system-466-million-years-ago
+      - Sem página aberta: "bem antes dos dinossauros" (eles surgiram há uns 230 milhões de anos); equador em Macapá; o motivo do gelo sumir ser o calor do Sol; anel de Saturno quase todo de gelo; pedaços de satélite que chegam ao chão.
+   - Contas nossas (Python). Hipóteses: anel fino, sobre o equador, de 1,3 a 2,3 raios da Terra (1.900 a 8.300 km de altura).
+      - Limite de Roche, corpo solto com densidade da Lua (3,34 contra 5,51): 2,88 raios, uns 12.000 km de altura. Bate com os 11.850 km da Space.com. O anel cabe dentro.
+      - Direção e altura do arco no céu, ao norte (borda de dentro / de fora): Macapá, reto sobre a cabeça, largura zero; Recife 58 / 76 graus; Brasília 35 / 63; São Paulo 20 / 50; Porto Alegre 11 / 41. A borda baixa fica do lado norte, perto do horizonte.
+      - Sombra ao meio-dia de junho: em Porto Alegre, a luz do Sol cruza o plano do anel a 2,02 raios, dentro dele; em São Paulo, a uns 1,84. Em Macapá não cruza o anel. Fim de dezembro: o Sol ilumina a face sul, a que o Brasil vê, e a sombra cai no outro hemisfério. Por isso o arco da laje está claro.
+      - De noite a sombra da Terra apaga um pedaço do arco: fora do roteiro, para não alongar.
+   - Exagero: pedra e satélite caindo inteiros na mesma laje; tamanho das pedras; poça congelando na hora; asteroide desfeito em segundos.
+   - NÃO dizer: que a Terra teve anel como certeza; "todo satélite bateria" (anel e satélites ficam em alturas diferentes: a pedra da cena vem caindo); que o anel escurece tudo ou causou uma era do gelo; que em Macapá some; "ao sul"; que a Lua vai virar anel; quanto esfriaria.
+   - Segurança: ninguém sobe na caixa nem na mureta; o satélite cai longe dos dois; pedra e estilhaço nunca tocam o Zé; ninguém olha direto para o Sol; Nina manda sair de perto.
+   - Descrição: "O anel antigo é hipótese de um estudo de 2024, com 21 crateras a até 30 graus do equador da época. Tamanho do anel e ângulos: conta nossa. Pedra e satélite inteiros na laje são exagero."
+   - Patinho: em cima da mureta, à direita, de 0 a 5 s; a água o leva e ele para no ralo.
+   - Capa: "CHOVEU PEDRA AQUI!" (quadro do satélite na caixa)
+   - Convite: "Me segue, que eu fiquei sem banho!"
+   - Títulos: "E se a Terra tivesse anéis?" (recomendado) / "Caiu um pedaço do céu na minha caixa-d'água" / "De Macapá, o anel seria só um risquinho" / "A Terra já teve anéis? Há 21 pistas" / "O anel que deixaria o inverno mais frio"
+   - Certeza: alta para o formato visto em cada latitude e para o lado norte; média para o anel antigo (hipótese) e para o frio; hipótese que o tema renda.
+26. E se você tivesse que pousar em Marte? PRONTO (29/12, 19:17, já com as correções do supervisor), para 01/01/2027 às 18:50, 4 redes. EXP TikTok prazo 2 de 4. 189 palavras, uns 66,5 s estimados, já com 1,9 s a mais na contagem: medir na gravação.
+   - Vaga: vídeo do teste de prazo é PULADO na ordem do YouTube; o teste 2 de 4 fica para o envio seguinte. O das 11:50 é DATA e também é pulado. O teste do Facebook começa em 01/01: não juntar neste vídeo.
+   - VALIDADE: a fala "mais de sete minutos" vale até 09/01/2027 (conta nossa). Se atrasar, refazer a fala e a virada.
+   - Sinal conhecido: nenhum medido; a busca na web só trouxe notícias do pouso do Perseverance ("7 minutos de terror"). Que o tema renda é hipótese. A aposta é o prazo honesto.
+   - Conferido em Publicados (01 a 40) e na fila: nenhum pouso. Marte já apareceu em avião (07), bola (15), pipa (23), tobogã (26) e corda (30), sempre no chão ou voando.
+   - Não repetir: porta que fecha, fita e prateleira (40); bola pegando fogo na queda (28); foguete que vai embora sem o Zé e grito (19); mala de roupa (23 da fila); paisagem de duna com tobogã (26).
+   - PRAZO: o paraquedas solta a cápsula a 2.100 m, a uns 320 km/h. Sem foguete, 2.100 m a 88,9 m/s dão 23,6 s. Na tela, 24.
+   - Quadro 0: céu cor de caramelo claro, chão vermelho com crateras enchendo a metade de baixo. Cápsula redonda, amarela, com janelão; paraquedas listrado de branco e turquesa, aberto e tremendo. Do lado de fora, presa por uma cinta, uma bicicleta vermelha já sem a roda da frente, que voa ao lado. Zé, de capacete e cinto, cara colada no vidro. Nina na outra poltrona. Caixa da pergunta pequena, sem cobrir a bicicleta.
+   - Os dois estragos dos primeiros 9 s
+      - (1) 0 a 4,5 s: a cápsula balança e a cinta da bicicleta desfia fio a fio. Aos 2,4 s, o cronômetro aparece em 24 e o enquadramento muda, sem sair da cápsula.
+      - (2) 4,5 a 7 s: a cinta arrebenta, a bicicleta se solta e a tampa do bagageiro vai junto, entortada. A bicicleta cai AO LADO, afastando-se devagar: nessa hora as duas têm quase a mesma velocidade.
+   - Ação por tempo
+      - 2,4 a 26,4 s: cronômetro no alto, em tempo real, de 24 a 0. Legenda pequena: "SE NINGUÉM FREAR" só até 17,8 s; dali até o zero, "BICICLETA NO CHÃO EM". O relógio não pula. (Com o paraquedas solto e sem foguete, a cápsula bateria uns 1,5 s antes do zero.) O chão cresce sem parar, sempre visível.
+      - 6,9 s: Nina mostra o paraquedas cheio, com poucas linhas de vento passando. 10,1 s: caixa com as duas opções.
+      - 17,8 s: o paraquedas se solta e sobe no quadro; tranco para baixo. 18,9 s: quatro foguetes acendem embaixo da cápsula, com a chama longe da bicicleta.
+      - 20,9 s: a cápsula freia e a bicicleta passa para baixo. 23,4, 24,4 e 25,4 s: Zé conta "três, dois, um". 26,4 s: ZERO, a bicicleta bate lá embaixo numa nuvem de poeira. Depois, "Coitadinha!".
+      - 31,1 s: velocímetro "320 KM/H" sobre a imagem da queda, 1 s. 36,5 s: na tela do painel, com o Zé em cena e o chão chegando no janelão, uma bolinha de luz sai de Marte e vai devagar para a Terra. Sem diagrama em tela cheia.
+      - 42,2 s: na mesma tela do painel, duas barras correm juntas, "POUSO: 7 MIN" e "SINAL EM 1º/01/2027: 7,5 MIN"; a do pouso termina antes.
+      - 47,1 s: volante de brinquedo do Zé sai na mão dele. 52,2 s: vista de fora, cápsula pendurada por três cabos no bloco dos foguetes.
+      - 56,8 s: toca o chão, os cabos se soltam à vista. 57,9 s: o bloco sobe, vai embora e cai longe, com poeirinha no horizonte. 62,6 s: Zé, com capacete, ao lado do guidão torto.
+      - Bicicleta, tampa e volante seguem quebrados até o fim.
+   - Objeto da ação acima da legenda (1.390 px): bicicleta e cinta no terço do meio, à direita; o impacto de 26,4 s na metade de cima, em plano inclinado; no fim, o guidão na altura do peito do Zé.
+   - Falas (tempos estimados; gravar "Três, dois, um" com 1 s entre os números e "Coitadinha!" só depois da batida; isso pode atrasar tudo o que vem depois em até 1 s, e o final vai a uns 67 s)
+      - 0.1 Zé: Nina! O paraquedas não segura!
+      - 2.2 Nina: Vinte e quatro segundos pro chão, Zé!
+      - 4.5 Zé: Quê?! Ai! A minha bicicleta se soltou!
+      - 6.9 Nina: O ar de Marte é fininho! Só paraquedas não dá conta!
+      - 10.1 Zé: Não quero olhar! Viagem: janela ou corredor?
+      - 12.8 Zé: Eu vou na janela!
+      - 14.2 Nina: Eu, no corredor! Agora solta o paraquedas!
+      - 16.8 Zé: Soltar?! Tá maluca?! Ai! Soltou!
+      - 18.9 Nina: Foguetes ligados! Segura firme!
+      - 20.9 Zé: Ei! A bicicleta passou a gente!
+      - 23.4 Zé: Três, dois, um... (ZERO aos 26,4) Coitadinha!
+      - 26.9 Nina: Sem os foguetes, era a gente ali!
+      - 29.0 Zé: A gente vinha tão rápido assim?
+      - 31.1 Nina: Uns trezentos e vinte por hora! Com paraquedas e tudo!
+      - 34.4 Zé: Então liga pra Terra! Pede ajuda!
+      - 36.5 Nina: Não dá tempo! Neste começo de janeiro, o sinal leva mais de sete minutos!
+      - 40.6 Zé: E o pouso leva quanto?
+      - 42.2 Nina: Uns sete, do alto do céu até o chão! Quando a Terra souber que começou, já acabou!
+      - 47.1 Zé: Então quem tá dirigindo?!
+      - 48.8 Nina: O computador! O robô Perseverance pousou assim, sozinho!
+      - 52.2 Zé: Ué! Por que a gente tá pendurado?
+      - 54.4 Nina: Ele também desceu assim, em cabos! Encostou no chão, corta!
+      - 57.9 Zé: Pousei! Ei! O foguete foi embora!
+      - 60.1 Nina: Ele cai longe, pra não acertar a gente!
+      - 62.6 Zé: Me segue, que eu vou colar a bicicleta! Eu vou na janela! E você?
+   - Marcas: PRAZO dito de 2,2 a uns 3,5 s; PERGUNTA aos 10,1 s; VIRADA aos 42,2 s; FIM aos 62,6 s, uns 3,6 s. Nunca há duas explicações seguidas da Nina.
+   - Caixa da pergunta: JANELA ou CORREDOR. Zé: janela. Nina: corredor.
+   - Instagram, 1ª linha: "Viagem: janela ou corredor?" Comentário do canal: "Eu vou na janela 😅 e vocês?" No TikTok, manter a legenda do modelo atual até o teste acabar.
+   - Fatos, com página aberta hoje (lidas por resumo automático)
+      - Freio fraco: "In the thin Martian atmosphere, the parachute is only able to slow the vehicle to about 200 miles per hour" (uns 320 km/h). Foguetes a cerca de 6.900 pés. "it takes more than 11 minutes to get a radio signal back from Mars" (era fevereiro de 2021). "Perseverance is designed to complete the entire EDL process by itself – autonomously". Descida em cabos; o bloco dos foguetes voa e pousa longe. https://scitechdaily.com/entry-descent-and-landing-the-most-intense-phase-of-the-mars-perseverance-rover-mission/
+      - Altura: paraquedas e tampa se separam a "about 6,900 feet (2,100 meters) above the surface"; cabos de 6,4 m, a uns 20 m do chão, 12 s antes do toque; fim "about seven minutes after atmospheric entry". https://www.nasa.gov/image-article/powered-descent-perseverance
+      - Em português: "O trajeto da órbita ao solo leva sete minutos"; a descida é "completamente automatizada, sem comunicação nenhuma com a Terra". https://olhardigital.com.br/2020/07/31/noticias/minutos-de-terror-entenda-como-o-perseverance-vai-pousar-em-marte/ (ela dá 7 min de sinal, diferente dos 11 da outra: usar só a conta do dia.)
+   - Contas nossas (Python)
+      - Prazo: 2.100 m a 320 km/h constantes = 23,6 s. Soltando o paraquedas e sem foguete, em queda livre, seriam 17 s: o relógio vale com o paraquedas aberto.
+      - Bicicleta (hipóteses: 12 kg, área de freio de 0,7 m², ar de 0,0155 kg/m³): chega ao chão aos 23,4 s, a uns 325 km/h. Com 0,5 a 0,9 m², de 22 a 25 s. Por isso ela pode bater no zero.
+      - Cápsula: na cena, os foguetes acendem a uns 590 m, bem mais tarde que no pouso real. Para ir de 93 a 10 m/s até 150 a 200 m, 7,5 a 8,5 s, com 1,4 a 1,5 vez o peso da Terra: dá, com foguete forte. Depois, descida lenta até os 57 s.
+      - Sinal Marte-Terra em 01/01/2027: distância de uns 136 milhões de km, 7,5 min só de ida (órbitas aproximadas). 05/01: 7,3; 09/01: 7,04; 10/01: 6,98. Menor distância em 19/02: 5,6.
+      - Virada: 7,5 é mais que 7. O aviso de "entrei no ar" chega depois do pouso.
+   - Exagero: bicicleta do lado de fora, que não aguentaria a entrada no ar; cápsula com janelão; foguete ligado no último instante; Zé de pé logo depois.
+   - NÃO dizer: que gente já pousou em Marte; que uma cápsula com pessoas desceria igual (o Perseverance pesa perto de 1 tonelada; nave com gente seria bem mais pesada, sem fonte aberta); que o paraquedas não serve para nada; "11 minutos"; que são sete minutos em toda missão; "24 segundos" como prazo oficial da NASA; que Marte não tem ar; que alguém na Terra controla.
+   - Segurança: todos de cinto e capacete; ninguém salta, abre a porta nem solta o cinto na queda; nada de paraquedas caseiro, lençol ou guarda-chuva; a bicicleta está vazia. Nenhum gesto para criança copiar.
+   - Descrição: "Os 24 segundos são conta nossa: 2.100 metros a 320 km/h, números do pouso do robô Perseverance. Eles valem com o paraquedas aberto. No pouso real, os foguetes ligam a 2.100 metros; aqui, ligam bem mais baixo. O tempo do sinal é o de 1º de janeiro de 2027. A bicicleta é exagero."
+   - Patinho: no painel da cápsula, à esquerda, de 6,9 a 12 s, balançando.
+   - Capa: "NÃO TÁ FREANDO!" (cápsula, bicicleta solta e chão perto)
+   - Convite: "Me segue, que eu vou colar a bicicleta!"
+   - Títulos: "E se você tivesse que pousar em Marte?" (recomendado) / "24 segundos para não bater em Marte" / "Em Marte, só o paraquedas não salva" / "Você pousa em Marte antes de a Terra saber" / "Minha bicicleta chegou em Marte antes de mim"
+   - Certeza: alta para 2.100 m, 320 km/h, 7 minutos, cabos e pouso automático; alta para o sinal passar de 7 min em 01/01; média para a bicicleta bater no zero. Hipótese: que o prazo segure e que o tema renda.
 
-TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (FEITO, vídeo 39); 29/12 às 18:50, nave furada (FEITO, vídeo 40); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA, item 21, PRONTO); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, ímã mais forte do universo (item 22, PRONTO); 31/12 às 11:50, Ano-Novo duas vezes (DATA, item 23, PRONTO; reserva: virada na estação). 31/12 às 18:50, teste 1 de 4 do YouTube: Terra com anéis (item 25, FALTA ROTEIRO). 01/01 às 11:50: céu de 2027 do Brasil (DATA, item 24, PRONTO). Procurar também 3 temas com prazo de verdade para o teste do TikTok.
+27. E se você encolhesse até o tamanho de uma formiga? (ideia de 29/12, hipótese de 1 canal turco de 210 inscritos: "não toque no sabão", 333.562, umas 37 vezes a mediana de 8.884 em 40 vídeos, https://youtu.be/2RVOyqybOFI ; "não se molhe", 104.423; mas também 31.427, 4.789 e, encolher até uma célula, 1.701. Usar outro objeto de casa, nunca o sabão, e roteiro próprio. Nenhum fato conferido.)
+
+TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (FEITO, vídeo 39); 29/12 às 18:50, nave furada (FEITO, vídeo 40); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA, item 21, PRONTO); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, ímã mais forte do universo (item 22, PRONTO); 31/12 às 11:50, Ano-Novo duas vezes (DATA, item 23, PRONTO; reserva: virada na estação). 31/12 às 18:50, teste 1 de 4 do YouTube: Terra com anéis (item 25, PRONTO). 01/01 às 11:50: céu de 2027 do Brasil (DATA, item 24, PRONTO). 01/01 às 18:50: pousar em Marte (item 26, PRONTO, prazo 2 de 4 do TikTok; vale só até 09/01). Procurar também 2 temas com prazo de verdade para o teste do TikTok.
 
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr
