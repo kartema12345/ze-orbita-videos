@@ -1,0 +1,3 @@
+# junta as partes com o som e recomprime (rodar dentro de gerador/); troca a cena "fim" (c.mp4, quadros 1422 a 1511). bash v38/junta.sh saida.mp4
+ffmpeg -y -v error -i v38/mix.wav -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=44100,alimiter=limit=0.58:level=0" -c:a aac -b:a 192k v38/a.m4a
+ffmpeg -y -v error -i v38/a.mp4 -i v38/b.mp4 -i v38/c.mp4 -i v38/a.m4a -filter_complex "[1:v]trim=end_frame=667,setpts=PTS-STARTPTS[b];[0:v][b][2:v]concat=n=3:v=1,fps=24[v]" -map "[v]" -map 3:a -c:v libx264 -preset medium -b:v 4600k -maxrate 7000k -bufsize 12000k -pix_fmt yuv420p -c:a copy -movflags +faststart ../videos/$1
