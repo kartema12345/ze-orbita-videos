@@ -111,3 +111,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v39/` gera o vídeo 39, "E se você fosse dormir no espaço?" (63 s). Mesmos comandos, trocando `v1` por `v39`; antes, `v39/build.py` monta o `main.js` a partir de `v39/cenas.js` e da base do `v34`. `v39/capa.py` gera a capa, `v39/chk.py` confere as cenas e `bash v39/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+
+`gerador/v40/` gera o vídeo 40, "E se a sua nave furasse?" (61 s). Mesmos comandos, trocando `v1` por `v40`; antes, `v40/build.py` monta o `main.js` a partir de `v40/cenas.js` e da base do `v34`. `v40/capa.py` gera a capa, `v40/chk.py` confere as cenas e `bash v40/junta.sh a b '' saida.mp4` junta as partes com o som.
