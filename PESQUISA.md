@@ -2,6 +2,50 @@
 
 Mais novo em cima. Manter 7 dias. Só entra o que o supervisor aprovou ou corrigiu. "Medido" é número lido; "hipótese" e "palpite" vêm marcados.
 
+## 29/12/2026, 12:17 (4 pesquisadores e 1 supervisor)
+
+15 itens: 9 aprovados, 5 corrigidos, 1 reprovado. Busca no YouTube: inglês (37 chamadas ao Zapier, somando supervisor e coordenador).
+
+### Aprovados
+
+- Visto, vídeo 38: mar e colher baixam e, no corte de 13,54 s, já estão no alto, sem mostrar a subida (`gerador/v38/cenas.js`, linhas 54 e 55).
+- Visto, vídeo 38: a legenda cobre a barra da Terra de 28,4 a 31,9 s, e a barra da colher para aos 29,8 s.
+- Visto, vídeo 38, regras: estrago no quadro 0, segundo estrago (tábuas 6,9 s; cadeira 8,0 s), pergunta aos 14,9 s e despedida de 3,3 s cumpridos; o balde cruza o braço do Zé aos 32,2 s (linha 102).
+- Riscos nas fichas de dormir e nave furada: tira, cortina, saco, fita, tubo e relógio podem pular na troca de fase.
+- Medido, curtidas no Instagram: 2,92% das views do 1 ao 26 (524 em 17.949) e 1,35% do 27 ao 36 (96 em 7.097). Views de seguidores foram de uns 4% para 2%: mesmo que cada uma valesse uma curtida, isso não cobre a queda. Causa desconhecida.
+- Medido, vídeo 37: 879 views em 4 h 11, no ritmo do 32 (822 em 4 h) e não do 34. O pulo foi de 14,2% a 24,7%: provisório.
+- Medido, Facebook: o 33 fechou 24 h com 599, 5º de 14 (20 a 33) acima de 300.
+- Evitar a Terra parando de girar: 23 vídeos em inglês, máximo de 2.819; já fizemos o 09.
+- Tabela do Instagram: os 19 vídeos relidos pelo supervisor batem.
+
+### Corrigidos
+
+- Fogos em cada planeta: pronto na fila (item 21), 30/12 às 18:50. Mudou: guardanapos no lugar de uvas, tóxicas para cachorro (conhecimento geral); primeiro fogo aos 10,9 s; fogo também em Júpiter; o cachorro sai porque o barulho parou, não pela luz.
+- Ímã mais forte do universo: pronto na fila (item 22), 31/12 às 8:50. Mudou: 50 mil km no lugar da metade do caminho até a Lua, onde a nossa conta dá 14 militeslas contra perto de 400 que um cartão de banco pede; "gravidade" no lugar de "peso"; acontecimento aos 40 s.
+- Céu de 2027: ângulo "do Brasil", abrindo com 06/02 (ver Datas na `PAUTA.md`).
+- Ano-Novo duas vezes: serve às 11:50 de 31/12, não às 8:50, onde derrubaria duas comparações (item 23).
+- Vídeo 38, soltura: tronco, pés e vara pulam de 9,67 a 9,71 s. São três tábuas que saltam, e não duas (7,92, 8,33 e 8,75 s, linha 99).
+
+### Reprovado
+
+- "Quanto tempo a Nina aguenta em Vênus?" como prazo: os 127 min são da sonda Venera 13, e não é perigo de segundos.
+
+### Leituras novas, 29/12, 12:21 (Windsor, idade da cópia não informada para Instagram e Facebook)
+
+- Instagram: 20 com 1.395; 21 com 1.478; 22 com 1.340; 23 com 1.289; 24 com 268; 25 com 1.312; 26 com 274; 27 com 1.553; 28 com 200; 29 com 247; 30 com 256; 31 com 1.239; 32 com 1.197 e 22,6% de pulo (28 h); 33 com 687 e 21,4% (25 h), subindo; 34 com 1.429 e 16,1% (22 h); 35 com 161 e 32,8% (18 h); 36 com 128 e 38,4% (15 h); 37 com 879 e 24,7% (4 h 11); 38 com 407 e 17,0% (1 h 14). Envios: 0. 81 seguidores, seguindo 116.
+- Facebook: 20 com 997; 21 com 1.081; 22 com 981; 23 com 212; 24 com 207; 25 com 195; 26 com 1.019; 27 com 219; 28 com 215; 29 com 216; 30 com 222; 31 com 211; 32 com 206; 33 com 599; sem 24 h ainda: 34 com 441 (22 h), 35 com 214, 36 com 205, 37 com 96 e 38 com 12. 8 seguidores.
+- TikTok: 20 com 339; 23 com 394; 25 com 182; 28 com 203; 30 com 92; 33 com 121 (25 h, passou da meta de 100); 35 com 71 (18 h); 38 com 13 (1 h 14). Segundos 5 e 10: 33 com 46 e 33%; 35 com 26 e 14%. 2 seguidores.
+- YouTube, 12:35 (na hora): 25 com 1.232; 28 com 1.428; 30 com 1.244; 33 com 1.226; 35 com 961 (15 h); 38 com 0 aos 45 min, público e processado. É cedo: reler depois das 13:50.
+- Pessoas novas comentando nos vídeos 30 a 38: nenhuma além da já contada. No 38 há 1 comentário no Instagram, das 12:08, sem resposta na lista (texto não lido): fica para a produção.
+- Nenhuma rede parada em 0, nenhum vídeo sumido e nenhum acima de 5 vezes a média.
+
+### Virou ação
+
+- `PAUTA.md`: melhorias renovadas (5 linhas), fogos e ímã prontos, Ano-Novo duas vezes e céu de 2027 com direção. Falta roteiro: 31/12 às 11:50 (item 23), céu de 2027 (01/01) e tema de 31/12 às 18:50; prazos 2 a 4 do TikTok seguem sem tema. `SABEDORIA.md`: temas em inglês e curtidas.
+
+Quem trabalhou pior, segundo o supervisor: o agente 2 (não comparou a própria conta do ímã com o cartão, pôs uva perto do cachorro e deixou Júpiter sem fogos). O agente 1 omitiu um vídeo de 185 mil do mesmo canal.
+Não conferido: eclipse de 02/08 na NASA, campo de 100 bilhões de teslas, som em Marte, Júpiter e Mercúrio em página aberta hoje, Facebook e TikTok pelo supervisor, som e retenção do 38, duração real das falas novas, texto original das páginas (lidas por resumo automático), aviso de punição (o Windsor não mostra).
+
 ## 29/12/2026, 9:17 (4 pesquisadores e 1 supervisor)
 
 18 itens: 6 aprovados, 9 corrigidos, 3 reprovados. Busca no YouTube: português (43 das 250 chamadas do Zapier, somando o supervisor).

@@ -73,13 +73,13 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 
 Em Publicados, marcar "EXP" com as redes em que o vídeo contou como teste.
 
-## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 9:17)
+## MELHORIAS PARA O PRÓXIMO VÍDEO (pesquisa ao longo do dia; no máximo 5 linhas; revisto em 29/12 às 12:17)
 
-- Mão e objeto juntos: calcular primeiro a pose já misturada e só depois prender o objeto nela (falha: 37, `gerador/v37/cenas.js`, linhas 128, 130 e 133 antes da 158). Próximos: tira e cortina (dormir), fita (nave), cesto (sistema solar).
-- Braço nunca troca de pose em 1 quadro: misturar por 0,2 s também no MEIO da cena, não só no corte (falha: 37, aos 40,75 e 60,17 s, linhas 123 e 125).
-- Tamanho e estrago pelo tempo total, inclusive em diagrama e exemplo (falhas: 36, Lua muda de tamanho; 37, pijama volta limpo). Exemplo de "outro dia" precisa parecer outro dia.
-- Explicação com acontecimento: no máximo 2 falas seguidas da Nina sem algo novo na imagem.
-- Nada passa na frente nem através do Zé ou de borda (falha: 36, peixe, 33,2 a 34,2 s); ação acima de 1.390 px; antena e legenda fora do assunto.
+- Troca de fase sem pulo: cada fase começa na última posição da anterior; misturar braço, tronco, pés e objeto por 0,2 s, no corte e no MEIO da cena (falha: 38, de 9,67 a 9,71 s, e três tábuas, aos 7,9, 8,3 e 8,8 s). Hoje: tira, cortina e saco (14:50); fita, tubo e relógio (18:50); corda, lençol e cesto (21:50).
+- Mão e objeto juntos: calcular primeiro a pose já misturada e só depois prender o objeto nela (falha: 37; no 38 deu certo até soltar).
+- Mudança grande sempre à vista: mostrar 0,5 s dela ou dizer na fala (falha: 38, colher e morro reaparecem no alto no corte de 13,54 s). Hoje: noite da Estação (14:50) e ida à cápsula (18:50). Tamanho e estrago pelo tempo total; nada volta limpo.
+- Explicação com acontecimento: no máximo 2 falas seguidas sem algo novo; barra ou gráfico mexe até o fim da fala (falha: 38, barra parada de 29,8 a 31,9 s).
+- Nada passa na frente nem através do Zé (falha: 38, balde no braço aos 32,2 s). Ação e base de comparação acima de 1.390 px: a legenda cobriu a barra da Terra de 28,4 a 31,9 s.
 
 ## TESTE DE ENTREGA: 23/12 a 29/12/2026 (vale acima das outras regras de publicação)
 
@@ -267,10 +267,10 @@ Próximas:
 
 - 25/12/2026, NATAL: os 2 vídeos já saíram (17 às 8:16 e 18 às 11:09). Não publicar mais nada de Natal: à tarde e à noite, fila normal.
 - 30 e 31/12, ANO-NOVO (revisto em 25/12; troca "Quando é Ano-Novo em cada planeta?", porque os vídeos que só contam tempo renderam pouco):
-  - "E se você soltasse fogos em cada planeta?" (fora do teste do Instagram; sugestão: 30/12 às 18:50). Fatos lidos: fogos queimam sem ar, porque levam o próprio oxidante; no espaço não há som, a cor fica mais fraca e breve e eles vão mais longe (https://www.popsci.com/science/article/2013-06/fyi-fyi-what-would-happen-if-you-shot-fireworks-space e https://www.sciencefocus.com/space/fireworks-in-space); em Marte subiriam bem mais (https://www.inverse.com/science/33501-how-would-a-firework-work-on-mars). Para Vênus e gigantes gasosos ainda falta fonte. Segurança: o Zé nunca segura nem acende fogos; usa botão, de longe, e a fala diz que fogos são coisa de profissional.
+  - "E se você soltasse fogos em cada planeta?" (fora do teste do Instagram; 30/12 às 18:50). PRONTO em 29/12: usar a ficha do item 21 da fila, que vale acima do que segue. Fatos lidos: fogos queimam sem ar, porque levam o próprio oxidante; no espaço não há som, a cor fica mais fraca e breve e eles vão mais longe (https://www.popsci.com/science/article/2013-06/fyi-fyi-what-would-happen-if-you-shot-fireworks-space e https://www.sciencefocus.com/space/fireworks-in-space); em Marte subiriam bem mais (https://www.inverse.com/science/33501-how-would-a-firework-work-on-mars). Para Vênus e gigantes gasosos ainda falta fonte. Segurança: o Zé nunca segura nem acende fogos; usa botão, de longe, e a fala diz que fogos são coisa de profissional.
   - Fogos, abertura sugerida em 29/12 (hipótese): cachorro caramelo já debaixo da mesa, orelha baixa, fogos na janela. "Nina! Ele não aguenta esse barulho!" Zé procura um planeta onde fogos não façam barulho; o cachorro fica em casa, seguro. Sem conselho veterinário e sem copiar o título nem a toca do outro canal. Sinal: 2,02 milhões, 35 vezes a mediana do canal (https://youtu.be/gyAd_5LxHtM ), mas é canal de 120 mil inscritos, com outros estouros sem fogos; é público de bicho. Fogos no espaço, 4 vídeos: até 1.323 (amostra de um agente).
   - "E se você passasse a virada na estação espacial?": em 24 h a estação dá cerca de 16 voltas e comemora 16 vezes; a hora oficial lá é a UTC, então a virada oficial é às 21 h de 31/12 em Brasília (https://www.nasa.gov/blogs/spacestation/2014/12/31/happy-new-year-16-times-on-space-station).
-- 01/01/2027, O CÉU DE 2027 (ideia de 27/12; 1 vídeo, até 11:50): "O que vai acontecer no céu em 2027?", com Zé e Nina e 4 ou 5 datas que dê para ver do Brasil, cada uma com dia, mês e hora na tela. Base: no canal Dossiê Cósmico, 8 de 18 vídeos de datas passaram de 5 vezes a mediana, contra 2 de 30 dos outros; é 1 canal, muito maior que o nosso. O público pergunta a hora. NÃO copiar datas daquele canal: uma delas é contestada nos comentários. Conferir todas em https://eclipse.gsfc.nasa.gov/OH/OH2027.html, https://science.nasa.gov/eclipses/future-eclipses e timeanddate.com; data sem fonte fica fora. No eclipse do Sol, pôr o aviso de segurança. Fora dos testes.
+- 01/01/2027, O CÉU DE 2027 (ideia de 27/12; 1 vídeo, até 11:50): "O que vai acontecer no céu em 2027?", com Zé e Nina e 4 ou 5 datas que dê para ver do Brasil, cada uma com dia, mês e hora na tela. Base: no canal Dossiê Cósmico, 8 de 18 vídeos de datas passaram de 5 vezes a mediana, contra 2 de 30 dos outros; é 1 canal, muito maior que o nosso. O público pergunta a hora. NÃO copiar datas daquele canal: uma delas é contestada nos comentários. Conferir todas em https://eclipse.gsfc.nasa.gov/OH/OH2027.html, https://science.nasa.gov/eclipses/future-eclipses e timeanddate.com; data sem fonte fica fora. No eclipse do Sol, pôr o aviso de segurança. Fora dos testes. REFORÇO de 29/12: usar "O que dá para ver DO BRASIL no céu em 2027?", abrindo com 06/02 (parcial em todo o Brasil, anel só no extremo sul). Um vídeo do eclipse de 02/08 fez 355.819 num canal de 508 inscritos com mediana de 1.146 (https://youtu.be/MHxjUsIauGg ), e 48 de 100 comentários lidos perguntam se dá para ver de onde moram. Contra: 50 vídeos do tema, mediana de 1.152 (amostra de um agente). O de 02/08 não seria visto aqui, segundo a imprensa: confirmar na NASA antes de dizer. Hora e cidade só com fonte; aviso do filtro ISO 12312-2. FALTA ROTEIRO.
 - 02/01/2027, TERRA MAIS PERTO DO SOL (periélio), às 23h38 de Brasília, a cerca de 147,1 milhões de km (https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html e https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/). 1 vídeo em 02/01, até 11:50: "E se a Terra chegasse MUITO mais perto do Sol?", com o fato real do dia. Explicar que o verão vem da inclinação, não da distância. Conferir os números do cenário. Opção de 29/12: a Terra para na órbita e cai no Sol em uns 65 dias (conta nossa), com o calor crescendo à vista; 100.185 views, 8 vezes a mediana (https://youtu.be/z2G7TrMZyDY ); contra: outros 7, mediana de 1.536 (amostra de um agente).
 - 06/02/2027, sábado de Carnaval, ECLIPSE DO SOL: parcial em todo o Brasil e anel completo só no extremo sul (Santa Vitória do Palmar e Chuí). É a melhor data do canal: preparar 3 vídeos entre 03 e 06/02. Conferir horário e cobertura por região em timeanddate.com ou NASA. Não usar a lista de cidades do anel da imprensa (o Olhar Digital inclui Paraná e Criciúma, o que não bate com o dado acima). Em TODOS, dizer na fala e na legenda que não se olha para o Sol sem filtro próprio (ISO 12312-2): óculos escuros, chapa de raio X e celular não protegem.
 - 09/02/2027, CARNAVAL: 1 vídeo (confete e serpentina no vácuo ou em cada planeta).
@@ -472,7 +472,99 @@ CONTINUAR O QUE DEU CERTO (dono, 26/12/2026: pediu para usar o que já se sabe d
    - Títulos: "E se a Terra girasse ao contrário?" (recomendado) / "E se o Sol nascesse no oeste?" / "O ano teria dois dias a mais se a Terra girasse ao contrário" / "Minha horta virou deserto". Os dois últimos afirmativos dependem do "e se": usar só em capa ou legenda.
    - Registro da ideia, antes de conferir os fatos: (ideia de 29/12, hipótese. Dois canais pequenos: 17.202 views, 7,7 vezes a mediana recente, https://youtu.be/5r6_xkUctSE , e 18.063, 3,8 vezes, https://youtu.be/KWc3OrDHPts . Contra: "17 vezes mais rápido" fez 2.754, e um tema irmão, a Terra com o dobro, fez 16.983 em um deles e 1.232 no nosso 25. Roteiro próprio; não repetir o 09, a Terra parando de girar. )
 
-TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (item 6, PRONTO); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA; faltam fontes para Vênus e gigantes gasosos); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, tema de fora de casa, a escolher; 31/12 às 11:50, virada na estação (DATA). Procurar também 3 temas com prazo de verdade para o teste do TikTok.
+21. E se você soltasse fogos em cada planeta? PRONTO (29/12, 12:17, já com as correções do supervisor), DATA, para 30/12 às 18:50, 4 redes, EXP: nenhum. 200 palavras, uns 62,8 s estimados: medir na gravação.
+   - Sinal fraco lá fora: 8 vídeos em inglês de fogos no espaço ou em outros mundos, máximo de 6.580 (amostra de um agente). Sai por ser data; a aposta é a abertura com o cachorro.
+   - Não repetir: grito, foguete que vai embora e "oito metros" (19); preso no primeiro planeta (35); bolo e chapéu (14); comida grudando (34 e 37).
+   - Quadro 0: terraço coberto coral e amarelo, noite azul, janelão fechado. O cachorro caramelo já está debaixo da mesa, orelha baixa; a toalha puxada pela metade, guardanapos no chão, torre de copos de plástico torta. Fogos verdes e dourados longe, pela janela. Zé ao lado, mãos vazias. Nada de uva nem outra comida perto do cachorro.
+   - Ação
+      - 0 a 5 s, mesmo lugar: a toalha desliza sem parar e cai com os guardanapos (até 4,2 s). Aos 2 s, mudar o enquadramento.
+      - 4,2 a 6,5 s: a torre de copos desaba ao lado do Zé.
+      - 8,7 s: já em Vênus, laranja. O fogo sai de um tubo no chão, a uns 30 m; o botão fica numa mesinha. Nina fica em casa com o cachorro, numa janelinha no canto, e fala pelo rádio.
+      - 10,9 s: Zé aperta; sobe pouco e estoura baixo. 16,2 s: Marte, um novo sobe sem parar durante a pergunta. 24,5 s: régua Terra contra Marte. 29,4 s: estouro longe e fraco.
+      - 32,2 s: Júpiter, Zé num balão. Ele aperta, o fogo sai torto e estoura baixo; aos 37,8 s a plataforma cai nas nuvens. Em Mercúrio, usar outra, de outra cor.
+      - 40 s: Mercúrio, céu preto. 42 s: estouro redondo e mudo, com música e efeitos cortados por 1,5 s. 48,2 s: foguete em corte, com o oxigênio na mistura.
+      - 56,3 s: terraço. O vizinho parou e só então o cachorro sai abanando o rabo; depois disso, luz de projetor no teto. Toalha, guardanapos e copos seguem no chão.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! Ele não aguenta esse barulho!
+      - 2,0 Zé: Ih! Puxou a toalha! Olha os copos!
+      - 4,2 Nina: São os fogos do vizinho! Eu cuido dele!
+      - 6,8 Zé: Vou achar um planeta sem barulho!
+      - 8,7 Nina: Só no botão! É coisa de profissional!
+      - 10,9 Zé: Vênus! Apertei! Ué, só isso?!
+      - 12,5 Nina: O ar aí aperta umas noventa vezes mais! O foguete mal sobe!
+      - 16,2 (PERGUNTA) Zé: Marte! E a virada: festa cheia ou sofá?
+      - 18,7 Zé: Eu vou de festa cheia!
+      - 20,4 Nina: Eu, de sofá! Com ele do lado!
+      - 22,6 Zé: Olha! Agora o foguete foi longe!
+      - 24,5 Nina: Gravidade fraca e ar fininho! Pelas nossas contas, chega a umas quatro vezes a altura daqui!
+      - 29,4 Zé: O som quase não chega! Mas de perto tem!
+      - 32,2 Zé: Júpiter! Ué, cadê o chão?
+      - 33,8 Nina: Não tem chão firme! E a gravidade aí passa do dobro da nossa!
+      - 37,8 Zé: Ei! Lá se foi a minha plataforma!
+      - 40,0 Zé: Mercúrio! Três, dois, um... Ih, falhou?
+      - 42,0 (VIRADA) Nina: Olha pra cima! Estourou! Aí quase não tem ar pra levar o som!
+      - 45,9 Zé: Mas sem ar, como é que queimou?
+      - 48,2 Nina: Fogos já levam o próprio oxigênio na mistura!
+      - 50,7 Zé: Silêncio total! Traz o cachorro!
+      - 52,3 Nina: Nem pensar! Ele fica em casa! Traz você a ideia: luz sem barulho!
+      - 56,3 Zé: O vizinho parou! E olha, ele saiu!
+      - 58,5 (FIM) Zé: Me segue, que a festa agora é silenciosa! Eu vou de festa! E você?
+   - Caixa da pergunta: FESTA ou SOFÁ.
+   - Fatos: fogos levam o próprio oxidante e não fazem som no vácuo (https://www.sciencefocus.com/space/fireworks-in-space); em Marte sobem bem mais (https://www.inverse.com/science/33501-how-would-a-firework-work-on-mars); Vênus tem 93 vezes a nossa pressão (https://science.nasa.gov/venus/facts). Lidos em 25 e 26/12, não reabertos: som fraco em Marte (https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/), Júpiter sem chão (https://earthsky.org/space/jupiter-doesnt-have-a-surface-how/) e com 2,5 vezes a gravidade (https://www.esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter).
+   - Conta nossa, refeita pelo supervisor: 1,4 kg, raio de 6,25 cm, 70 m/s, arrasto de 0,5. Terra, 159 m; Marte, 642; Vênus, 15; Júpiter, 95; Mercúrio, 662. Muda com o modelo: dizer só "umas quatro vezes" e "mal sobe".
+   - NÃO dizer: que fogos explodem sozinhos em Vênus; que Marte não tem som; que Mercúrio não tem ar nenhum; que luz acalma cachorro, nem outra dica para bicho.
+   - Segurança: Zé nunca segura, carrega nem acende; nenhum fogo dentro de casa; o cachorro não viaja e a porta fica fechada.
+   - Descrição: "Fogos são coisa de profissional. Alturas: conta nossa. A cor em Mercúrio é exagero. Faltaram Saturno, Urano e Netuno, sem dado confiável."
+   - Patinho: em cima de uma pedra de Marte, à esquerda. Capa: "ELE FUGIU DOS FOGOS!"
+   - Títulos: "E se você soltasse fogos em cada planeta?" (recomendado) / "O planeta onde os fogos não fazem barulho" / "Em Marte, os fogos subiriam muito mais" / "Como os fogos queimam sem ar?" / "Procurei um planeta sem barulho pro cachorro"
+22. E se o ímã mais forte do universo chegasse perto da Terra? PRONTO (29/12, 12:17, já com as correções do supervisor), para 31/12 às 8:50, 4 redes. EXP Instagram comparação 4 de 4; EXP YouTube 4 a 8 s, comparação 1 de 4, só se o curto fechar sem bater a meta. Sem prazo: não conta no TikTok. 205 palavras, uns 64,2 s estimados: medir na gravação.
+   - Sinal misto: 44 vídeos de magnetar, mediana de 643, 5 acima de 10 mil (busca do supervisor). Escolhido por ser parente do 20, nosso mais visto: palpite. Por isso pode inflar a comparação: usar também um astro no teste 1 de 4.
+   - NÃO MUDAR, por causa do teste do YouTube: o número entra aos 6,2 s, em cima da ação, e a placa só cai depois de 8,5 s.
+   - Não repetir: aspirador, ralo e magma (03); colher, chão que fura, mar puxado, campo de força (20 e 38); Zé esticado (16).
+   - Quadro 0: praça de pedágio na estrada, manhã, céu turquesa, terra vermelha, cones amarelos, nenhuma marca. A cancela de aço, torta, já amassou o capô do carrinho laranja, parado e vazio. Zé em pé ao lado, sem encostar. As moedas saem da cabine em fila, grudadas. No céu, um pontinho azul com laços de campo desenhados.
+   - Ação
+      - 0 a 5 s, mesmo lugar: a cancela aperta o capô sem parar; aos 3 s, o farol pula fora.
+      - 6,2 a 8,5 s: a placa de aço treme e solta parafusos. Na tela: "50 MIL KM". Aos 8,7 s ela cai na cancela, longe dos dois.
+      - 10,3 s: as moedas cruzam a pista e grudam na placa. 17,7 s: a maquininha mostra "NÃO LEU". 18,8 s: a faixa preta de perto, risquinhos embaralhando. 22,5 s: globo com cartões apagando em onda.
+      - 28,4 s: cones com base de aço deslizam até a placa. 34,6 s: magnetar ao lado de uma cidade. 40 s: o para-choque se solta e gruda na placa. 43,1 s: painel "GRAVIDADE: DESLIGADA" e "CALOR: DESLIGADO".
+      - 45,9 s: Zé encosta no botão; 47,3 s: a estrada racha e um pedaço levanta. 53,5 s: Nina desliga a gravidade e o ímã; pedaço, cones e moedas caem onde estão. Carro, placa, cartão e estrada seguem estragados até o fim.
+   - Falas (tempos estimados)
+      - 0,1 Zé: Nina! A cancela esmagou meu carro!
+      - 2,0 Nina: Foi o ímã! O aço ficou doido!
+      - 4,2 Zé: Que ímã?! Não tô vendo nenhum!
+      - 6,2 Nina: Aquele pontinho! A uns cinquenta mil quilômetros daqui!
+      - 8,7 Zé: Ai! Agora foi a placa!
+      - 10,3 Zé: E as moedas do troco fugiram!
+      - 12,3 (PERGUNTA) Zé: Pedágio: você paga em dinheiro ou no cartão?
+      - 14,8 Zé: Eu pago em dinheiro!
+      - 16,1 Nina: Eu, no cartão! Ih... Apagou!
+      - 17,7 Zé: Apagou o cartão?!
+      - 18,8 Nina: A faixa preta guarda os dados em ímãs minúsculos! Ele embaralhou tudo!
+      - 22,5 Nina: Dali, ele apagaria a faixa de todos os cartões da Terra!
+      - 25,9 Zé: E por que a placa grudou na cancela?
+      - 28,4 Nina: Perto de ímã forte, o aço vira ímã também! Aí um gruda no outro!
+      - 32,7 Zé: E quem pendurou isso no céu?
+      - 34,6 Nina: Eu! É um magnetar: uma estrela do tamanho de uma cidade, com mais massa que o Sol!
+      - 39,7 Zé: Mais que o Sol?! E por que a gente tá inteiro?
+      - 43,1 Nina: Porque eu desliguei a gravidade e o calor dele!
+      - 45,9 Zé: Neste botão aqui? Opa!
+      - 47,3 Zé: A estrada rachou!
+      - 48,3 (VIRADA) Nina: Você ligou a gravidade! Pelas nossas contas, ele rasgaria a Terra antes de apagar o primeiro cartão!
+      - 53,5 Zé: Desliga! Desliga! Ufa! Tem muito disso por aí?
+      - 56,0 Nina: Só vimos umas dezenas na galáxia! Um deles tá a uns trinta mil anos-luz!
+      - 60,3 (FIM) Zé: Me segue, que o guincho tá chegando! Eu pago em dinheiro! E você?
+   - Caixa da pergunta: DINHEIRO ou CARTÃO.
+   - Fatos: menor que uma cidade grande, mais massa que o Sol, umas dezenas vistas na galáxia, uma a 30 mil anos-luz (Museu de Ciência de Boston, https://www.mos.org/article/sheer-magnetism-whats-magnetar). Faixa do cartão feita de partículas que são ímãs minúsculos, e cartão de banco pede perto de 400 militeslas para apagar (https://scienceinsights.org/what-is-a-magnetic-strip-and-how-does-it-work/). Aço virar ímã perto de ímã forte: conhecimento geral, sem página aberta.
+   - Contas nossas, com 100 bilhões de teslas na superfície e raio de 10 km (hipótese, sem fonte aberta): a 50 mil km do centro da Terra, 800 militeslas no centro e 558 no lado oposto, acima dos 400. A 192 mil km seriam só 14. Com 1,4 massa solar, a Terra se desfaria já a uns 620 mil km ou mais: por isso "antes de apagar o primeiro cartão".
+   - Exagero: metais arrastados, pontinho visível, estrada rachando devagar, botão.
+   - NÃO dizer: "na metade do caminho até a Lua ele apaga todos os cartões" (o museu diz, a nossa conta não sustenta para cartão de banco); que apaga chip, celular ou Pix; que há um vindo; que o de 30 mil anos-luz é o mais perto; "estrela de nêutrons", só na descrição.
+   - Segurança: ninguém dirige nem passa embaixo da cancela; nada encosta no Zé; ninguém aproxima ímã de cartão.
+   - Descrição: "Magnetar é um tipo de estrela de nêutrons. O Museu de Ciência de Boston fala em metade do caminho até a Lua; para cartão de banco, nossa conta pede mais perto. Supomos 100 bilhões de teslas. Gravidade e calor desligados são faz de conta, e o arrasto dos metais é exagero. Não teste ímã no seu cartão."
+   - Patinho: no telhado da cabine, à direita. Capa: "ESMAGOU O MEU CARRO!"
+   - Títulos: "E se o ímã mais forte do universo chegasse perto da Terra?" (recomendado) / "O ímã que apagaria todos os cartões da Terra" (é a faixa, não o chip) / "E se um magnetar ficasse entre a Terra e a Lua?" / "O pior desse ímã não é o ímã" / "Do tamanho de uma cidade, com mais massa que o Sol"
+23. DATA: E se você comemorasse o Ano-Novo duas vezes? FALTA ROTEIRO (sugestão de 29/12, para 31/12 às 11:50, no lugar da virada na estação). Voo de Samoa a Samoa Americana: 35 min, sai em 01/01 e chega em 31/12 (https://www.aeroroutes.com/eng/261224-2627flights). Virada do roteiro: a estação dá cerca de 16 voltas em 24 h. Sinal: voo que pousa antes de decolar, 103.284 em 38 h, 16 vezes a mediana (https://youtu.be/uxIe35hel2Y ), e fogos vistos do espaço em cada fuso, 185.205, 28 vezes (https://youtu.be/tq-RS6AhAyA ); os dois são do mesmo canal, de 29 mil inscritos. Contra: "quem recebe o Ano-Novo primeiro" fez 2.698. Hipótese; roteiro e cenas próprios.
+
+TEMAS PARA AS VAGAS (28/12, 4:45; a pesquisa das 9:17 e das 12:17 confere os fatos e fecha o roteiro; sem fonte, trocar): 28/12 às 21:50, "E se a Terra tivesse duas Luas?" (item 15, PRONTO; palpite apoiado em 22, 25 e 31, com astro mudado à vista, os 3 acima de 1.200 no Instagram); 29/12 às 8:50, CASA 2 de 4, café sem gravidade (FEITO, vídeo 37); 29/12 às 14:50, CASA 3 de 4, dormir no espaço (item 6, PRONTO); 29/12 às 18:50, nave furada (item 14, PRONTO); 30/12 às 8:50, CASA 4 de 4, tirar a meia (item 11, PRONTO). Adiado: espirro (item 5), que não é cena de casa. Cuidado: são muitas cenas de coisas flutuando em 48 h; variar cenário, cor e problema. 29/12 às 21:50: sistema solar nunca existido (item 8, PRONTO); nada flutuando e nada de mar. 30/12 às 21:50: Terra do tamanho da Lua (item 18, PRONTO). SUGESTÕES DO ESTUDO DE 29/12, fatos por conferir na pesquisa das 9:17 e das 12:17: 30/12 às 11:50, "E se a Terra girasse ao contrário?" (item 20, PRONTO, nas 4 redes); 30/12 às 14:50, isopor no fundo do mar, de submarino (item 16, PRONTO; comparação 3 de 4 do Instagram, abertura normal, sem casa); 30/12 às 18:50, fogos em cada planeta (DATA, item 21, PRONTO); 31/12 às 8:50, comparação 4 de 4 do Instagram e comparação 1 de 4 do YouTube, ímã mais forte do universo (item 22, PRONTO); 31/12 às 11:50, Ano-Novo duas vezes (DATA, item 23, FALTA ROTEIRO; reserva: virada na estação). 31/12 às 18:50, teste 1 de 4 do YouTube, de preferência com um astro: tema a escolher. Procurar também 3 temas com prazo de verdade para o teste do TikTok.
 
 
 Kit com roteiros: https://claude.ai/artifact/RNEPJEkSrztGQJUvDyTdPr

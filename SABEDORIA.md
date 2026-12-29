@@ -192,6 +192,14 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - YouTube, português: cachorro com fogos e Terra ao contrário deram sinal; fundo do mar, mediana de 1.217 em 38 vídeos, e Terra do tamanho da Lua, até 1.334 em 7 (amostras de um agente). Não vale para decidir vaga que só vai ao Instagram e ao Facebook.
 - Técnica: objeto preso à mão se solta por 0,1 s quando usa a pose antes da mistura; braço que troca de pose no meio da cena pula em 1 quadro.
 
+## Lido em 29/12/2026 (12:17: YouTube em inglês e curtidas)
+
+- Céu com data: o eclipse de 02/08/2027 fez 355.819 num canal de 508 inscritos (mediana de 1.146 em 16), e 48 de 100 comentários lidos perguntam se dá para ver de onde moram. Contra: mediana de 1.152 em 50 vídeos do tema (amostra de um agente). Responder "do Brasil" é a hipótese. https://youtu.be/MHxjUsIauGg
+- Ano-Novo e fuso: 185.205 e 103.284, 28 e 16 vezes a mediana, no mesmo canal de 29 mil inscritos; contra, 2.698. Hipótese de 1 canal.
+- Fracos em inglês: fogos em outros mundos, até 6.580 em 8; Terra parando de girar, até 2.819 em 23; magnetar, mediana de 643 em 44, com 5 acima de 10 mil.
+- Instagram, curtidas: alcançar mais gente que não segue não explica sozinho a queda (2,92% do 1 ao 26 e 1,35% do 27 ao 36; views de não seguidores já eram uns 96%). Causa desconhecida; os vídeos passam de mil mesmo assim: não mudar nada por isso.
+- Conta própria contra a fonte: a frase "apaga todos os cartões da metade do caminho até a Lua" está num museu, mas a nossa conta dá 14 militeslas contra perto de 400. Quando a conta e a fonte brigam, mudar a fala para o que as duas aguentam.
+
 ## Ferramentas
 
 - YouTube Analytics pelo Zapier: a curva (`elapsedVideoTimeRatio`) dá erro 400 com `maxResults`. No Instagram do Windsor não existe `comment_media_id`: usar `media_id`. (29/12)
