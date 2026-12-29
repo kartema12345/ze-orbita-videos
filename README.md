@@ -102,3 +102,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v36/` gera o vídeo 36, "E se a Terra tivesse duas Luas?" (62 s). Mesmos comandos, trocando `v1` por `v36`; antes, `v36/build.py` monta o `main.js` a partir de `v36/cenas.js`, da base do `v34` e do mar do `v22`. `v36/capa.py` gera a capa, `v36/chk.py` confere as cenas, `v36/simula.py` refaz a simulação das duas Luas e `bash v36/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+
+`gerador/v37/` gera o vídeo 37, "E se a gravidade sumisse na hora do café?" (66 s). Mesmos comandos, trocando `v1` por `v37`; antes, `v37/build.py` monta o `main.js` a partir de `v37/cenas.js` e da base do `v34`. `v37/capa.py` gera a capa, `v37/chk.py` confere as cenas e `v37/junta.sh` junta as partes com o som (neste vídeo, também troca as cenas "copo" e "dez", refeitas: uso no topo do arquivo).
