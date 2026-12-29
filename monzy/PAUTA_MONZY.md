@@ -13,6 +13,15 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 - Só hashtag ligada ao vídeo, nada de tema alheio. O YouTube ignora todas acima de 60, e excesso ou hashtag enganosa pode tirar o vídeo da busca (https://support.google.com/youtube/answer/6390658). Até 3 aparecem junto do título.
 - Vídeo já enviado: editar pelo Windsor (update_video_details, conta 254098, só `description`). O postador não edita.
 
+## ANÚNCIO DA LIVE EM TODO SHORT (dono, 29/12/2026: "nos shorts avisa da minha live, faz anúncios dela")
+
+- Todo Short novo tem uma cena só da live, de 3 a 4 s, depois do preço do Monzy e antes de "LINK NOS COMENTÁRIOS". Substitui a frase curta da live da seção abaixo; o painel do Monzy pode ir na mesma cena, em letra menor.
+- NA TELA: "LIVE DE POKEIDLE" grande, "TWITCH: OFHAAB" em destaque e "quase todo dia". Fundo com gravação real do jogo. Sem link, sem selo "AO VIVO" aceso e sem imitar a tela ou o logo da Twitch.
+- NA FALA, variar a cada Short, para não cansar. Modelos (na voz, "Ô Fáb"): "Quer ver o jogo ao vivo? O criador do Monzy faz live quase todo dia: ofhaab, na Twitch." | "Ficou com dúvida? Pergunta na live do ofhaab, na Twitch, quase todo dia." | "Vem jogar com a gente: live de PokeIdle no canal ofhaab, na Twitch."
+- Não inventar horário, número de espectadores, sorteio nem prêmio. Se o dono informar os horários, passar a dizer.
+- No comentário, a linha da live vem logo depois do link do jogo. Na descrição, uma linha própria: "Live de PokeIdle quase todo dia na Twitch: canal ofhaab".
+- Parte final (Monzy + live + fecho) com até 14 s; o jogo continua sendo a maior parte e o começo do vídeo.
+
 ## O CRIADOR TAMBÉM JOGA (dono, 29/12/2026, vale para todos os próximos Shorts)
 
 - Na parte do Monzy, dizer na fala E mostrar na tela: o criador do Monzy também é jogador e tira as dúvidas da galera. Dois caminhos: mensagem no painel do Monzy, ou a live dele na Twitch, canal OFHAAB (nome corrigido pelo dono: ofhaab, com O na frente; não é fhaab), onde geralmente está ao vivo o dia todo.
