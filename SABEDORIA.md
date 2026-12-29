@@ -4,7 +4,7 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Comprovado no Zé
 
-(nada ainda: os vídeos têm no máximo 7 dias)
+(nada ainda: os vídeos têm no máximo 8 dias)
 
 ## Indícios no Zé (faltam testes)
 
@@ -42,6 +42,12 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - TikTok, segundo 5 (27/12): 8 vídeos entre 25% e 44%, mediana de 35%; os melhores são o 20 e o 23, sem prazo na tela.
 - YouTube, origem: 97% das views (6.550 de 6.770) vêm do feed de Shorts e 2% da busca. (26/12/2026)
 - YouTube, final: nos 3 vídeos a audiência desaba nos últimos 5 a 7 s, com a despedida (43% para 16%, 31% para 9%, 33% para 7%). Cortar a despedida renderia pouco: 1 a 2 pontos se o público ficasse até o novo fim. E o vídeo que mais trouxe inscritos (9) tem convite falado: não há prova de que ele atrapalhe.
+
+- YouTube, trecho de 5 a 9 s (29/12, 6 vídeos): a maior queda da curva começa entre 4,2 e 5 s, no curto (23) e nos normais. No índice em que 0,5 é o típico, a média ali é 0,35 (13), 0,38 (15), 0,42 (18), 0,53 (20) e 0,29 (25); da metade em diante, 23 e 25 passam do típico. Não prova que isso limite as views: sem o 20, índice maior não veio com mais views, e parte da queda pode ser da medição. Virou teste.
+- YouTube, curto (29/12, 4 vídeos): mediana de 1.334, contra 1.252 de 10 normais. Encurtar sozinho não destravou.
+- Instagram, "em cada planeta" (29/12): até o 16, 4 de 7 acima de mil; do 17 ao 30, 1 de 5 (o 17 fez 979). Tema, horário e abertura misturados.
+- Instagram, subida tardia (29/12): o 33 foi de 213 (9 h) a 468 (17 h). Primeiro vídeo entre 513 e 979 possível: reler com 48 h.
+- Facebook (29/12): 33 com 538 e 34 com 407 antes de 24 h, subindo. A legenda mudou em 28/12, mas 32, 35 e 36, com a mesma legenda, estão perto de 210: não creditar a ela.
 
 ## Funciona nos outros, falta testar
 
@@ -91,10 +97,10 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 
 ## Fila de testes
 
-1. YouTube: 4 vídeos de 25 a 35 s (em andamento, 3 de 4; decisão em 31/12). TikTok: prazo à vista, a partir de 29/12 às 18:50.
+1. YouTube: 4 vídeos de 25 a 35 s (4 de 4 enviados; decisão em 31/12). TikTok: prazo à vista, a partir de 29/12 às 18:50.
 2. Instagram: abertura caseira com efeito no corpo, 4 vídeos e 4 de comparação, de 27 a 31/12 (decisão em 02/01). O teste de ação do corpo em cada planeta ficou para depois.
 3. Facebook: 4 vídeos de 20 a 30 s, a partir de 01/01, como diagnóstico.
-4. YouTube, após 31/12, na duração vencedora: 4 de objeto comum em lugar extremo contra 4 de catástrofe (como está na PAUTA). Astro mudado perdeu prioridade em 27/12: ver "Lido em 27/12".
+4. YouTube, a partir de 31/12: segundo estrago entre 4 e 8 s, sem número até 9 s, 4 contra 4 (ver PAUTA). Depois dele: 4 de objeto comum em lugar extremo contra 4 de catástrofe (como está na PAUTA). Astro mudado perdeu prioridade em 27/12: ver "Lido em 27/12".
 5. YouTube: continuação do nosso tema mais visto com um objeto comum novo.
 6. Todas: pergunta de escolha entre 10 e 20 s, repetida no final (pedido do dono, em uso desde 26/12). Hipótese: quase ninguém comenta porque a pergunta só vinha no fim, depois de a maioria sair.
 7. YouTube: duelo "X contra Y" com placar próprio, incluindo um sem buraco negro (hipótese de 1 canal, ver `PESQUISA.md` de 27/12).
@@ -165,7 +171,18 @@ Ler antes de pesquisar. Uma linha por lição, sem repetir. "Comprovado" exige t
 - Instagram, curtidas por view: caíram de 2,1% a 3,9% (vídeos fortes do 2 ao 25) para 1,0% a 1,6% (27, 31, 32 e 34). Causa desconhecida; reler com 48 h.
 - Ficha de roteiro: vídeos de 62 a 64 s têm de 182 a 212 palavras. Contar antes de marcar PRONTO.
 
+## Lido em 29/12/2026 (YouTube, tema e série; 8 canais, cerca de 250 vídeos)
+
+- Sair do patamar: um estouro raramente muda o resto. Então Explica (139 inscritos) fez 16.200 no 7º vídeo, com mediana de 1.505 antes e 4.840 depois; E Se Fosse Real (162) fez 11.260 no 3º e segue em 1.788; NexCurio teve 2 estouros em 46. Lido por um agente, revisor não reconferiu.
+- Série: ajuda pouco. Imagina Só, "se você nascesse em...", mediana de 5.667 (24) contra 3.348 (22); em E Se Fosse Real e Banana For Space, empate. Nenhuma série numerada achada. Decisão: não criar série para ganhar views.
+- Objeto comum em Júpiter: um Nokia fez 19.187 (https://youtu.be/j25YoRStiOg ), mas o mesmo Nokia caindo do espaço, 1.768. Caso isolado.
+- REPROVADO: "ameaça com regra" (CIÊNCIA CURIOSA, mediana de 2.033 para cerca de 131 mil). Os vídeos que estouraram são terror infantil; no mesmo canal, "o acidente acontece em 10 segundos" fez 2.401.
+- YouTube, Shorts em série com temporadas: anunciado em 23/09, sem promessa de alcance; fontes divergem sobre quem já tem. https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/
+- Nenhuma regra oficial de dezembro sobre Shorts de canal novo foi achada.
+
 ## Ferramentas
+
+- YouTube Analytics pelo Zapier: a curva (`elapsedVideoTimeRatio`) dá erro 400 com `maxResults`. No Instagram do Windsor não existe `comment_media_id`: usar `media_id`. (29/12)
 
 - Facebook no Windsor: por vídeo, pedir `video_post_id` ou `reels_permalink_url`; com `post_id`, as reproduções vêm 0. (28/12)
 

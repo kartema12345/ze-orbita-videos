@@ -2,6 +2,60 @@
 
 Mais novo em cima. Manter 14 dias; resumir os anteriores no fim.
 
+## 29/12/2026 (4:45, 1 pesquisador e 1 revisor)
+
+Foco: YouTube, tema e formato de série. Fim do teste de entrega.
+
+| Rede | Soma de views (28/12 → 29/12) | Vídeos de ontem | Seguidores | Situação |
+|---|---|---|---|---|
+| Instagram (36) | 21.260 → 24.755 | 32 com 1.197, 34 com 1.422; 33 com 468, subindo; 35 com 156 e 36 com 77, começo fraco | 63 → 81; seguindo 100 → 116 | cresce, 2 dos 5 de ontem acima de mil |
+| YouTube (17) | 18.424 → 20.791 | 33 (curto) com 1.224 em 14 h; 35 com 960 em 7 h | 51 → 54 | mesmo patamar; recorde do 20, com 1.628 |
+| Facebook (36) | 9.696 → 11.282 | 33 com 538 e 34 com 407, subindo; 32, 35 e 36 entre 204 e 214 | 7 → 8 | 4 saltos em 36, talvez mais 2 |
+| TikTok (18) | 2.571 → 2.779 | 33 com 116 em 14 h; 35 com 64 em 7 h | 2 | a mais fraca |
+
+YouTube lido na hora; as outras pelo Windsor, sem idade da cópia confirmada. Compartilhamentos: 2 no YouTube (até a data liberada pelo Analytics) e 0 no Instagram e no TikTok; no Facebook não foram lidos.
+
+### Experimentos
+
+| Rede | Resultado até agora | Decisão |
+|---|---|---|
+| Teste de entrega (YouTube e TikTok) | passou: YouTube, 12 de 12 acima de 300; TikTok, 10 de 11 acima de 100 | 3 por dia de 30/12 a 01/01 |
+| YouTube, curto | 1.467 (62 h, falhou), 1.423, 1.244 e 1.224; meta: 2 acima de 2.500 em 48 h | 31/12, a caminho de falhar |
+| Instagram, abertura caseira | casa 1 de 4: 15,9% de pulo e 1.422; comparação: 28,2% e 247, 22,6% e 1.197 | 02/01 |
+| TikTok, prazo | começa hoje às 18:50; partida: 38% no segundo 5 e 28% no 10 (8 vídeos) | com o 4º em 24 h |
+| Pergunta que faz comentar | 1 pessoa nova em 10 vídeos; meta de 5 | 30/12, a caminho de falhar |
+| Facebook | nenhum teste ativo | começa em 01/01 |
+
+Aplicação conferida em Publicados: curto 4 de 4, casa 1 de 4 e comparação 2 de 4 saíram como pedido. Foram 5 vídeos em 28/12.
+
+### O que aprendi
+
+1. Medido (6 vídeos): no YouTube, a maior queda começa entre 4,2 e 5 s, no curto e nos normais. O 20, o mais visto, é o melhor nesse trecho. Hipótese, não causa: sem ele, índice maior não veio com mais views.
+2. Medido (4 curtos e 10 normais): medianas de 1.334 e 1.252. Encurtar sozinho não destravou.
+3. Lido fora, por um agente: série ajuda pouco e um estouro raramente muda o resto do canal.
+4. Suspeita: "em cada planeta" rendeu menos no Instagram desde 25/12 (1 de 5 acima de mil), misturado com horário e abertura.
+5. CORREÇÃO MINHA: o teste de objeto em Júpiter, marcado para depois de 31/12, tinha prova mais fraca do que eu supunha. Foi para o fim da fila.
+
+### Revisor
+
+8 itens: 2 aprovados (subir para 3 por dia; não criar série, só a decisão), 5 corrigidos, 1 reprovado (ameaça com regra, porque o canal de base cresceu com terror infantil). Principal correção: eu ia dizer que o ponto fraco vai de 4 a 15 s; a medição mostra de 5 a 9 s, e em poucos vídeos.
+
+O que mais atrapalhou: 34, três blocos de explicação de 18 a 33 s; 35, preso em Mercúrio até uns 22 s; 36, a água só chega aos 7 s e as Luas são pequenas.
+
+### Decisões
+
+- YouTube e TikTok com 3 envios por dia de 30/12 a 01/01 (8:50, 11:50 e 18:50), YouTube sempre pelo postador próprio. É a regra que o dono já tinha aprovado.
+- Próximo teste do YouTube, a partir de 31/12: estrago maior entre 4 e 8 s, sem número até 9 s, 4 contra 4.
+- No máximo 1 "em cada planeta" a cada 2 dias. Ideia nova: Terra girando ao contrário, sugerida para 30/12 às 11:50.
+- Medições de 27/12 à noite e de 28/12 até 14:10 passaram para `METRICAS.md`.
+
+### Próximos passos
+
+- 30/12: decidir a pergunta que faz comentar; aviso do vídeo longo (tema, duração e dia); ver se 33 e 34 passaram de 900 no Facebook.
+- 31/12: fechar o curto e começar o teste de 4 a 8 s.
+
+Buscas e leituras de fora: 12 de 100 (pesquisador 12, revisor 0), mais 36 chamadas dos agentes à API do YouTube. Não conferido: medianas da série e da NexCurio pelo revisor, som dos vídeos, leitura exata de 6 h de todos os envios. Links em `SABEDORIA.md`.
+
 ## 28/12/2026 (4:45, 1 pesquisador e 1 revisor)
 
 Foco: TikTok, a rede mais fraca. Dia de fechar quatro testes.
