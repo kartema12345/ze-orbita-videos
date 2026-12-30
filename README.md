@@ -114,3 +114,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v40/` gera o vídeo 40, "E se a sua nave furasse?" (61 s). Mesmos comandos, trocando `v1` por `v40`; antes, `v40/build.py` monta o `main.js` a partir de `v40/cenas.js` e da base do `v34`. `v40/capa.py` gera a capa, `v40/chk.py` confere as cenas e `bash v40/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+
+`gerador/v41/` gera o vídeo 41, "E se o sistema solar nunca tivesse existido?" (67 s). Mesmos comandos, trocando `v1` por `v41`; antes, `v41/build.py` monta o `main.js` a partir de `v41/cenas.js` e da base do `v34`. `v41/capa.py` gera a capa, `v41/chk.py` confere as cenas e `bash v41/junta.sh a b '' saida.mp4` junta as partes com o som.
