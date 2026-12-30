@@ -17,7 +17,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 
 - Todo Short novo tem uma cena só da live, de 3 a 4 s, depois do preço do Monzy e antes de "LINK NOS COMENTÁRIOS". Substitui a frase curta da live da seção abaixo; o painel do Monzy pode ir na mesma cena, em letra menor.
 - NA TELA: "LIVE DE POKEIDLE" grande, "TWITCH: OFHAAB" em destaque e "quase todo dia". Fundo com gravação real do jogo. Sem link, sem selo "AO VIVO" aceso e sem imitar a tela ou o logo da Twitch.
-- NA FALA, variar a cada Short, para não cansar. Modelos (na voz, "Ô Fáb"): "Quer ver o jogo ao vivo? O criador do Monzy faz live quase todo dia: ofhaab, na Twitch." | "Ficou com dúvida? Pergunta na live do ofhaab, na Twitch, quase todo dia." | "Vem jogar com a gente: live de PokeIdle no canal ofhaab, na Twitch."
+- NA FALA, variar a cada Short, para não cansar. Modelos (na voz, "Ofáb"): "Quer ver o jogo ao vivo? O criador do Monzy faz live quase todo dia: ofhaab, na Twitch." | "Ficou com dúvida? Pergunta na live do ofhaab, na Twitch, quase todo dia." | "Vem jogar com a gente: live de PokeIdle no canal ofhaab, na Twitch."
 - IMAGEM DA CENA: `monzy/gravacoes/tela_live_torre.jpg`, recorte limpo de um print da live mandado pelo dono em 29/12, com movimento lento de zoom. A tela inteira da live tem QR de doação, saldo, chat e nome de seguidor: não mostrar nada disso.
 - VISTO NO PRINT (29/12/2026): Torre no andar 19 de 40, selvagens nível 1.120, +10% de dano; Mega Charizard Y shiny nível 4.962 (era 3.318 em 24/12); rank Mestre no PvP com 3.486 PR; evento de +125% XP. Bons temas novos: "o que é a Torre?" e "de 3.318 a 4.962 em 5 dias". Faltam gravações para os dois.
 - Não inventar horário, número de espectadores, sorteio nem prêmio. Se o dono informar os horários, passar a dizer.
@@ -27,7 +27,7 @@ Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e n
 ## O CRIADOR TAMBÉM JOGA (dono, 29/12/2026, vale para todos os próximos Shorts)
 
 - Na parte do Monzy, dizer na fala E mostrar na tela: o criador do Monzy também é jogador e tira as dúvidas da galera. Dois caminhos: mensagem no painel do Monzy, ou a live dele na Twitch, canal OFHAAB (nome corrigido pelo dono: ofhaab, com O na frente; não é fhaab), onde geralmente está ao vivo o dia todo.
-- Fala modelo: "E o criador também joga: tira sua dúvida no painel do Monzy, ou na live, no canal Ofhaab, na Twitch." Na voz, escrever "Ô Fáb". Na tela: "O CRIADOR TAMBÉM JOGA" e "Dúvidas: painel do Monzy ou Twitch: OFHAAB" (só o nome, sem link).
+- Fala modelo: "E o criador também joga: tira sua dúvida no painel do Monzy, ou na live, no canal Ofhaab, na Twitch." Na voz, escrever "Ofáb". Na tela: "O CRIADOR TAMBÉM JOGA" e "Dúvidas: painel do Monzy ou Twitch: OFHAAB" (só o nome, sem link).
 - Dizer "quase sempre em live"; nunca "ao vivo agora" nem prometer resposta na hora. Encurtar o resto do Monzy para a parte dele ficar em até 12 s e o Short em até 50 s.
 - Descrição: a mesma informação, sem link. Comentário: linha própria com https://www.twitch.tv/ofhaab.
 - Os Shorts 20, 21 e 22 já estavam enviados: levam isso só na descrição e no comentário.
@@ -238,6 +238,25 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 11 Charizard x Gengar 456 | 09 Charizard shiny 182 | 01 4 contas 169 | 17 Dratini ou Blastoise 157 | 12 Hunt Analyser 109 | 14 dez regiões 88 | 13 quanto pedem 76 | 19 PvP 74 | 16 IV 66 | FuK11zsHuok 62 | 18 raridade 54 | 15 Mundial 25 | 10 US$ 1.000 13
 - Nenhum comentário do público: nada a responder.
 
+## Medição de 30/12/2026, 6h20 (views, dados do Windsor)
+
+- 20 Quem é esse Pokémon SHINY? 848 (17 curtidas, RECORDE, em cerca de 16 h) | 11 Charizard x Gengar 456 | 09 Charizard shiny 182 | 01 4 contas 170 | 17 Dratini ou Blastoise 159 | 12 Hunt Analyser 115 | 14 dez regiões 98 | 13 quanto pedem 79 | 21 dois Venusaur 75 | 19 PvP 74 | 18 raridade 70 | 16 IV 66 | 22 Larvestas 66 (saiu às 20:40) | FuK11zsHuok 64 | 15 Mundial 25 | 10 US$ 1.000 13
+- Leitura: quiz com adivinhação é o melhor formato do canal até aqui. Repetir o FORMATO com Pokémon e pergunta novos, nunca a mesma sequência.
+- 20, 21 e 22 publicados e com comentário do canal. Nenhum comentário do público: nada a responder.
+
+## Shorts 23, 24 e 25 (30/12/2026)
+
+- PREÇO: o site do Monzy e o do jogo não abriram (permissão sem resposta). Programados pela regra do dono de 29/12 (R$ 4,90 até 23/03/2027).
+- 23 `monzy_23_tipo_x4.mp4` | 43,9 s | QUIZ DE TIPOS: qual tipo dá ×4, 4 rodadas | 11:40
+- 24 `monzy_24_retido_sorteio.mp4` | 45,9 s | COMO FUNCIONA: botão Retido e sorteio dos 3 segundos no Mercado | 16:40
+- 25 `monzy_25_sete_bonus.mp4` | 46,2 s | CONTAGEM: 7 bônus ligados ao mesmo tempo | 20:40
+- Vídeos em `monzy/aguardando_preco/`: não mover nem apagar antes de publicar. Projeto: `monzy/v11` (mesmos comandos da v10), com a cena da live pronta (função `live`).
+- Trechos usados: 23 = desenhos e tipos do merc_limpo (Mega Charizard Y, Swampert, Abomasnow, Mega Tyranitar), fraquezas da Larvesta no mapa, char, hit. 24 = botões Retido do merc_limpo (o do Gengar vira Comprar em cerca de 1 s), aviso do sorteio em luta_dano 3,2-4,9 s. 25 = lista de bônus do monzy.mp4, faixa do evento, faixa de +125% da tela_live_torre.
+- NA TELA DO JOGO: "Este anúncio acabou de liberar: seu pedido entrou no sorteio de quem pediu nos primeiros 3 segundos." Bônus: VIP +50% XP, Boost Guild +10% XP, Boss Guild +5%, Sacrifício +20% XP, XP Boost Trainer, XP Boost Pokémon, evento +250% XP. Bônus Twitch e Kick aparecem sem relógio: não foram contados como ligados.
+- As fraquezas do 23 (menos a da Larvesta) vêm da tabela clássica de Pokémon, não da tela do jogo: isso está escrito no vídeo e na descrição.
+- VOZ: NÃO escrever "Ô Fáb" (a voz lê "ô circunflexo Fab"). Escrever "Ofáb", junto. Isso vale acima das seções de cima. Conferir sempre por transcrição.
+- MATERIAL: sobra pouco. Ideia possível: "Quem é esse Pokémon?" parte 2, com Abomasnow, Mega Ampharos, Mega Camerupt, Kabutops, Vespiquen e Gastly. Pedir: shiny aparecendo e sendo capturado, PvP inteiro, Torre, boss, ginásio, primeiros minutos de conta nova.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -248,12 +267,15 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 29/12/2026 11:40 | 20 Quem é esse Pokémon SHINY? | id tEtlp9SS6RY | postador
-- 29/12/2026 16:40 | 21 Mega VENUSAUR nível 5 mil mais CARO | id KseD7f0CoR8 | postador
-- 29/12/2026 20:40 | 22 Quantas LARVESTAS pro CHARIZARD | id 8UzMu96hDUA | postador
+- 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | na fila | postador
+- 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | na fila | postador
+- 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | na fila | postador
 
 ## Publicados
 
+- 29/12/2026 11:40 | 20 Quem é esse Pokémon SHINY? | quem é esse | id tEtlp9SS6RY | postador | comentário publicado
+- 29/12/2026 16:40 | 21 Mega VENUSAUR nível 5 mil mais CARO | mesmo Pokémon, 2 preços | id KseD7f0CoR8 | postador | comentário publicado
+- 29/12/2026 20:40 | 22 Quantas LARVESTAS pro CHARIZARD | conta na tela | id 8UzMu96hDUA | postador | comentário publicado
 - 27/12/2026 11:40 | 19 GENGAR nível 3.944 vira 653 no PvP | o que muda? | id SD-cxkOcbbg | postador | comentário publicado
 - 27/12/2026 16:40 | 17 DRATINI nível 30 ou BLASTOISE nível 838 | chute em 3 rodadas | id Rbq0bFlW1o8 | postador | comentário publicado
 - 27/12/2026 20:40 | 18 6x mais raro que SHINY | escada da raridade | id PZX2bblrcTk | postador | comentário publicado
@@ -270,4 +292,4 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Comentários respondidos (ids)
 
-(nenhum até 29/12/2026: só há comentários do próprio canal)
+(nenhum até 30/12/2026: só há comentários do próprio canal)
