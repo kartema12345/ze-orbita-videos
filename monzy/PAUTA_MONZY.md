@@ -267,9 +267,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | na fila | postador
-- 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | na fila | postador
-- 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | na fila | postador
+- 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | id 1uPPA5-WdV8 | postador
+- 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | id YLWf5Lqlk-c | postador
+- 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | id p7SUJ68CCh8 | postador
 
 ## Publicados
 
