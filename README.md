@@ -123,3 +123,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v43/` gera o vídeo 43, "O que dá para ver DO BRASIL no céu em 2027?" (63 s). Mesmos comandos, trocando `v1` por `v43`; antes, `v43/build.py` monta o `main.js` a partir de `v43/cenas.js` e da base do `v34`. `v43/geo.json` guarda o contorno do Brasil, os continentes e a parte do Sol coberta em cada ponto. `v43/capa.py` gera a capa, `v43/chk.py` confere as cenas e `bash v43/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+
+`gerador/v44/` gera o vídeo 44, "E se você tivesse que pousar em Marte?" (67 s). Mesmos comandos, trocando `v1` por `v44`; antes, `v44/build.py` monta o `main.js` a partir de `v44/cenas.js` e da base do `v34`. `v44/capa.py` gera a capa, `v44/chk.py` confere as cenas e `bash v44/junta.sh a b '' saida.mp4` junta as partes com o som.
