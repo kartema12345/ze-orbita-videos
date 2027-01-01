@@ -2,6 +2,31 @@
 
 Pasta separada do Zé Órbita. Nada daqui vai para as contas do Zé Órbita, e nada do Zé Órbita vai para o FhaaB Gamer.
 
+## EXPLICAR O QUE É DECK EM TODO SHORT (dono, 01/01/2027: "quem não joga não sabe, precisa dizer o que ele faz pra ajudar no jogo também")
+
+- Nunca falar "melhor deck do PokeIdle" sem explicar antes. Duas falas, umas 9 s no total:
+  1. O QUE É: "Já ouviu falar em deck? É um programa que abre até 4 contas do jogo numa janela só." (variar o começo a cada Short)
+  2. O QUE FAZ: "O Monzy é o melhor deck do PokeIdle: [duas ajudas]". Escolher 2, as que combinam com o vídeo: avisa de shiny no Mercado, ajuda a pôr preço (Precificador), guia pra quem começa (Começando agora).
+- Na tela: "O QUE É UM DECK?" com a janela real do Monzy, "ATÉ 4 CONTAS numa janela só", depois os itens reais do menu, cada um com a ajuda em poucas palavras. Cenas prontas em `monzy/v14/main.js`: `deck1` e `deck2('shi','pre')`.
+- Na descrição, a mesma explicação em um parágrafo. Na voz, "déqui".
+- Parte final inteira (deck, preço, live, link): até 18 s. Os 29, 30 e 31 são os primeiros assim; os 26, 27 e 28 já tinham subido sem ela.
+
+## LIÇÕES DO ZÉ ÓRBITA (dono, 01/01/2027: "use a experiência coletada do zeorbita" e "sempre faça isso")
+
+- TODO DIA, antes do roteiro: ler `SABEDORIA.md` (partes de YouTube) e os 2 dias mais novos de `ESTUDO.md`. Só ler: não editar nada do Zé. Trazer para cá só o que vale para YouTube e gravação de jogo, em uma linha, dizendo se é medido, indício ou palpite. O que vier de Instagram, Facebook ou TikTok não vale como prova aqui.
+- MEDIDO AQUI em 01/01/2027 (6 Shorts: 11, 12, 17, 20, 21 e 22): quase todo mundo fica até uns 5 s e perto da METADE sai entre 5 e 10 s. No segundo 10 restam de 38% a 60%; no 30, de 10% a 37% (o Monzy entrava perto dos 30 s e quase ninguém via). No índice do YouTube (0,5 = típico), de 5 a 10 s estamos em 0,05 a 0,21: bem abaixo. O Zé tem a mesma queda, com 0,29 a 0,53. Parte dela pode ser efeito da medição.
+- REGRAS QUE SAÍRAM DISSO (ajuste, não prova):
+  1. Quadro 0 com a coisa mais forte à vista, entendida sem ler.
+  2. Entre 4 e 8 s, segundo gancho MAIOR: pergunta com chute, virada ou rodada nova. Proibido ali: "No PokeIdle, abre o mapa...", explicação, lista de números.
+  3. Não entregar a resposta e parar: emendar na próxima pergunta em menos de 1 s. Prometer a mais difícil logo na primeira fala e mostrar o andamento (2 DE 4).
+  4. Pergunta fácil que faça comentar até uns 15 s, e não só no fim.
+  5. Um número por vez; no máximo 2 nos primeiros 15 s, quando o tema deixar.
+  6. Jogo com 20 a 25 s e vídeo com 35 a 42 s, para o Monzy entrar perto dos 20 s. Encurtar sozinho não destravou o Zé: o que se busca é mais gente chegar ao Monzy.
+  7. Acabar logo depois da pergunta final, sem pausa. Legenda nunca cobre o assunto.
+  8. Não gastar tempo com capa nem com teste de título: no Zé, título testado falhou, e quase ninguém vê capa de Shorts.
+- TESTE: os 29, 30, 31 e os 3 seguintes usam as regras 2 a 6. Partida: mediana de 47% no segundo 10 (os 6 medidos). Meta: 55% ou mais em 4 de 6. Decidir com 48 h no ar e curva liberada. Ler pelo Windsor: campos `video`, `elapsed_video_time_ratio`, `audience_watch_ratio`, `relative_retention_performance`, com filtro `video in [...]`.
+- Medir também em 48 h: vídeo com 0 ou poucas views nas primeiras 2 h não é falha.
+
 ## PREÇO DO MONZY (dono, 29/12/2026, vale acima das regras de preço mais abaixo)
 
 - O mensal fica em R$ 4,90 até 23/03/2027 (data do site; o dono confirmou em 29/12 que só sobe daqui a uns 2 meses e pouco). ATÉ LÁ, SITE QUE NÃO ABRE NÃO TRAVA A PROGRAMAÇÃO: programar normalmente e não pedir confirmação a ele.
@@ -278,10 +303,10 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 ## Shorts 29, 30 e 31 (feitos em 01/01/2027 a pedido do dono, para 02/01/2027)
 
 - JÁ ESTÃO NA FILA DE 02/01: a rotina desse dia só confere, não produz outros 3.
-- 29 `monzy_29_qual_o_nome.mp4` | 40,9 s | A OU B: nome certo ou nome da evolução (Joltik, Litwick, Munna, Minccino) | 11:40
-- 31 `monzy_31_cinco_dias.mp4` | 47,1 s | ANTES E DEPOIS: Charizard 3.318 a 4.962 em 5 dias, 328 níveis por dia | 16:40
-- 30 `monzy_30_tipo_errado.mp4` | 43,7 s | ERRO QUE CUSTA CARO: lista "Resiste a" da Larvesta, planta ×0,25 contra pedra ×4 | 20:40
-- Projeto: `monzy/v13`. Trechos usados: 29 = ícones da lista de Unova no mapa. 30 = lista "Resiste a", huntz, hit. 31 = painel do Charizard, tela_live_torre, faixa do evento, VIP e Boost Guild.
+- 29 `monzy_29_qual_o_nome.mp4` | 37,7 s | A OU B: nome certo ou nome da evolução (Joltik, Litwick, Munna, Minccino) | 11:40
+- 31 `monzy_31_cinco_dias.mp4` | 42,1 s | ANTES E DEPOIS: Charizard 3.318 a 4.962 em 5 dias, 328 níveis por dia | 16:40
+- 30 `monzy_30_tipo_errado.mp4` | 39,6 s | ERRO QUE CUSTA CARO: lista "Resiste a" da Larvesta, planta ×0,25 contra pedra ×4 | 20:40
+- Refeitos no mesmo dia com as lições do Zé e a explicação de deck. Projeto: `monzy/v14`, partir dele. Trechos usados: 29 = ícones da lista de Unova no mapa. 30 = lista "Resiste a", huntz, hit. 31 = painel do Charizard, tela_live_torre, faixa do evento, VIP e Boost Guild.
 - SOBRA do mapa: ícones de Gothita, Karrablast, Klink, Lillipup, Mienfoo (Unova) e os 10 de Kanto.
 
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)

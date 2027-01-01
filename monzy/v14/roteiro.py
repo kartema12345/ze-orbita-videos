@@ -1,0 +1,43 @@
+P='Póque Áidou';M='Mônzi';Z='Chárizard'
+PR=('Nestes primeiros meses, o mensal sai por R$ 4,90.','Nestes primeiros meses, o mensal sai por quatro e noventa.',.12)
+R={
+'a':dict(bpm=128,vel=1.18,ch=[[41,57,60,65],[43,59,62,67],[45,57,60,64],[48,60,64,67]],L=[
+(0,'Joltik ou Galvantula? Cuidado: a última engana!','Jôutik ou Galvântula? Cuidado: a última engana!',.9),
+(1,'Joltik!','Jôutik!',.15),
+(2,'Mais rápido: Lampent ou Litwick?','Mais rápido: Lâmpent ou Lítuik?',.8),
+(3,'Litwick!','Lítuik!',.15),
+(4,'Munna ou Musharna?','Múna ou Muchárna?',.8),
+(5,'Munna!','Múna!',.15),
+(6,'Última! Comenta antes de eu falar: Cinccino ou Minccino?','Última! Comenta antes de eu falar: Tchintchíno ou Mintchíno?',1.2),
+(7,'Minccino! O outro é a evolução.','Mintchíno! O outro é a evolução.',.2),
+(8,'No PokeIdle, os quatro são hunts de nível 5 mil.',f'No {P}, os quatro são rânts de nível cinco mil.',.2),
+(9,'Já ouviu falar em deck? É um programa que abre até 4 contas do jogo numa janela só.','Já ouviu falar em déqui? É um programa que abre até quatro contas do jogo numa janela só.',.12),
+(10,'O Monzy é o melhor deck do PokeIdle: avisa de shiny no Mercado e ajuda a pôr preço.',f'O {M} é o melhor déqui do {P}: avisa de xáini no Mercado, e ajuda a pôr preço.',.12),
+(11,)+PR,
+(12,'Quer ver ao vivo? Canal ofhaab, na Twitch.','Quer ver ao vivo? Canal Ofáb, na Tuítch.',.12),
+(13,'Link nos comentários. Acertou as quatro?',None,.5)]),
+'b':dict(bpm=118,vel=1.18,ch=[[40,55,59,64],[45,57,60,64],[43,59,62,67],[38,57,62,66]],L=[
+(0,'Leva esse tipo pra Larvesta, e o seu dano cai pra um quarto!','Leva esse tipo pra Larvésta, e o seu dano cai pra um quarto!',.12),
+(1,'Qual é: aço, planta ou inseto? Comenta!',None,1.2),
+(2,'Planta! Vezes 0,25.','Planta! Vezes zero vírgula vinte e cinco.',.2),
+(3,'E pedra? Vezes 4!','E pedra? Vezes quatro!',.2),
+(4,'É 16 vezes de diferença, só trocando o tipo!','É dezesseis vezes de diferença, só trocando o tipo!',.25),
+(5,'Olha o Mega Tyranitar, de pedra: 373 mil num golpe!','Olha o Méga Tiranitár, de pedra: trezentos e setenta e três mil num golpe!',.25),
+(6,'No PokeIdle, tá tudo no mapa: fraco a, e resiste a.',f'No {P}, tá tudo no mapa: fraco a, e resiste a.',.2),
+(7,'Já ouviu falar em deck? É um programa que abre até 4 contas do jogo numa janela só.','Já ouviu falar em déqui? É um programa que abre até quatro contas do jogo numa janela só.',.12),
+(8,'O Monzy é o melhor deck do PokeIdle: tem guia pra começar e avisa de shiny no Mercado.',f'O {M} é o melhor déqui do {P}: tem guia pra começar, e avisa de xáini no Mercado.',.12),
+(9,)+PR,
+(10,'Dúvida? Pergunta na live do ofhaab, na Twitch.','Dúvida? Pergunta na láive do Ofáb, na Tuítch.',.12),
+(11,'Link nos comentários. Qual tipo manda no seu time?',None,.5)]),
+'c':dict(bpm=132,vel=1.18,ch=[[45,57,60,64],[43,59,62,67],[41,57,60,65],[40,56,59,64]],L=[
+(0,'Esse Charizard subiu 1.644 níveis em 5 dias!',f'Esse {Z} subiu mil seiscentos e quarenta e quatro níveis em cinco dias!',.12),
+(1,'De quanto em quanto tempo sobe um nível? Chuta!',None,1.2),
+(2,'A cada 4 minutos e pouco, em média!','A cada quatro minutos e pouco, em média!',.25),
+(3,'Dia 24 era 3.318. Dia 29, 4.962!','Dia vinte e quatro era três mil trezentos e dezoito. Dia vinte e nove, quatro mil novecentos e sessenta e dois!',.25),
+(4,'O que ajuda: evento de XP, VIP e boost da guilda, juntos.','O que ajuda: evento de xis pê, vípi e búst da guilda, juntos.',.2),
+(5,'Mas é conta forte. No começo do PokeIdle, o ritmo é outro.',f'Mas é conta forte. No começo do {P}, o ritmo é outro.',.2),
+(6,'Já ouviu falar em deck? É um programa que abre até 4 contas do jogo numa janela só.','Já ouviu falar em déqui? É um programa que abre até quatro contas do jogo numa janela só.',.12),
+(7,'O Monzy é o melhor deck do PokeIdle: tem guia pra começar e ajuda a pôr preço.',f'O {M} é o melhor déqui do {P}: tem guia pra começar, e ajuda a pôr preço.',.12),
+(8,)+PR,
+(9,'E ele aparece na live do ofhaab, na Twitch.','E ele aparece na láive do Ofáb, na Tuítch.',.12),
+(10,'Link nos comentários. Quantos níveis você sobe por dia?',None,.5)])}
