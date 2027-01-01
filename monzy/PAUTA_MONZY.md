@@ -275,6 +275,15 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - VOZ: não escrever "í vê" (a voz lê "i agudo"); escrever "i vê". Squirtle = "Squírtou".
 - MATERIAL: quase todos os desenhos do merc_limpo já foram usados. Sem gravação nova, os próximos repetem. Pedir: outras páginas do Mercado shiny (rende "quem é esse?"), shiny aparecendo e sendo capturado, PvP inteiro, Torre, boss, ginásio, primeiros minutos de conta nova.
 
+## Shorts 29, 30 e 31 (feitos em 01/01/2027 a pedido do dono, para 02/01/2027)
+
+- JÁ ESTÃO NA FILA DE 02/01: a rotina desse dia só confere, não produz outros 3.
+- 29 `monzy_29_qual_o_nome.mp4` | 40,9 s | A OU B: nome certo ou nome da evolução (Joltik, Litwick, Munna, Minccino) | 11:40
+- 31 `monzy_31_cinco_dias.mp4` | 47,1 s | ANTES E DEPOIS: Charizard 3.318 a 4.962 em 5 dias, 328 níveis por dia | 16:40
+- 30 `monzy_30_tipo_errado.mp4` | 43,7 s | ERRO QUE CUSTA CARO: lista "Resiste a" da Larvesta, planta ×0,25 contra pedra ×4 | 20:40
+- Projeto: `monzy/v13`. Trechos usados: 29 = ícones da lista de Unova no mapa. 30 = lista "Resiste a", huntz, hit. 31 = painel do Charizard, tela_live_torre, faixa do evento, VIP e Boost Guild.
+- SOBRA do mapa: ícones de Gothita, Karrablast, Klink, Lillipup, Mienfoo (Unova) e os 10 de Kanto.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -288,6 +297,9 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - 01/01/2027 11:40 | 26 Quem é esse Pokémon SHINY? Só um pedaço | id gSzSor-P6v4 | postador
 - 01/01/2027 16:40 | 27 CHARMANDER, SQUIRTLE ou BULBASAUR | id hl9WycrXEIA | postador
 - 01/01/2027 20:40 | 28 Placa DOURADA no Mega CAMERUPT | id 9YblEPYH0XE | postador
+- 02/01/2027 11:40 | 29 JOLTIK ou GALVANTULA? | na fila
+- 02/01/2027 16:40 | 31 CHARIZARD do 3.318 ao 4.962 | na fila
+- 02/01/2027 20:40 | 30 tipo errado na LARVESTA | na fila
 
 Apagados da pasta em 01/01/2027 (publicados há mais de 7 dias): vídeos 01, 09 e 10.
 
