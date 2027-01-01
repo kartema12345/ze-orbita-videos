@@ -285,7 +285,11 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-@@
+- 01/01/2027 11:40 | 26 Quem é esse Pokémon SHINY? Só um pedaço | id gSzSor-P6v4 | postador
+- 01/01/2027 16:40 | 27 CHARMANDER, SQUIRTLE ou BULBASAUR | id hl9WycrXEIA | postador
+- 01/01/2027 20:40 | 28 Placa DOURADA no Mega CAMERUPT | id 9YblEPYH0XE | postador
+
+Apagados da pasta em 01/01/2027 (publicados há mais de 7 dias): vídeos 01, 09 e 10.
 
 ## Publicados
 
