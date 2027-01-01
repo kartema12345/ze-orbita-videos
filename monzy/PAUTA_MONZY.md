@@ -257,6 +257,24 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - VOZ: NÃO escrever "Ô Fáb" (a voz lê "ô circunflexo Fab"). Escrever "Ofáb", junto. Isso vale acima das seções de cima. Conferir sempre por transcrição.
 - MATERIAL: sobra pouco. Ideia possível: "Quem é esse Pokémon?" parte 2, com Abomasnow, Mega Ampharos, Mega Camerupt, Kabutops, Vespiquen e Gastly. Pedir: shiny aparecendo e sendo capturado, PvP inteiro, Torre, boss, ginásio, primeiros minutos de conta nova.
 
+## Medição de 01/01/2027, 6h20 (views, dados do Windsor)
+
+- 20 Quem é esse Pokémon SHINY? 1.022 (RECORDE) | 11 Charizard x Gengar 459 | 24 Gengar Retido 330 | 09 Charizard shiny 185 | 01 4 contas 170 | 17 Dratini ou Blastoise 162 | 12 Hunt Analyser 118 | 14 dez regiões 107 | 23 tipo ×4 101 | 21 dois Venusaur 96 | 22 Larvestas 96 | 13 quanto pedem 83 | 18 raridade 78 | 19 PvP 74 | 16 IV 71 | FuK11zsHuok 67 | 25 sete bônus 64 | 15 Mundial 27 | 10 US$ 1.000 13
+- Leitura: adivinhação com desenho segue na frente; o "como funciona" do Mercado (24) foi o segundo melhor dos últimos dias; o quiz só de tipos (23) rendeu pouco.
+- 23, 24 e 25 publicados e com comentário do canal. Em 31/12 não saiu Short (nada na fila nem no histórico desse dia). Nenhum comentário do público: nada a responder.
+
+## Shorts 26, 27 e 28 (01/01/2027)
+
+- PREÇO: o site do Monzy e o do jogo não abriram (permissão sem resposta). Programados pela regra do dono de 29/12 (R$ 4,90 até 23/03/2027).
+- 26 `monzy_26_so_um_pedaco.mp4` | 45,2 s | SÓ UM PEDAÇO: o desenho começa ampliado e abre, 4 rodadas | 11:40
+- 27 `monzy_27_qual_inicial_na_frente.mp4` | 42,2 s | PLACAR: vantagem de tipo dos 3 iniciais nas 10 hunts nível 1 de Kanto (5 x 3 x 1) | 16:40
+- 28 `monzy_28_cores_do_mercado.mp4` | 48,0 s | LEGENDA DAS CORES: as placas do Mercado, de cinza a dourado | 20:40
+- Vídeos em `monzy/aguardando_preco/`: não mover nem apagar antes de publicar. Projeto: `monzy/v12` (mesmos comandos da v11).
+- Trechos usados: 26 = desenhos de Kabutops, Vespiquen, Mega Camerupt e Mega Ampharos no merc_limpo. 27 = lista de Kanto do mapa (linha a linha), abas das regiões, desenhos de Charmander, Blastoise, Mega Venusaur e Mega Charizard Y. 28 = placas P, IV, Q e N do merc_limpo e as duas páginas inteiras.
+- NA TELA DO JOGO: qualidade (Q) cinza de 0,858 a 1,099; verde de 1,118 a 1,296; azul de 1,379 a 1,499; roxo de 1,568 a 1,587; dourado 1,702 e 1,742. São os exemplos da gravação, não o limite oficial. "Na feira: 30d" pode ser tempo parado ou tempo que falta: não afirmar sem o dono confirmar.
+- VOZ: não escrever "í vê" (a voz lê "i agudo"); escrever "i vê". Squirtle = "Squírtou".
+- MATERIAL: quase todos os desenhos do merc_limpo já foram usados. Sem gravação nova, os próximos repetem. Pedir: outras páginas do Mercado shiny (rende "quem é esse?"), shiny aparecendo e sendo capturado, PvP inteiro, Torre, boss, ginásio, primeiros minutos de conta nova.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -267,12 +285,13 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | id 1uPPA5-WdV8 | postador
-- 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | id YLWf5Lqlk-c | postador
-- 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | id p7SUJ68CCh8 | postador
+@@
 
 ## Publicados
 
+- 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | quiz de tipos | id 1uPPA5-WdV8 | postador | comentário publicado
+- 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | como funciona | id YLWf5Lqlk-c | postador | comentário publicado
+- 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | contagem | id p7SUJ68CCh8 | postador | comentário publicado
 - 29/12/2026 11:40 | 20 Quem é esse Pokémon SHINY? | quem é esse | id tEtlp9SS6RY | postador | comentário publicado
 - 29/12/2026 16:40 | 21 Mega VENUSAUR nível 5 mil mais CARO | mesmo Pokémon, 2 preços | id KseD7f0CoR8 | postador | comentário publicado
 - 29/12/2026 20:40 | 22 Quantas LARVESTAS pro CHARIZARD | conta na tela | id 8UzMu96hDUA | postador | comentário publicado
@@ -292,4 +311,4 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Comentários respondidos (ids)
 
-(nenhum até 30/12/2026: só há comentários do próprio canal)
+(nenhum até 01/01/2027: só há comentários do próprio canal)
