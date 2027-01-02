@@ -18,6 +18,32 @@ Ler inteiro antes de produzir, responder ou publicar. Atualizar no fim de cada e
 - REVISOR (dono, 24/12/2026): no estudo diário, um dos agentes só analisa o trabalho dos outros.
 - EXCEÇÃO à regra de 61 a 75 s: vídeo do teste de duração, descrito em "EXPERIMENTOS ATIVOS", tem de 25 a 35 s e sai só no YouTube.
 
+## PLANO DE CORREÇÃO (02/01/2027 em diante; vale acima de EXPERIMENTOS ATIVOS, da ordem da fila e dos horários de teste)
+
+Motivo: o dono cobrou solução, e não só relato (01/01/2027, 23:55: "você tem q saber fazer sozinho... aprender sozinho e corrigir os erros"). Base: 44 vídeos lidos em 01/01/2027 às 23:55.
+
+- O QUE OS DADOS MOSTRAM
+  - Horário, Instagram: às 8:50, 8 de 8 passaram de 900 views (mediana de 1.240). Nos outros horários, 8 de 36 (medianas: 11:50, 393; 14:50, 286; 18:50, 288; 21:50, 307). Entre os vídeos com até 30,3% de pulo: 8 de 8 às 8:50 contra 8 de 17 no resto. É associação forte, não prova; não vale para YouTube nem TikTok.
+  - Abertura, Instagram: acima de 30,3% de pulo, 0 de 19 passou de 900. O vídeo 44 teve 37% e o 43, 42,5%.
+  - Envio: 44 vídeos no Instagram somam 2 compartilhamentos, os dois no 43 (lista de datas para salvar). No YouTube, 2 em 22 vídeos. Quase ninguém manda o vídeo para alguém.
+- HORÁRIO (ESPERANDO O OK DO DONO): com 1 vídeo por dia, o melhor é sair às 8:50, nas quatro redes, com a tarefa às 7:24 no lugar das 17:24. A troca foi tentada em 01/01 e o sistema bloqueou, por ser mudança de tarefa agendada. Até o ok, continua 17:24 (vídeo às 18:50). Se o ritmo voltar a subir, o segundo horário é 18:50 (4 de 10), e o 14:50 é o último a voltar.
+- ABERTURA OBRIGATÓRIA (todo vídeo): o modelo é o dos 7 com menos pulo (34, 33, 23, 15, 21, 2 e 32, de 16% a 23%). No quadro 0, uma coisa comum já presa, grudada ou estragando NA MÃO, NO ROSTO ou NO CORPO do Zé, com o Zé grande na tela (rosto com pelo menos 1/4 da largura). Um objeto só e um problema só até os 5 s. Na tela, só a caixa da pergunta e a legenda: nada de cronômetro, placa ou segundo texto antes dos 4 s.
+  - Erro do 44, para não repetir: plano aberto, Zé pequeno dentro da cápsula, e cinco coisas disputando (paraquedas, cápsula, bicicleta, roda e cronômetro).
+  - Antes de gerar: olhar o quadro 0 em tamanho de celular, sem ler. Se não der para entender o problema em 1 segundo, refazer a cena.
+- MOTIVO PARA MANDAR (ajuste a testar em 4 vídeos): a pergunta de escolha ou o final aponta uma pessoa ("quem da sua casa faz isso?"), sem pedir marcação nem prometer nada. Meta: 2 de 4 com pelo menos 1 compartilhamento. É hipótese: base de 1 vídeo.
+- CORREÇÃO EM TODA EXECUÇÃO, antes do roteiro, sem esperar o dono nem a tarefa de estudo (pausada): (1) ler pulo, tempo médio, views e compartilhamentos do último vídeo; (2) dizer em 1 linha por que foi bem ou mal, comparando quadro 0 com os 7 modelos; (3) mudar 1 coisa no vídeo de hoje por causa disso; (4) anotar em Aprendizados e contar no resumo o que mudou. Acima de 30% de pulo, a abertura do dia seguinte não pode repetir o tipo de cena.
+- REVISÃO: depois de 5 vídeos com a abertura nova; views às 8:50 só contam quando o horário mudar. Meta: 4 de 5 acima de 900 no Instagram e pulo de até 28%. Se falhar, o horário não era a causa: escrever isso e trocar o plano.
+- YOUTUBE: teto de 1.000 a 1.600 em quase todos, com qualquer duração. Os 3 com mais porcentagem assistida são o 28 (curto, 98%), o 30 (curto, 77%) e o 20 (70%). Aqui a abertura nova também vale; não mudar mais nada até a revisão.
+- TIKTOK: 15 vídeos medidos, de 57 a 494 views. Quem segura mais tempo tende a ter mais views (correlação de postos de 0,52). Mesma abertura, sem subir a quantidade.
+
+TESTES FECHADOS EM 02/01/2027
+- YouTube curto (23, 28, 30 e 33): 1.480, 1.457, 1.251 e 1.253, meta de 2 acima de 2.500. FALHOU. Voltar a 61 a 75 s, com um vídeo só para as quatro redes.
+- Instagram casa: fechado com 3 de 4 (34, 37 e 39: 16,1%, 24,2% e 26% de pulo; comparações 29 e 32: 28,4% e 22,9%). Ajuda a segurar o começo e vira padrão na ABERTURA. Sozinha não garante views: o 39, às 14:50, parou em 376.
+- TikTok prazo: interrompido em 2 de 4 (40 e 44), SEM CONCLUSÃO. O cronômetro cedo enche a tela e atrapalha a abertura.
+- YouTube 4 a 8 s e Facebook curto: adiados até a revisão.
+
+ORDEM DOS PRÓXIMOS: 02/01, Terra mais perto do Sol (DATA; quadro 0: picolé ou sorvete derretendo e escorrendo na mão do Zé, no quintal; conferir os fatos); 03/01, meia no espaço (11, pé e mão já com flocos); 04/01, ímã mais forte do universo (22, trocar o pedágio por colher ou panela grudada no capacete do Zé); 05/01, espirro no capacete (5, conferir os fatos); 06/01, chá fervendo sem fogo (18, caneca na mão do Zé, no lugar da bancada).
+
 ## EXPERIMENTOS ATIVOS (1 por rede; a tarefa de estudo cuida desta seção)
 
 - FECHADOS EM 28/12 (histórico em `METRICAS.md`; não repetir):
@@ -278,7 +304,7 @@ Próximas:
 
 ## Fila de ideias
 
-AVISO DE 01/01/2027: entre o vídeo 42 (30/12, 18:50) e o 43 (01/01, 11:50) o repositório e as redes não mostram nenhuma execução. Ficaram sem sair os temas marcados para 30/12 às 21:50, para todo o dia 31/12 e para 01/01 às 8:50. As datas escritas nas fichas 11, 16, 18, 20, 22 e 25 passaram: as fichas continuam valendo, os testes presos a elas também atrasaram (Instagram casa 4 de 4, comparações 3 e 4 de 4, YouTube 4 a 8 s) e a tarefa de estudo precisa remarcar. Não publicar tudo de uma vez para compensar. O 26 (pousar em Marte) saiu em 01/01 às 18:14 (vídeo 44). Próximos sugeridos: 01/01 às 21:50, Terra do tamanho da Lua (18), só Instagram e Facebook; Terra mais perto do Sol (DATA) em 02/01 até 11:50; depois 11, 20, 25, 22 e 16.
+AVISO DE 01/01/2027: entre o vídeo 42 (30/12, 18:50) e o 43 (01/01, 11:50) o repositório e as redes não mostram nenhuma execução. Ficaram sem sair os temas marcados para 30/12 às 21:50, para todo o dia 31/12 e para 01/01 às 8:50. As datas escritas nas fichas 11, 16, 18, 20, 22 e 25 passaram: as fichas continuam valendo, os testes presos a elas também atrasaram (Instagram casa 4 de 4, comparações 3 e 4 de 4, YouTube 4 a 8 s) e a tarefa de estudo precisa remarcar. Não publicar tudo de uma vez para compensar. O 26 (pousar em Marte) saiu em 01/01 às 18:14 (vídeo 44). A ordem dos próximos está em PLANO DE CORREÇÃO.
 
 Feito em 27/12: Terra lisa (vídeo 27, 8:08) e bola de boliche (vídeo 28, 11:12, com curto no YouTube). Plutões no maior buraco negro (vídeo 29) saiu às 14:04, comparação 1 de 4 do Instagram. Pular corda (vídeo 30) saiu às 18:15, com curto do YouTube às 18:50 (3 de 4). Saturno no lugar da Lua (vídeo 31) saiu às 21:17, só no Instagram e no Facebook. Qual planeta você apagaria (vídeo 32) saiu em 28/12 às 8:14, só no Instagram e no Facebook, comparação 2 de 4. Dentes no espaço (vídeo 33) saiu em 28/12 às 11:24, com curto do YouTube às 11:50 (4 de 4). Refrigerante (vídeo 34) saiu às 14:08, só no Instagram e no Facebook, CASA 1 de 4. Bronzear em cada planeta (vídeo 35) saiu às 18:08. Duas Luas (vídeo 36) saiu às 21:08, só no Instagram e no Facebook. Café sem gravidade (vídeo 37) saiu em 29/12 às 8:10, só no Instagram e no Facebook, CASA 2 de 4. Colher no mar (vídeo 38) saiu em 29/12 às 11:07, nas 4 redes (YouTube às 11:50). Dormir no espaço (vídeo 39) saiu às 14:15, só no Instagram e no Facebook, CASA 3 de 4. Nave furada (vídeo 40) saiu em 29/12, horário das 18:50, nas 4 redes, TikTok prazo 1 de 4. Sistema solar nunca existido (vídeo 41) saiu às 21:41, só no Instagram e no Facebook. Em 30/12 NÃO houve vídeo às 8:50, 11:50 e 14:50 (nenhum registro nem post de execução nesses horários; motivo desconhecido): meia (11), Terra ao contrário (20) e isopor (16) seguem PRONTOS e sem publicar. Fogos em cada planeta (vídeo 42) saiu em 30/12 às 18:23, nas 4 redes (YouTube às 18:50). PRÓXIMO: 30/12 às 21:50, Terra do tamanho da Lua (item 18), só Instagram e Facebook. SUGESTÃO para repor: meia em 31/12 às 14:50 e Terra ao contrário em 01/01 às 14:50; o isopor entra quando couber. O teste do Instagram (casa 4 de 4, comparação 3 de 4) ficou com 2 envios em aberto: o estudo decide a nova data. Os curtos do YouTube têm tema marcado em "EXPERIMENTOS ATIVOS".
 
