@@ -309,6 +309,16 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 - Refeitos no mesmo dia com as lições do Zé e a explicação de deck. Projeto: `monzy/v14`, partir dele. Trechos usados: 29 = ícones da lista de Unova no mapa. 30 = lista "Resiste a", huntz, hit. 31 = painel do Charizard, tela_live_torre, faixa do evento, VIP e Boost Guild.
 - SOBRA do mapa: ícones de Gothita, Karrablast, Klink, Lillipup, Mienfoo (Unova) e os 10 de Kanto.
 
+## Medição de 02/01/2027, 6h20 (views, dados do Windsor)
+
+- 20 Quem é esse Pokémon SHINY? 1.024 | 11 Charizard x Gengar 466 | 24 Gengar Retido 335 | 09 Charizard shiny 187 | 01 4 contas 171 | 17 Dratini ou Blastoise 168 | 26 Só um pedaço 145 (cerca de 16 h no ar) | 12 Hunt Analyser 126 | 14 dez regiões 117 | 23 tipo ×4 108 | 22 Larvestas 105 | 21 dois Venusaur 97 | 13 quanto pedem 88 | 18 raridade 81 | 19 PvP 77 | 27 três iniciais 76 | 16 IV 75 | 25 sete bônus 73 | FuK11zsHuok 68 | 28 cores do Mercado 38 (saiu às 20:40) | 15 Mundial 28 | 10 US$ 1.000 13
+- Leitura: o "quem é esse?" parte 2 (26) saiu na frente dos outros do dia, mas bem longe do 20 (848 em 16 h). Um caso só: não prova que o formato cansou.
+- Retenção no segundo 10: 24 com 48%, 23 com 50%, 25 com 65% (pouquíssima gente, não conta muito). No segundo 30: 17%, 17% e 29%. Igual à partida do teste (mediana 47%). 26 e 27 ainda sem curva.
+- 26, 27 e 28 publicados e com comentário do canal.
+- PREÇO: o site do Monzy não abriu (permissão sem resposta). Segue a regra do dono de 29/12.
+- PRIMEIRO COMENTÁRIO DO PÚBLICO (no 28): jogador novo, há 3 dias no jogo, que chegou por um Short nosso. Perguntou se o AoE comprado soma com o que o inicial libera com 150 mil abates. O dono respondeu na hora e a conversa está com ele: a rotina não entrou.
+- IDEIA DE SHORT vinda dele: "vale pôr AoE no inicial?". Resposta do dono: não compensa em quem não é shiny; melhor juntar Gema e comprar um bom shiny no Mercado. Blog de fã (https://pokeidle.blog.br/melhor-inicial-pokeidle/ e /wiki-pokeidle/): 150 mil abates do inicial liberam o "Ao2" (o alvo mais 1 selvagem colado, menos na Outland); o disco TM AoE acerta 11×11 em volta e é feito com 10 peças que caem de boss. Se somam ou não, não está escrito. FALTA GRAVAÇÃO: golpe em área numa hunt e a tela de abates do inicial.
+
 ## ENVIO PELO POSTADOR (24/12/2026, vale acima de qualquer regra de envio pelo Buffer)
 
 - O FhaaB Gamer posta pelo postador próprio, no GitHub Actions: ler `postador/LEIA.md`. Testado e funcionando em 24/12. Até 3 em 24 horas.
@@ -319,17 +329,18 @@ Material oficial: perfis @pokeidleio e @pedrofasi no X (não abrem daqui). Pedir
 
 ## Agendados
 
-- 01/01/2027 11:40 | 26 Quem é esse Pokémon SHINY? Só um pedaço | id gSzSor-P6v4 | postador
-- 01/01/2027 16:40 | 27 CHARMANDER, SQUIRTLE ou BULBASAUR | id hl9WycrXEIA | postador
-- 01/01/2027 20:40 | 28 Placa DOURADA no Mega CAMERUPT | id 9YblEPYH0XE | postador
-- 02/01/2027 11:40 | 29 JOLTIK ou GALVANTULA? | na fila
-- 02/01/2027 16:40 | 31 CHARIZARD do 3.318 ao 4.962 | na fila
-- 02/01/2027 20:40 | 30 tipo errado na LARVESTA | na fila
+- 02/01/2027 11:40 | 29 JOLTIK ou GALVANTULA? | A ou B | id XWMJctE-1GA | postador
+- 02/01/2027 16:40 | 31 CHARIZARD do 3.318 ao 4.962 | antes e depois | id NKxt1ZESVzw | postador
+- 02/01/2027 20:40 | 30 tipo errado na LARVESTA | erro que custa caro | id twyQ-a_YjQg | postador
 
+Apagados em 02/01/2027 (publicados há mais de 7 dias): vídeos 11, 12 e 13 e os arquivos da fila deles.
 Apagados da pasta em 01/01/2027 (publicados há mais de 7 dias): vídeos 01, 09 e 10.
 
 ## Publicados
 
+- 01/01/2027 11:40 | 26 Quem é esse Pokémon SHINY? Só um pedaço | só um pedaço | id gSzSor-P6v4 | postador | comentário publicado
+- 01/01/2027 16:40 | 27 CHARMANDER, SQUIRTLE ou BULBASAUR | placar | id hl9WycrXEIA | postador | comentário publicado
+- 01/01/2027 20:40 | 28 Placa DOURADA no Mega CAMERUPT | legenda das cores | id 9YblEPYH0XE | postador | comentário publicado
 - 30/12/2026 11:40 | 23 Qual tipo dá ×4 no CHARIZARD? | quiz de tipos | id 1uPPA5-WdV8 | postador | comentário publicado
 - 30/12/2026 16:40 | 24 GENGAR shiny liberou no Mercado | como funciona | id YLWf5Lqlk-c | postador | comentário publicado
 - 30/12/2026 20:40 | 25 7 bônus ao mesmo tempo nesse CHARIZARD | contagem | id p7SUJ68CCh8 | postador | comentário publicado
@@ -352,4 +363,4 @@ Apagados da pasta em 01/01/2027 (publicados há mais de 7 dias): vídeos 01, 09 
 
 ## Comentários respondidos (ids)
 
-(nenhum até 01/01/2027: só há comentários do próprio canal)
+- Ugxt0Son7-Wh6cO6Dzh4AaABAg (no 28, AoE no inicial): respondido pelo próprio dono em 01/01/2027, 23h. Não responder de novo, a não ser que ele peça.
