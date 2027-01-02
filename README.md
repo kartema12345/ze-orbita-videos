@@ -126,3 +126,6 @@ O vídeo 1 foi publicado em 21/12/2026. Regras, fila e histórico: `PAUTA.md`.
 
 
 `gerador/v44/` gera o vídeo 44, "E se você tivesse que pousar em Marte?" (67 s). Mesmos comandos, trocando `v1` por `v44`; antes, `v44/build.py` monta o `main.js` a partir de `v44/cenas.js` e da base do `v34`. `v44/capa.py` gera a capa, `v44/chk.py` confere as cenas e `bash v44/junta.sh a b '' saida.mp4` junta as partes com o som.
+
+
+`gerador/v45/` gera o vídeo 45, "E se a Terra chegasse MUITO mais perto do Sol?" (63 s). Mesmos comandos, trocando `v1` por `v45`; antes, `v45/build.py` monta o `main.js` a partir de `v45/cenas.js` e da base do `v34`. `v45/capa.py` gera a capa, `v45/chk.py` confere as cenas e `bash v45/junta.sh a b '' saida.mp4` junta as partes com o som.
